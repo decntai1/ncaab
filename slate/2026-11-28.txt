@@ -1,6 +1,63 @@
-# NCAAB slate 2026-11-28 (US Eastern date) from ESPN scoreboard, fetched 2026-11-28 20:21Z
+# NCAAB slate 2026-11-28 (US Eastern date) from ESPN scoreboard, fetched 2026-11-28 22:30Z
+
+GAME North Texas Mean Green@Boise State Broncos
+NEUTRAL
+
+GAME Paul Quinn Tigers@Sam Houston State Bearkats
+
+GAME Buffalo Bulls@Towson Tigers
+NEUTRAL
+
+GAME Tennessee Tech Golden Eagles@Eastern Kentucky Colonels
+
+GAME McNeese State@Louisiana Lafayette Ragin Cajuns
+
+GAME Azusa Pacific Cougars@Idaho State Bengals
+
+GAME Drexel Dragons@Mount St. Mary`s Mountaineers
+
+GAME Delaware Fightin`Blue Hens@Stony Brook Seawolves
+
+GAME San Jose State Spartans@Utah Valley State Wolverines
+
+GAME Austin Peay Governors@Furman Paladins
+
+GAME Northern Colorado Bears@San Diego Toreros
+
+GAME UMass Lowell River Hawks@American Eagles
+
+GAME Maine Black Bears@Lafayette College Leopards
+
+GAME Lincoln (CA) Oaklanders@UC Riverside Highlanders
+
+GAME Weber State Wildcats@Cal State Fullerton Titans
+
+GAME Northern Arizona Lumberjacks@Cal State Bakersfield
+
+GAME UC Irvine Anteaters@Seattle University Redhawks
+
+GAME Cal Poly Humboldt Lumberjacks@Nevada Wolf Pack
+
+GAME Siena Saints@Seton Hall Pirates
+
+GAME St. Thomas Tommies@Princeton Tigers
+NEUTRAL
+
+GAME Elon Phoenix@North Carolina State Wolfpack
+
+GAME Robert Morris Colonials@Northern Iowa Panthers
+
+GAME IU Columbus Crimson Pride@Indiana State Sycamores
 
 GAME Wofford Terriers@Purdue Fort Wayne Mastodons
+
+GAME Hampton Pirates@Radford Highlanders
+NEUTRAL
+
+GAME Vermont Catamounts@Colgate Raiders
+NEUTRAL
+
+GAME Alcorn State Braves@Georgia Tech Yellow Jackets
 
 GAME NC Central Eagles@Gardner-Webb Runnin´Bulldogs
 
@@ -63,64 +120,7 @@ GAME Northern Illinois Huskies@Eastern Illinois Panthers
 
 GAME Brown Bears@Air Force Falcons
 
-GAME Siena Saints@Seton Hall Pirates
-
-GAME St. Thomas Tommies@Princeton Tigers
-NEUTRAL
-
-GAME Elon Phoenix@North Carolina State Wolfpack
-
-GAME Robert Morris Colonials@Northern Iowa Panthers
-
-GAME IU Columbus Crimson Pride@Indiana State Sycamores
-
-GAME Hampton Pirates@Radford Highlanders
-NEUTRAL
-
-GAME Vermont Catamounts@Colgate Raiders
-NEUTRAL
-
-GAME Alcorn State Braves@Georgia Tech Yellow Jackets
-
-GAME North Texas Mean Green@Boise State Broncos
-NEUTRAL
-
-GAME Paul Quinn Tigers@Sam Houston State Bearkats
-
 GAME Merrimack Warriors@Hofstra Pride
-
-GAME Towson Tigers@Buffalo Bulls
-NEUTRAL
-
-GAME Tennessee Tech Golden Eagles@Eastern Kentucky Colonels
-
-GAME McNeese State@Louisiana Lafayette Ragin Cajuns
-
-GAME Azusa Pacific Cougars@Idaho State Bengals
-
-GAME Drexel Dragons@Mount St. Mary`s Mountaineers
-
-GAME Delaware Fightin`Blue Hens@Stony Brook Seawolves
-
-GAME San Jose State Spartans@Utah Valley State Wolverines
-
-GAME Austin Peay Governors@Furman Paladins
-
-GAME Northern Colorado Bears@San Diego Toreros
-
-GAME UMass Lowell River Hawks@American Eagles
-
-GAME Maine Black Bears@Lafayette College Leopards
-
-GAME Lincoln (CA) Oaklanders@UC Riverside Highlanders
-
-GAME Weber State Wildcats@Cal State Fullerton Titans
-
-GAME Northern Arizona Lumberjacks@Cal State Bakersfield
-
-GAME UC Irvine Anteaters@Seattle University Redhawks
-
-GAME Cal Poly Humboldt Lumberjacks@Nevada Wolf Pack
 
 GAME South Alabama Jaguars@South Dakota State Jackrabbits
 NEUTRAL
