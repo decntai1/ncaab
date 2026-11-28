@@ -1,25 +1,6 @@
-# NCAAB slate 2026-11-28 (US Eastern date) from ESPN scoreboard, fetched 2026-11-28 17:48Z
-
-GAME Siena Saints@Seton Hall Pirates
-
-GAME St. Thomas Tommies@Princeton Tigers
-NEUTRAL
-
-GAME Elon Phoenix@North Carolina State Wolfpack
-
-GAME Robert Morris Colonials@Northern Iowa Panthers
-
-GAME IU Columbus Crimson Pride@Indiana State Sycamores
+# NCAAB slate 2026-11-28 (US Eastern date) from ESPN scoreboard, fetched 2026-11-28 20:21Z
 
 GAME Wofford Terriers@Purdue Fort Wayne Mastodons
-
-GAME Hampton Pirates@Radford Highlanders
-NEUTRAL
-
-GAME Vermont Catamounts@Colgate Raiders
-NEUTRAL
-
-GAME Alcorn State Braves@Georgia Tech Yellow Jackets
 
 GAME NC Central Eagles@Gardner-Webb Runnin´Bulldogs
 
@@ -81,6 +62,25 @@ GAME Southeast Missouri State Redhawks@Kansas City Roos
 GAME Northern Illinois Huskies@Eastern Illinois Panthers
 
 GAME Brown Bears@Air Force Falcons
+
+GAME Siena Saints@Seton Hall Pirates
+
+GAME St. Thomas Tommies@Princeton Tigers
+NEUTRAL
+
+GAME Elon Phoenix@North Carolina State Wolfpack
+
+GAME Robert Morris Colonials@Northern Iowa Panthers
+
+GAME IU Columbus Crimson Pride@Indiana State Sycamores
+
+GAME Hampton Pirates@Radford Highlanders
+NEUTRAL
+
+GAME Vermont Catamounts@Colgate Raiders
+NEUTRAL
+
+GAME Alcorn State Braves@Georgia Tech Yellow Jackets
 
 GAME North Texas Mean Green@Boise State Broncos
 NEUTRAL
