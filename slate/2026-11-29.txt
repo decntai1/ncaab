@@ -1,24 +1,7 @@
-# NCAAB slate 2026-11-29 (US Eastern date) from ESPN scoreboard, fetched 2026-11-29 18:15Z
-
-GAME Niagara Purple Eagles@Maine Black Bears
-NEUTRAL
-
-GAME Merrimack Warriors@Colgate Raiders
-NEUTRAL
+# NCAAB slate 2026-11-29 (US Eastern date) from ESPN scoreboard, fetched 2026-11-29 20:43Z
 
 GAME Memphis Tigers@Dayton Flyers
 NEUTRAL
-
-GAME Mitchell Mariners@New Haven Chargers
-
-GAME Chicago Ramblers@Massachusetts Minutemen
-
-GAME Radford Highlanders@UMass Lowell River Hawks
-NEUTRAL
-
-GAME Dartmouth Big Green@Appalachian State Mountaineers
-
-GAME Canisius Golden Griffins@Illinois Chicago Flames
 
 GAME Georgia Southern-East Georgia Golden Eagles@Mercer Bears
 
@@ -52,8 +35,6 @@ GAME Vermont Catamounts@Hofstra Pride
 
 GAME Le Moyne Dolphins@Lafayette College Leopards
 
-GAME Malone Pioneers@Kent State Golden Flashes
-
 GAME Western Carolina Catamounts@NC Charlotte 49ers
 
 GAME West Florida Argonauts@Florida State Seminoles
@@ -65,8 +46,27 @@ GAME Eastern Washington Eagles@Wyoming Cowboys
 
 GAME Tennessee State Tigers@Oklahoma State Cowboys
 
+GAME Niagara Purple Eagles@Maine Black Bears
+NEUTRAL
+
+GAME Merrimack Warriors@Colgate Raiders
+NEUTRAL
+
+GAME Mitchell Mariners@New Haven Chargers
+
+GAME Chicago Ramblers@Massachusetts Minutemen
+
+GAME Radford Highlanders@UMass Lowell River Hawks
+NEUTRAL
+
+GAME Dartmouth Big Green@Appalachian State Mountaineers
+
+GAME Canisius Golden Griffins@Illinois Chicago Flames
+
 GAME South Florida Bulls@Saint Louis Billikens
 NEUTRAL
+
+GAME Malone Pioneers@Kent State Golden Flashes
 
 GAME Queens Royals@Houston Cougars
 
