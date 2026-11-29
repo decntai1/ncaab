@@ -1,4 +1,4 @@
-# NCAAB results 2026-11-27 (US Eastern date) from ESPN scoreboard, fetched 2026-11-29 20:42Z
+# NCAAB results 2026-11-27 (US Eastern date) from ESPN scoreboard, fetched 2026-11-29 22:39Z
 
 GAME Oakland Golden Grizzlies@Houston Cougars
 H Houston Cougars: 41 36
