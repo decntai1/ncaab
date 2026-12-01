@@ -1,0 +1,71 @@
+# NCAAB results 2026-11-30 (US Eastern date) from ESPN scoreboard, fetched 2026-12-01 06:49Z
+
+GAME Rider Broncs@Connecticut Huskies
+H Connecticut Huskies: 49 54
+H Rider Broncs: 21 28
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2
+
+GAME Southwestern Adventist Knights@Texas A&M-Corpus Christi Islanders
+H Texas A&M-Corpus Christi Islanders: 38 41
+H Southwestern Adventist Knights: 14 22
+
+GAME Florida A&M Rattlers@Kennesaw State Owls
+H Kennesaw State Owls: 37 33
+H Florida A&M Rattlers: 23 31
+RACE 5:A1 10:A1 15:A1 20:A1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME Central Penn Knights@Coppin State Eagles
+H Coppin State Eagles: 60 46
+H Central Penn Knights: 13 14
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H1 60:H1 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2 105:H2
+
+GAME Hartwick Hawks@Loyola Maryland Greyhounds
+H Loyola Maryland Greyhounds: 21 41
+H Hartwick Hawks: 28 26
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A2 35:H2 40:H2 45:H2 50:H2 55:H2 60:H2
+
+GAME Binghamton Bearcats@Fairleigh Dickinson Knights
+H Fairleigh Dickinson Knights: 36 40
+H Binghamton Bearcats: 41 29
+RACE 5:A1 10:H1 15:H1 20:H1 25:A1 30:A1 35:A1 40:A1 45:A2 50:A2 55:A2 60:A2 65:H2 70:H2 75:H2
+
+GAME Champion Christian Tigers@McNeese State
+H McNeese State: 40 46
+H Champion Christian Tigers: 26 38
+RACE 5:H1 10:A1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Southeast Missouri State Redhawks@Wichita State Shockers
+H Wichita State Shockers: 49 48
+H Southeast Missouri State Redhawks: 28 42
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2
+
+GAME Lindenwood Lions@Missouri State Bears
+H Missouri State Bears: 30 31
+H Lindenwood Lions: 33 51
+
+GAME Washington State Cougars@Murray State Racers
+H Murray State Racers: 36 40
+H Washington State Cougars: 33 39
+RACE 5:A1 10:A1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME Montana State Bobcats@South Dakota Coyotes
+H South Dakota Coyotes: 29 43
+H Montana State Bobcats: 38 46
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2 80:A2
+
+GAME Western Illinois Leathernecks@Houston Christian Huskies
+H Houston Christian Huskies: 38 42
+H Western Illinois Leathernecks: 30 35
+
+GAME Peru State Bobcats@Kansas City Roos
+H Kansas City Roos: 48 54
+H Peru State Bobcats: 31 26
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2
+
+GAME Chicago State Cougars@Evansville Purple Aces
+H Evansville Purple Aces: 40 45
+H Chicago State Cougars: 29 52
+
+GAME Montana Grizzlies@Arizona State Sun Devils
+H Arizona State Sun Devils: 41 31
+H Montana Grizzlies: 25 32

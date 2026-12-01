@@ -1,4 +1,4 @@
-# NCAAB results 2026-11-28 (US Eastern date) from ESPN scoreboard, fetched 2026-12-01 02:37Z
+# NCAAB results 2026-11-28 (US Eastern date) from ESPN scoreboard, fetched 2026-12-01 06:49Z
 
 GAME Louisville Cardinals@Creighton Bluejays
 NEUTRAL
