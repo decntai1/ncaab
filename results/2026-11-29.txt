@@ -1,4 +1,4 @@
-# NCAAB results 2026-11-29 (US Eastern date) from ESPN scoreboard, fetched 2026-12-02 07:14Z
+# NCAAB results 2026-11-29 (US Eastern date) from ESPN scoreboard, fetched 2026-12-02 10:59Z
 
 GAME Queens Royals@Houston Cougars
 H Houston Cougars: 45 50
