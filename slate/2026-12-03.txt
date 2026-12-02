@@ -1,0 +1,59 @@
+# NCAAB slate 2026-12-03 (US Eastern date) from ESPN scoreboard, fetched 2026-12-02 07:15Z
+
+GAME Western Illinois Leathernecks@Indiana Hoosiers
+
+GAME Princeton Tigers@Vermont Catamounts
+
+GAME Mitchell Mariners@Central Connecticut Blue Devils
+
+GAME South Dakota Coyotes@North Florida Ospreys
+
+GAME Virginia Lynchburg Dragons@Radford Highlanders
+
+GAME James Madison Dukes@Elon Phoenix
+
+GAME Coppin State Eagles@VCU Rams
+
+GAME Binghamton Bearcats@Le Moyne Dolphins
+
+GAME St. Francis (IL) Fighting Saints@Fordham Rams
+
+GAME Mission Patriots@Southeast Missouri State Redhawks
+
+GAME Northern Illinois Huskies@Wisconsin Green Bay Phoenix
+
+GAME Missouri State Bears@Arkansas State Red Wolves
+
+GAME Grambling St Tigers@Howard Bison
+
+GAME UT Rio Grande Valley Vaqueros@Nicholls State Colonels
+
+GAME Washington State Cougars@Southern Illinois Salukis
+
+GAME North Central (MN) Rams@St. Thomas Tommies
+
+GAME Wright State Raiders@Wisconsin Milwaukee Panthers
+
+GAME Montana Grizzlies@Northern Arizona Lumberjacks
+
+GAME Idaho Vandals@Northern Colorado Bears
+
+GAME UC Davis Aggies@North Dakota State Bison
+
+GAME Idaho State Bengals@Southern Utah Thunderbirds
+
+GAME Weber State Wildcats@Utah Tech Trailblazers
+
+GAME UC Santa Barbara Gauchos@Cal State Bakersfield
+
+GAME Cal Poly Mustangs@Cal St Northridge
+
+GAME UC Riverside Highlanders@UC Irvine Anteaters
+
+GAME Utah Valley State Wolverines@Long Beach State Beach
+
+GAME Sacramento State Hornets@Cal State Fullerton Titans
+
+GAME Eastern Washington Eagles@Portland State Vikings
+
+GAME California Baptist Lancers@UC San Diego Tritons
