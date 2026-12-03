@@ -1,4 +1,4 @@
-# NCAAB results 2026-11-30 (US Eastern date) from ESPN scoreboard, fetched 2026-12-02 13:51Z
+# NCAAB results 2026-11-30 (US Eastern date) from ESPN scoreboard, fetched 2026-12-03 12:00Z
 
 GAME Rider Broncs@Connecticut Huskies
 H Connecticut Huskies: 49 54

@@ -1,0 +1,46 @@
+# NCAAB slate 2026-12-04 (US Eastern date) from ESPN scoreboard, fetched 2026-12-03 12:02Z
+
+GAME Jarvis Christian Bulldogs@Prairie View A&M Panthers
+
+GAME Grambling St Tigers@Tennessee State Tigers
+NEUTRAL
+
+GAME Columbia Lions@New Haven Chargers
+
+GAME Brown Bears@Bryant Bulldogs
+
+GAME Mount St. Mary`s Mountaineers@Niagara Purple Eagles
+
+GAME Connecticut Huskies@Illinois Fighting Illini
+NEUTRAL
+
+GAME Harvard Crimson@Duke Blue Devils
+
+GAME Merrimack Warriors@Siena Saints
+
+GAME Sacred Heart Pioneers@Marist Red Foxes
+
+GAME Manhattan Jaspers@Fairfield Stags
+
+GAME Quinnipiac Bobcats@Iona Gaels
+
+GAME Wagner Seahawks@High Point Panthers
+
+GAME Rider Broncs@Canisius Golden Griffins
+
+GAME Lafayette College Leopards@Fairleigh Dickinson Knights
+
+GAME Kansas State Wildcats@Seton Hall Pirates
+
+GAME Augustana (IL) Vikings@Chicago Ramblers
+
+GAME Wartburg Knights@Northern Iowa Panthers
+
+GAME Bradley Braves@North Texas Mean Green
+
+GAME Sam Houston State Bearkats@Rice Owls
+
+GAME Florida A&M Rattlers@Norfolk State Spartans
+NEUTRAL
+
+GAME Hawai'i Rainbow Warriors@Loyola Marymount Lions
