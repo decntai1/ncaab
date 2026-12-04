@@ -1,0 +1,135 @@
+# NCAAB results 2026-12-03 (US Eastern date) from ESPN scoreboard, fetched 2026-12-04 17:13Z
+
+GAME Western Illinois Leathernecks@Indiana Hoosiers
+H Indiana Hoosiers: 46 42
+H Western Illinois Leathernecks: 24 33
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Princeton Tigers@Vermont Catamounts
+H Vermont Catamounts: 35 38
+H Princeton Tigers: 37 41
+RACE 5:H1 10:H1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2
+
+GAME Mitchell Mariners@Central Connecticut Blue Devils
+H Central Connecticut Blue Devils: 38 53
+H Mitchell Mariners: 32 15
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME South Dakota Coyotes@North Florida Ospreys
+H North Florida Ospreys: 28 39
+H South Dakota Coyotes: 42 36
+
+GAME Virginia Lynchburg Dragons@Radford Highlanders
+H Radford Highlanders: 72 75
+H Virginia Lynchburg Dragons: 31 28
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H1 60:H1 65:H1 70:H1 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2 105:H2 110:H2 115:H2 120:H2 125:H2 130:H2 135:H2 140:H2 145:H2
+
+GAME James Madison Dukes@Elon Phoenix
+H Elon Phoenix: 37 26 15
+H James Madison Dukes: 30 33 7
+
+GAME Coppin State Eagles@VCU Rams
+H VCU Rams: 44 49
+H Coppin State Eagles: 28 27
+
+GAME Binghamton Bearcats@Le Moyne Dolphins
+H Le Moyne Dolphins: 26 33
+H Binghamton Bearcats: 26 34
+
+GAME St. Francis (IL) Fighting Saints@Fordham Rams
+H Fordham Rams: 48 44
+H St. Francis (IL) Fighting Saints: 25 18
+
+GAME Mission Patriots@Southeast Missouri State Redhawks
+H Southeast Missouri State Redhawks: 52 45
+H Mission Patriots: 32 38
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2
+
+GAME Northern Illinois Huskies@Wisconsin Green Bay Phoenix
+H Wisconsin Green Bay Phoenix: 35 36
+H Northern Illinois Huskies: 36 38
+RACE 5:A1 10:A1 15:H1 20:H1 25:H1 30:A1 35:A1 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2
+
+GAME Missouri State Bears@Arkansas State Red Wolves
+H Arkansas State Red Wolves: 46 43
+H Missouri State Bears: 28 41
+
+GAME Grambling St Tigers@Howard Bison
+H Howard Bison: 35 46
+H Grambling St Tigers: 30 41
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME UT Rio Grande Valley Vaqueros@Nicholls State Colonels
+H Nicholls State Colonels: 26 46
+H UT Rio Grande Valley Vaqueros: 44 33
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A1 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2
+
+GAME Washington State Cougars@Southern Illinois Salukis
+H Southern Illinois Salukis: 44 40
+H Washington State Cougars: 40 29
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:H1 35:A1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME North Central (MN) Rams@St. Thomas Tommies
+H St. Thomas Tommies: 55 51
+H North Central (MN) Rams: 26 18
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H1 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2 105:H2
+
+GAME Wright State Raiders@Wisconsin Milwaukee Panthers
+H Wisconsin Milwaukee Panthers: 30 37
+H Wright State Raiders: 42 44
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A1 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2 80:A2 85:A2
+
+GAME Montana Grizzlies@Northern Arizona Lumberjacks
+H Northern Arizona Lumberjacks: 30 32
+H Montana Grizzlies: 35 45
+RACE 5:H1 10:A1 15:A1 20:H1 25:A1 30:A1 35:A1 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2 80:A2
+
+GAME Idaho Vandals@Northern Colorado Bears
+H Northern Colorado Bears: 25 51
+H Idaho Vandals: 37 37
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:H2
+
+GAME UC Davis Aggies@North Dakota State Bison
+H North Dakota State Bison: 51 44
+H UC Davis Aggies: 42 56
+RACE 5:H1 10:H1 15:A1 20:A1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:A2 90:A2 95:A2
+
+GAME Idaho State Bengals@Southern Utah Thunderbirds
+H Southern Utah Thunderbirds: 22 48
+H Idaho State Bengals: 52 34
+
+GAME Weber State Wildcats@Utah Tech Trailblazers
+H Utah Tech Trailblazers: 41 41
+H Weber State Wildcats: 38 39
+RACE 5:H1 10:H1 15:H1 20:H1 25:A1 30:A1 35:A1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME UC Santa Barbara Gauchos@Cal State Bakersfield
+H Cal State Bakersfield: 32 40
+H UC Santa Barbara Gauchos: 32 35
+
+GAME Cal Poly Mustangs@Cal St Northridge
+H Cal St Northridge: 45 51
+H Cal Poly Mustangs: 40 52
+
+GAME UC Riverside Highlanders@UC Irvine Anteaters
+H UC Irvine Anteaters: 40 47
+H UC Riverside Highlanders: 21 57
+
+GAME Utah Valley State Wolverines@Long Beach State Beach
+H Long Beach State Beach: 39 41
+H Utah Valley State Wolverines: 38 30
+RACE 5:A1 10:A1 15:H1 20:H1 25:A1 30:A1 35:H1 40:H2 45:H2 50:A2 55:A2 60:A2 65:A2 70:H2 75:H2 80:H2
+
+GAME Sacramento State Hornets@Cal State Fullerton Titans
+H Cal State Fullerton Titans: 44 50
+H Sacramento State Hornets: 35 49
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Eastern Washington Eagles@Portland State Vikings
+H Portland State Vikings: 42 44
+H Eastern Washington Eagles: 29 42
+
+GAME California Baptist Lancers@UC San Diego Tritons
+H UC San Diego Tritons: 36 41
+H California Baptist Lancers: 31 52
+RACE 5:A1 10:A1 15:A1 20:H1 25:H1 30:H1 35:H1 40:A2 45:A2 50:A2 55:A2 60:H2 65:A2 70:A2 75:A2 80:A2

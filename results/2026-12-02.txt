@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-02 (US Eastern date) from ESPN scoreboard, fetched 2026-12-03 18:08Z
+# NCAAB results 2026-12-02 (US Eastern date) from ESPN scoreboard, fetched 2026-12-04 17:13Z
 
 GAME Central Arkansas Bears@Houston Cougars
 H Houston Cougars: 37 40
