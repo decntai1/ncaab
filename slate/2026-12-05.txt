@@ -1,4 +1,4 @@
-# NCAAB slate 2026-12-05 (US Eastern date) from ESPN scoreboard, fetched 2026-12-04 21:00Z
+# NCAAB slate 2026-12-05 (US Eastern date) from ESPN scoreboard, fetched 2026-12-04 23:14Z
 
 GAME Arizona Wildcats@St. John´s Red Storm
 
