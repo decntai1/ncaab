@@ -1,4 +1,4 @@
-# NCAAB slate 2026-12-04 (US Eastern date) from ESPN scoreboard, fetched 2026-12-04 18:21Z
+# NCAAB slate 2026-12-04 (US Eastern date) from ESPN scoreboard, fetched 2026-12-04 21:00Z
 
 GAME Jarvis Christian Bulldogs@Prairie View A&M Panthers
 
