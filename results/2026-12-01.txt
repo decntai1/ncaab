@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-01 (US Eastern date) from ESPN scoreboard, fetched 2026-12-04 17:12Z
+# NCAAB results 2026-12-01 (US Eastern date) from ESPN scoreboard, fetched 2026-12-04 18:20Z
 
 GAME Duke Blue Devils@Florida Gators
 H Florida Gators: 32 31
