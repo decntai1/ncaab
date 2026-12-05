@@ -1,46 +1,12 @@
-# NCAAB slate 2026-12-05 (US Eastern date) from ESPN scoreboard, fetched 2026-12-05 18:23Z
+# NCAAB slate 2026-12-05 (US Eastern date) from ESPN scoreboard, fetched 2026-12-05 20:42Z
 
-GAME Arizona Wildcats@St. John´s Red Storm
-
-GAME Louisville Cardinals@Michigan Wolverines
-NEUTRAL
-
-GAME Nebraska Cornhuskers@Creighton Bluejays
-
-GAME Memphis Tigers@Baylor Bears
-
-GAME Dayton Flyers@Florida State Seminoles
-
-GAME Providence Friars@Rhode Island Rams
-
-GAME Arizona State Sun Devils@Oklahoma Sooners
-NEUTRAL
-
-GAME Florida Atlantic Owls@St Bonaventure Bonnies
-
-GAME Christendom Crusaders@Liberty Flames
-
-GAME Stony Brook Seawolves@Maine Black Bears
-
-GAME Appalachian State Mountaineers@Kentucky Wildcats
-
-GAME Johnson C. Smith Golden Bulls@Georgia Southern Eagles
-
-GAME Holy Cross Crusaders@Stonehill Skyhawks
-
-GAME Youngstown State Penguins@Robert Morris Colonials
-
-GAME Northern Kentucky Norse@Detroit Mercy Titans
-
-GAME East Tennessee State Buccaneers@VMI Keydets
-
-GAME Citadel Bulldogs@Western Carolina Catamounts
-
-GAME Queens Royals@Gardner-Webb Runnin´Bulldogs
-
-GAME Eastern Michigan Eagles@Ball State Cardinals
+GAME Drake Bulldogs@Michigan State Spartans
 
 GAME Hofstra Pride@LSU Tigers
+
+GAME Tarleton State Texans@Pittsburgh Panthers
+
+GAME Eastern Michigan Eagles@Ball State Cardinals
 
 GAME La Salle Explorers@Drexel Dragons
 
@@ -92,8 +58,6 @@ GAME TCU Horned Frogs@Notre Dame Fighting Irish
 
 GAME Radford Highlanders@East Carolina Pirates
 
-GAME Kansas Christian Falcons@Central Arkansas Bears
-
 GAME Georgia State Panthers@Louisiana–Monroe Warhawks
 
 GAME Furman Paladins@North Carolina Greensboro Spartans
@@ -106,11 +70,7 @@ GAME Wisconsin Badgers@Marquette Golden Eagles
 
 GAME New Mexico State Aggies@New Mexico Lobos
 
-GAME Drake Bulldogs@Michigan State Spartans
-
 GAME Southern University Jaguars@Fresno St Bulldogs
-
-GAME Tarleton State Texans@Pittsburgh Panthers
 
 GAME UTSA Roadrunners@South Alabama Jaguars
 
@@ -125,6 +85,46 @@ GAME Wisconsin Milwaukee Panthers@Northern Illinois Huskies
 GAME Ohio Bobcats@Central Michigan Chippewas
 
 GAME Saint Mary's Gaels@Oklahoma State Cowboys
+
+GAME Arizona Wildcats@St. John´s Red Storm
+
+GAME Louisville Cardinals@Michigan Wolverines
+NEUTRAL
+
+GAME Nebraska Cornhuskers@Creighton Bluejays
+
+GAME Memphis Tigers@Baylor Bears
+
+GAME Dayton Flyers@Florida State Seminoles
+
+GAME Providence Friars@Rhode Island Rams
+
+GAME Arizona State Sun Devils@Oklahoma Sooners
+NEUTRAL
+
+GAME Florida Atlantic Owls@St Bonaventure Bonnies
+
+GAME Christendom Crusaders@Liberty Flames
+
+GAME Stony Brook Seawolves@Maine Black Bears
+
+GAME Appalachian State Mountaineers@Kentucky Wildcats
+
+GAME Johnson C. Smith Golden Bulls@Georgia Southern Eagles
+
+GAME Holy Cross Crusaders@Stonehill Skyhawks
+
+GAME Youngstown State Penguins@Robert Morris Colonials
+
+GAME Northern Kentucky Norse@Detroit Mercy Titans
+
+GAME East Tennessee State Buccaneers@VMI Keydets
+
+GAME Citadel Bulldogs@Western Carolina Catamounts
+
+GAME Queens Royals@Gardner-Webb Runnin´Bulldogs
+
+GAME Kansas Christian Falcons@Central Arkansas Bears
 
 GAME Alfred State Pioneers@Binghamton Bearcats
 
@@ -213,7 +213,8 @@ GAME Charleston Southern Buccaneers@South Carolina State Bulldogs
 
 GAME UMass Lowell River Hawks@Boston College Eagles
 
-GAME St. Joseph`s Hawks@Villanova Wildcats
+GAME Villanova Wildcats@St. Joseph`s Hawks
+NEUTRAL
 
 GAME Texas A&M–Commerce Lions@SFA Lumberjacks
 
