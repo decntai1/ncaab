@@ -1,9 +1,11 @@
-# NCAAB slate 2026-12-05 (US Eastern date) from ESPN scoreboard, fetched 2026-12-04 23:14Z
+# NCAAB slate 2026-12-05 (US Eastern date) from ESPN scoreboard, fetched 2026-12-05 18:23Z
 
 GAME Arizona Wildcats@St. John´s Red Storm
 
 GAME Louisville Cardinals@Michigan Wolverines
 NEUTRAL
+
+GAME Nebraska Cornhuskers@Creighton Bluejays
 
 GAME Memphis Tigers@Baylor Bears
 
@@ -15,8 +17,6 @@ GAME Arizona State Sun Devils@Oklahoma Sooners
 NEUTRAL
 
 GAME Florida Atlantic Owls@St Bonaventure Bonnies
-
-GAME Nebraska Cornhuskers@Creighton Bluejays
 
 GAME Christendom Crusaders@Liberty Flames
 

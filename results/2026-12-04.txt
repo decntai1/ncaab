@@ -1,0 +1,102 @@
+# NCAAB results 2026-12-04 (US Eastern date) from ESPN scoreboard, fetched 2026-12-05 18:23Z
+
+GAME Connecticut Huskies@Illinois Fighting Illini
+NEUTRAL
+H Illinois Fighting Illini: 49 41
+H Connecticut Huskies: 35 33
+
+GAME Harvard Crimson@Duke Blue Devils
+H Duke Blue Devils: 35 43
+H Harvard Crimson: 28 18
+
+GAME Jarvis Christian Bulldogs@Prairie View A&M Panthers
+H Prairie View A&M Panthers: 43 44
+H Jarvis Christian Bulldogs: 23 15
+
+GAME Columbia Lions@New Haven Chargers
+H New Haven Chargers: 34 30
+H Columbia Lions: 24 55
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H2 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2
+
+GAME Grambling St Tigers@Tennessee State Tigers
+NEUTRAL
+H Tennessee State Tigers: 26 38
+H Grambling St Tigers: 27 29
+RACE 5:H1 10:A1 15:A1 20:A1 25:A1 30:A2 35:A2 40:H2 45:H2 50:H2 55:H2 60:H2
+
+GAME Brown Bears@Bryant Bulldogs
+H Bryant Bulldogs: 31 33
+H Brown Bears: 41 26
+RACE 5:H1 10:H1 15:H1 20:A1 25:A1 30:A1 35:A1 40:A1 45:A2 50:A2 55:A2 60:A2 65:A2
+
+GAME Mount St. Mary`s Mountaineers@Niagara Purple Eagles
+H Niagara Purple Eagles: 37 34
+H Mount St. Mary`s Mountaineers: 23 41
+
+GAME Merrimack Warriors@Siena Saints
+H Siena Saints: 38 40
+H Merrimack Warriors: 31 44
+
+GAME Sacred Heart Pioneers@Marist Red Foxes
+H Marist Red Foxes: 23 31
+H Sacred Heart Pioneers: 31 32
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A2 40:A2 45:A2 50:A2 55:A2 60:A2
+
+GAME Manhattan Jaspers@Fairfield Stags
+H Fairfield Stags: 37 44
+H Manhattan Jaspers: 31 39
+
+GAME Quinnipiac Bobcats@Iona Gaels
+H Iona Gaels: 35 31 5 15
+H Quinnipiac Bobcats: 31 35 5 11
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:A2 55:H2 60:H2 65:H2 70:A3 75:H4 80:H4 85:H4
+
+GAME Wagner Seahawks@High Point Panthers
+H High Point Panthers: 37 42
+H Wagner Seahawks: 20 26
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME Rider Broncs@Canisius Golden Griffins
+H Canisius Golden Griffins: 26 33
+H Rider Broncs: 35 35
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2
+
+GAME Lafayette College Leopards@Fairleigh Dickinson Knights
+H Fairleigh Dickinson Knights: 41 37
+H Lafayette College Leopards: 39 35
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:A1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME Kansas State Wildcats@Seton Hall Pirates
+H Seton Hall Pirates: 34 38
+H Kansas State Wildcats: 35 22
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:A1 35:A1 40:A2 45:A2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME Augustana (IL) Vikings@Chicago Ramblers
+H Chicago Ramblers: 40 46
+H Augustana (IL) Vikings: 27 19
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Wartburg Knights@Northern Iowa Panthers
+H Northern Iowa Panthers: 47 35
+H Wartburg Knights: 28 34
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME Bradley Braves@North Texas Mean Green
+H North Texas Mean Green: 34 42
+H Bradley Braves: 25 24
+
+GAME Sam Houston State Bearkats@Rice Owls
+H Rice Owls: 40 39
+H Sam Houston State Bearkats: 36 35
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:H1 35:A1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME Florida A&M Rattlers@Norfolk State Spartans
+NEUTRAL
+H Norfolk State Spartans: 37 33
+H Florida A&M Rattlers: 25 34
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME Hawai'i Rainbow Warriors@Loyola Marymount Lions
+H Loyola Marymount Lions: 26 30
+H Hawai'i Rainbow Warriors: 35 26
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A2 45:A2 50:A2 55:A2 60:A2
