@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-05 (US Eastern date) from ESPN scoreboard, fetched 2026-12-06 06:07Z
+# NCAAB results 2026-12-05 (US Eastern date) from ESPN scoreboard, fetched 2026-12-06 18:11Z
 
 GAME Texas State Bobcats@Houston Cougars
 H Houston Cougars: 26 47
@@ -17,6 +17,11 @@ H Louisville Cardinals: 29 45
 GAME Drake Bulldogs@Michigan State Spartans
 H Michigan State Spartans: 38 39
 H Drake Bulldogs: 34 33
+
+GAME Gonzaga Bulldogs@UCLA Bruins
+NEUTRAL
+H UCLA Bruins: 39 34 16
+H Gonzaga Bulldogs: 25 48 8
 
 GAME Hofstra Pride@LSU Tigers
 H LSU Tigers: 44 42
