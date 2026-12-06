@@ -1,4 +1,4 @@
-# NCAAB slate 2026-12-07 (US Eastern date) from ESPN scoreboard, fetched 2026-12-06 20:44Z
+# NCAAB slate 2026-12-07 (US Eastern date) from ESPN scoreboard, fetched 2026-12-06 22:47Z
 
 GAME Southern Virginia Knights@Western Carolina Catamounts
 
