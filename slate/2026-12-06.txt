@@ -1,27 +1,4 @@
-# NCAAB slate 2026-12-06 (US Eastern date) from ESPN scoreboard, fetched 2026-12-06 18:12Z
-
-GAME Vermont Catamounts@Florida Gators
-
-GAME Maryland Terrapins@Ohio State Buckeyes
-
-GAME UT Martin Skyhawks@South Carolina Gamecocks
-
-GAME Fairfield Stags@Merrimack Warriors
-
-GAME Southern Indiana Screaming Eagles@Indiana State Sycamores
-
-GAME Marist Red Foxes@Iona Gaels
-
-GAME Princeton Tigers@Northeastern Huskies
-
-GAME Mount St. Mary`s Mountaineers@Canisius Golden Griffins
-
-GAME Le Moyne Dolphins@Clemson Tigers
-
-GAME American Eagles@Central Florida Knights
-
-GAME Wake Forest Deacons@Massachusetts Minutemen
-NEUTRAL
+# NCAAB slate 2026-12-06 (US Eastern date) from ESPN scoreboard, fetched 2026-12-06 20:44Z
 
 GAME North Alabama Lions@NC Charlotte 49ers
 
@@ -52,6 +29,29 @@ GAME Arkansas Little Rock Trojans@Arkansas State Red Wolves
 GAME Calumet St. Joseph Crimson Wave@Illinois Chicago Flames
 
 GAME Butler Bulldogs@North Carolina Tar Heels
+
+GAME Vermont Catamounts@Florida Gators
+
+GAME Maryland Terrapins@Ohio State Buckeyes
+
+GAME UT Martin Skyhawks@South Carolina Gamecocks
+
+GAME Fairfield Stags@Merrimack Warriors
+
+GAME Southern Indiana Screaming Eagles@Indiana State Sycamores
+
+GAME Marist Red Foxes@Iona Gaels
+
+GAME Princeton Tigers@Northeastern Huskies
+
+GAME Mount St. Mary`s Mountaineers@Canisius Golden Griffins
+
+GAME Le Moyne Dolphins@Clemson Tigers
+
+GAME American Eagles@Central Florida Knights
+
+GAME Wake Forest Deacons@Massachusetts Minutemen
+NEUTRAL
 
 GAME Brown Bears@Central Connecticut Blue Devils
 NEUTRAL
