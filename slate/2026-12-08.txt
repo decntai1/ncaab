@@ -1,0 +1,115 @@
+# NCAAB slate 2026-12-08 (US Eastern date) from ESPN scoreboard, fetched 2026-12-07 10:48Z
+
+GAME Bucknell Bison@Maryland Baltimore
+
+GAME Alabama Crimson Tide@Houston Cougars
+NEUTRAL
+
+GAME Wagner Seahawks@St. John´s Red Storm
+
+GAME SUNY Canton Roos@Stony Brook Seawolves
+
+GAME Bob Jones Bruins@Winthrop Eagles
+
+GAME Denver Pioneers@Kansas City Roos
+
+GAME Bethune-Cookman Wildcats@Virginia Cavaliers
+
+GAME Illinois Fighting Illini@Minnesota Golden Gophers
+
+GAME Mississippi Valley Devils@Connecticut Huskies
+
+GAME St. Ambrose Fighting Bees@Western Illinois Leathernecks
+
+GAME Mission Patriots@Lindenwood Lions
+
+GAME Defiance Yellow Jackets@Northern Kentucky Norse
+
+GAME Evansville Purple Aces@Ball State Cardinals
+
+GAME Presbyterian Blue Hose@East Tennessee State Buccaneers
+
+GAME La Salle Explorers@Monmouth Hawks
+
+GAME Bryant & Stratton-Albany Bobcats@Princeton Tigers
+
+GAME Hofstra Pride@Columbia Lions
+
+GAME Albany Great Danes@Cornell Big Red
+
+GAME Johnson & Wales Griffins@Holy Cross Crusaders
+
+GAME Loyola Maryland Greyhounds@Manhattan Jaspers
+
+GAME Point Skyhawks@Chattanooga Mocs
+
+GAME Boston University Terriers@St. Joseph`s Hawks
+
+GAME Morgan State Bears@George Mason Patriots
+
+GAME Liu Sharks@Notre Dame Fighting Irish
+
+GAME Belmont Bruins@UAB Blazers
+
+GAME Hampton Pirates@Wake Forest Deacons
+
+GAME Colgate Raiders@Syracuse Orange
+
+GAME Fairfield Stags@Providence Friars
+
+GAME Nebraska-Omaha Mavericks@Texas Tech Red Raiders
+
+GAME Bryant Bulldogs@Kentucky Wildcats
+
+GAME Binghamton Bearcats@Delaware State Hornets
+
+GAME Jackson State Tigers@UT Austin Longhorns
+
+GAME Nebraska Cornhuskers@Penn State Nittany Lions
+
+GAME UNT Dallas Trailblazers@Tarleton State Texans
+
+GAME Saint Xavier Cougars@Valparaiso Beacons
+
+GAME Wisconsin Green Bay Phoenix@Bradley Braves
+
+GAME Wisconsin Milwaukee Panthers@South Dakota State Jackrabbits
+
+GAME UT Rio Grande Valley Vaqueros@Texas State Bobcats
+
+GAME Alabama State Hornets@TCU Horned Frogs
+
+GAME UTSA Roadrunners@Southern Methodist Mustangs
+
+GAME Georgia Bulldogs@Duke Blue Devils
+NEUTRAL
+
+GAME Oakland Golden Grizzlies@Arkansas Razorbacks
+
+GAME North Dakota State Bison@Idaho Vandals
+
+GAME Queens Royals@Colorado State Rams
+
+GAME South Dakota Coyotes@Montana Grizzlies
+
+GAME Purdue Boilermakers@Wisconsin Badgers
+
+GAME Northwest University Eagles@Eastern Washington Eagles
+
+GAME Northwestern State Demons@Grand Canyon Antelopes
+
+GAME IUPUI Jaguars@Kansas State Wildcats
+
+GAME Maine Black Bears@DePaul Blue Demons
+
+GAME USC Trojans@San Diego Toreros
+
+GAME Grace (CA) Talons@San Francisco Dons
+
+GAME Southern Utah Thunderbirds@Washington Huskies
+
+GAME Evergreen State Geoducks@Portland State Vikings
+
+GAME Mercer Bears@Arizona State Sun Devils
+
+GAME Long Beach State Beach@San Jose State Spartans
