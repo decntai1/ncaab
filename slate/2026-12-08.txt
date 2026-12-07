@@ -1,4 +1,4 @@
-# NCAAB slate 2026-12-08 (US Eastern date) from ESPN scoreboard, fetched 2026-12-07 10:48Z
+# NCAAB slate 2026-12-08 (US Eastern date) from ESPN scoreboard, fetched 2026-12-07 23:15Z
 
 GAME Bucknell Bison@Maryland Baltimore
 
@@ -13,9 +13,9 @@ GAME Bob Jones Bruins@Winthrop Eagles
 
 GAME Denver Pioneers@Kansas City Roos
 
-GAME Bethune-Cookman Wildcats@Virginia Cavaliers
-
 GAME Illinois Fighting Illini@Minnesota Golden Gophers
+
+GAME Bethune-Cookman Wildcats@Virginia Cavaliers
 
 GAME Mississippi Valley Devils@Connecticut Huskies
 

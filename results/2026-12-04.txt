@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-04 (US Eastern date) from ESPN scoreboard, fetched 2026-12-07 10:47Z
+# NCAAB results 2026-12-04 (US Eastern date) from ESPN scoreboard, fetched 2026-12-07 23:14Z
 
 GAME Connecticut Huskies@Illinois Fighting Illini
 NEUTRAL
