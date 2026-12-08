@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-05 (US Eastern date) from ESPN scoreboard, fetched 2026-12-07 23:14Z
+# NCAAB results 2026-12-05 (US Eastern date) from ESPN scoreboard, fetched 2026-12-08 02:18Z
 
 GAME Texas State Bobcats@Houston Cougars
 H Houston Cougars: 26 47
