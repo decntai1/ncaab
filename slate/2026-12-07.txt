@@ -1,22 +1,8 @@
-# NCAAB slate 2026-12-07 (US Eastern date) from ESPN scoreboard, fetched 2026-12-08 02:19Z
-
-GAME William & Mary Tribe@Ole Miss Rebels
-
-GAME Mercyhurst Lakers@Coppin State Eagles
-
-GAME Welch Flames@Tennessee Tech Golden Eagles
-
-GAME Texas A&M-Corpus Christi Islanders@New Orleans Privateers
-
-GAME Incarnate Word Cardinals@McNeese State
-
-GAME Florida Gulf Coast Eagles@Loyola Marymount Lions
-
-GAME West Coast Baptist Eagles@Montana State Bobcats
-
-GAME Alabama State Hornets@Oklahoma Sooners
+# NCAAB slate 2026-12-07 (US Eastern date) from ESPN scoreboard, fetched 2026-12-08 05:00Z
 
 GAME Indiana Hoosiers@Iowa Hawkeyes
+
+GAME William & Mary Tribe@Ole Miss Rebels
 
 GAME Southern Virginia Knights@Western Carolina Catamounts
 
@@ -34,8 +20,22 @@ GAME Houston Christian Huskies@SE Louisiana Lions
 
 GAME NC Central Eagles@VCU Rams
 
+GAME Mercyhurst Lakers@Coppin State Eagles
+
 GAME Warren Wilson Owls@Charleston Southern Buccaneers
 
 GAME Fairleigh Dickinson Knights@Fordham Rams
 
 GAME Alabama A&M Bulldogs@Mississippi State Bulldogs
+
+GAME Welch Flames@Tennessee Tech Golden Eagles
+
+GAME Texas A&M-Corpus Christi Islanders@New Orleans Privateers
+
+GAME Incarnate Word Cardinals@McNeese State
+
+GAME Florida Gulf Coast Eagles@Loyola Marymount Lions
+
+GAME West Coast Baptist Eagles@Montana State Bobcats
+
+GAME Alabama State Hornets@Oklahoma Sooners
