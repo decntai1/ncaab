@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-05 (US Eastern date) from ESPN scoreboard, fetched 2026-12-08 04:59Z
+# NCAAB results 2026-12-05 (US Eastern date) from ESPN scoreboard, fetched 2026-12-08 21:33Z
 
 GAME Texas State Bobcats@Houston Cougars
 H Houston Cougars: 26 47
@@ -103,9 +103,8 @@ H Holy Cross Crusaders: 25 37 6
 RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:H2 35:A2 40:A2 45:A2 50:A2 55:A2 60:A2 65:A3 70:H3
 
 GAME Youngstown State Penguins@Robert Morris Colonials
-H Robert Morris Colonials: 19 40
+H Robert Morris Colonials: 19 38
 H Youngstown State Penguins: 38 31
-RACE 5:H1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2
 
 GAME Northern Kentucky Norse@Detroit Mercy Titans
 H Detroit Mercy Titans: 34 29

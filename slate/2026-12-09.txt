@@ -1,0 +1,112 @@
+# NCAAB slate 2026-12-09 (US Eastern date) from ESPN scoreboard, fetched 2026-12-08 21:34Z
+
+GAME UMass Lowell River Hawks@Sacred Heart Pioneers
+
+GAME Washington State Cougars@Weber State Wildcats
+
+GAME Sam Houston State Bearkats@Denver Pioneers
+NEUTRAL
+
+GAME Dillard Blue Devils@Tulane Green Waves
+
+GAME West Virginia Mountaineers@Pittsburgh Panthers
+NEUTRAL
+
+GAME Georgia Southern Eagles@Wofford Terriers
+
+GAME Wheaton (MA) WHEATON (MA)@Brown Bears
+
+GAME Cheyney (PA) Wolves@Temple Owls
+
+GAME Michigan Wolverines@Rutgers Scarlet Knights
+
+GAME Eastern Illinois Panthers@Kansas City Roos
+
+GAME Rider Broncs@Georgetown Hoyas
+
+GAME Bryant & Stratton-Syracuse Bobcats@Cornell Big Red
+
+GAME Voorhees Tigers@College of Charleston Cougars
+
+GAME Cornerstone CORNERSTNE@Wright State Raiders
+
+GAME Kennesaw State Owls@Georgia State Panthers
+
+GAME North Dakota Fighting Hawks@SIU Edwardsville Cougars
+
+GAME Apprentice School Builders@Norfolk State Spartans
+
+GAME Rhode Island College Anchormen@Yale Bulldogs
+
+GAME Barry Buccaneers@Florida Atlantic Owls
+
+GAME James Madison Dukes@North Carolina A&T Aggies
+
+GAME NJIT Highlanders@New Haven Chargers
+
+GAME Citadel Bulldogs@Georgia Tech Yellow Jackets
+
+GAME Jacksonville Dolphins@South Florida Bulls
+
+GAME C. Carolina Chanticleers@East Carolina Pirates
+
+GAME St Bonaventure Bonnies@Siena Saints
+
+GAME American Eagles@George Washington Revolutionaries
+
+GAME Kent State Golden Flashes@Central Michigan Chippewas
+
+GAME Eastern Michigan Eagles@Toledo Rockets
+
+GAME Western Michigan Broncos@Massachusetts Minutemen
+
+GAME Purdue Fort Wayne Mastodons@Xavier Musketeers
+
+GAME Arkansas Baptist Buffaloes@Louisiana Tech Bulldogs
+
+GAME UT Martin Skyhawks@North Alabama Lions
+
+GAME Texas Arlington Mavericks@SFA Lumberjacks
+
+GAME Campbell Fighting Camels@Davidson Wildcats
+
+GAME New Hampshire Wildcats@Marquette Golden Eagles
+
+GAME Jarvis Christian Bulldogs@Grambling St Tigers
+
+GAME Arkansas-Pine Bluff Golden Lions@Murray State Racers
+
+GAME Southeast Missouri State Redhawks@Southern Illinois Salukis
+
+GAME Oakwood Ambassadors@Tennessee State Tigers
+
+GAME Hardin Simmons Cowboys@Abilene Christian Wildcats
+
+GAME Queens Royals@Baylor Bears
+
+GAME Michigan State Spartans@Maryland Terrapins
+
+GAME Duquesne Dukes@Robert Morris Colonials
+NEUTRAL
+
+GAME Western Oregon Wolves@Oregon Ducks
+
+GAME Incarnate Word Cardinals@Gonzaga Bulldogs
+
+GAME California Baptist Lancers@Utah Utes
+
+GAME Cal St Northridge@Fresno St Bulldogs
+
+GAME Northeastern Huskies@Boston College Eagles
+
+GAME Prairie View A&M Panthers@Pepperdine Waves
+
+GAME Utah State Aggies@Brigham Young Cougars
+
+GAME Bethesda Flames@Sacramento State Hornets
+
+GAME New Mexico State Aggies@Saint Mary's Gaels
+
+GAME Loyola Marymount Lions@Nevada Wolf Pack
+
+GAME Hawaiʻi Hilo Vulcans@Hawai'i Rainbow Warriors
