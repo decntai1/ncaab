@@ -1,4 +1,4 @@
-# NCAAB slate 2026-12-09 (US Eastern date) from ESPN scoreboard, fetched 2026-12-08 23:39Z
+# NCAAB slate 2026-12-09 (US Eastern date) from ESPN scoreboard, fetched 2026-12-09 01:51Z
 
 GAME UMass Lowell River Hawks@Sacred Heart Pioneers
 

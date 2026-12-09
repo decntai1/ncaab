@@ -1,27 +1,20 @@
-# NCAAB slate 2026-12-08 (US Eastern date) from ESPN scoreboard, fetched 2026-12-08 23:39Z
+# NCAAB slate 2026-12-08 (US Eastern date) from ESPN scoreboard, fetched 2026-12-09 01:51Z
 
-GAME Bucknell Bison@Maryland Baltimore
+GAME Illinois Fighting Illini@Minnesota Golden Gophers
 
-GAME Alabama Crimson Tide@Houston Cougars
-NEUTRAL
+GAME Jackson State Tigers@UT Austin Longhorns
 
 GAME Wagner Seahawks@St. John´s Red Storm
 
-GAME SUNY Canton Roos@Stony Brook Seawolves
-
-GAME Bob Jones Bruins@Winthrop Eagles
-
-GAME Denver Pioneers@Kansas City Roos
-
-GAME Illinois Fighting Illini@Minnesota Golden Gophers
+GAME Nebraska-Omaha Mavericks@Texas Tech Red Raiders
 
 GAME Bethune-Cookman Wildcats@Virginia Cavaliers
 
 GAME Mississippi Valley Devils@Connecticut Huskies
 
-GAME St. Ambrose Fighting Bees@Western Illinois Leathernecks
+GAME Nebraska Cornhuskers@Penn State Nittany Lions
 
-GAME Mission Patriots@Lindenwood Lions
+GAME St. Ambrose Fighting Bees@Western Illinois Leathernecks
 
 GAME Defiance Yellow Jackets@Northern Kentucky Norse
 
@@ -37,11 +30,7 @@ GAME Hofstra Pride@Columbia Lions
 
 GAME Albany Great Danes@Cornell Big Red
 
-GAME Johnson & Wales Griffins@Holy Cross Crusaders
-
 GAME Loyola Maryland Greyhounds@Manhattan Jaspers
-
-GAME Point Skyhawks@Chattanooga Mocs
 
 GAME Boston University Terriers@St. Joseph`s Hawks
 
@@ -57,15 +46,9 @@ GAME Colgate Raiders@Syracuse Orange
 
 GAME Fairfield Stags@Providence Friars
 
-GAME Nebraska-Omaha Mavericks@Texas Tech Red Raiders
-
 GAME Bryant Bulldogs@Kentucky Wildcats
 
 GAME Binghamton Bearcats@Delaware State Hornets
-
-GAME Jackson State Tigers@UT Austin Longhorns
-
-GAME Nebraska Cornhuskers@Penn State Nittany Lions
 
 GAME UNT Dallas Trailblazers@Tarleton State Texans
 
@@ -80,6 +63,23 @@ GAME UT Rio Grande Valley Vaqueros@Texas State Bobcats
 GAME Alabama State Hornets@TCU Horned Frogs
 
 GAME UTSA Roadrunners@Southern Methodist Mustangs
+
+GAME Alabama Crimson Tide@Houston Cougars
+NEUTRAL
+
+GAME Bucknell Bison@Maryland Baltimore
+
+GAME SUNY Canton Roos@Stony Brook Seawolves
+
+GAME Bob Jones Bruins@Winthrop Eagles
+
+GAME Denver Pioneers@Kansas City Roos
+
+GAME Mission Patriots@Lindenwood Lions
+
+GAME Johnson & Wales Griffins@Holy Cross Crusaders
+
+GAME Point Skyhawks@Chattanooga Mocs
 
 GAME Georgia Bulldogs@Duke Blue Devils
 NEUTRAL
