@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-07 (US Eastern date) from ESPN scoreboard, fetched 2026-12-09 13:45Z
+# NCAAB results 2026-12-07 (US Eastern date) from ESPN scoreboard, fetched 2026-12-10 00:21Z
 
 GAME Indiana Hoosiers@Iowa Hawkeyes
 H Iowa Hawkeyes: 33 38

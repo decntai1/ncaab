@@ -1,13 +1,4 @@
-# NCAAB slate 2026-12-09 (US Eastern date) from ESPN scoreboard, fetched 2026-12-09 13:46Z
-
-GAME UMass Lowell River Hawks@Sacred Heart Pioneers
-
-GAME Washington State Cougars@Weber State Wildcats
-
-GAME Sam Houston State Bearkats@Denver Pioneers
-NEUTRAL
-
-GAME Dillard Blue Devils@Tulane Green Waves
+# NCAAB slate 2026-12-09 (US Eastern date) from ESPN scoreboard, fetched 2026-12-10 00:21Z
 
 GAME West Virginia Mountaineers@Pittsburgh Panthers
 NEUTRAL
@@ -61,6 +52,15 @@ GAME Eastern Michigan Eagles@Toledo Rockets
 GAME Western Michigan Broncos@Massachusetts Minutemen
 
 GAME Purdue Fort Wayne Mastodons@Xavier Musketeers
+
+GAME UMass Lowell River Hawks@Sacred Heart Pioneers
+
+GAME Washington State Cougars@Weber State Wildcats
+
+GAME Sam Houston State Bearkats@Denver Pioneers
+NEUTRAL
+
+GAME Dillard Blue Devils@Tulane Green Waves
 
 GAME Arkansas Baptist Buffaloes@Louisiana Tech Bulldogs
 
