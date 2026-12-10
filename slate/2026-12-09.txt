@@ -1,7 +1,41 @@
-# NCAAB slate 2026-12-09 (US Eastern date) from ESPN scoreboard, fetched 2026-12-10 00:21Z
+# NCAAB slate 2026-12-09 (US Eastern date) from ESPN scoreboard, fetched 2026-12-10 03:21Z
+
+GAME Michigan State Spartans@Maryland Terrapins
+
+GAME Utah State Aggies@Brigham Young Cougars
+
+GAME Robert Morris Colonials@Duquesne Dukes
+NEUTRAL
+
+GAME Western Oregon Wolves@Oregon Ducks
+
+GAME Incarnate Word Cardinals@Gonzaga Bulldogs
+
+GAME California Baptist Lancers@Utah Utes
+
+GAME Cal St Northridge@Fresno St Bulldogs
+
+GAME Northeastern Huskies@Boston College Eagles
+
+GAME Prairie View A&M Panthers@Pepperdine Waves
+
+GAME Bethesda Flames@Sacramento State Hornets
+
+GAME New Mexico State Aggies@Saint Mary's Gaels
+
+GAME Loyola Marymount Lions@Nevada Wolf Pack
 
 GAME West Virginia Mountaineers@Pittsburgh Panthers
 NEUTRAL
+
+GAME UMass Lowell River Hawks@Sacred Heart Pioneers
+
+GAME Washington State Cougars@Weber State Wildcats
+
+GAME Sam Houston State Bearkats@Denver Pioneers
+NEUTRAL
+
+GAME Dillard Blue Devils@Tulane Green Waves
 
 GAME Georgia Southern Eagles@Wofford Terriers
 
@@ -53,15 +87,6 @@ GAME Western Michigan Broncos@Massachusetts Minutemen
 
 GAME Purdue Fort Wayne Mastodons@Xavier Musketeers
 
-GAME UMass Lowell River Hawks@Sacred Heart Pioneers
-
-GAME Washington State Cougars@Weber State Wildcats
-
-GAME Sam Houston State Bearkats@Denver Pioneers
-NEUTRAL
-
-GAME Dillard Blue Devils@Tulane Green Waves
-
 GAME Arkansas Baptist Buffaloes@Louisiana Tech Bulldogs
 
 GAME UT Martin Skyhawks@North Alabama Lions
@@ -83,30 +108,5 @@ GAME Oakwood Ambassadors@Tennessee State Tigers
 GAME Hardin Simmons Cowboys@Abilene Christian Wildcats
 
 GAME Queens Royals@Baylor Bears
-
-GAME Michigan State Spartans@Maryland Terrapins
-
-GAME Duquesne Dukes@Robert Morris Colonials
-NEUTRAL
-
-GAME Western Oregon Wolves@Oregon Ducks
-
-GAME Incarnate Word Cardinals@Gonzaga Bulldogs
-
-GAME California Baptist Lancers@Utah Utes
-
-GAME Cal St Northridge@Fresno St Bulldogs
-
-GAME Northeastern Huskies@Boston College Eagles
-
-GAME Prairie View A&M Panthers@Pepperdine Waves
-
-GAME Utah State Aggies@Brigham Young Cougars
-
-GAME Bethesda Flames@Sacramento State Hornets
-
-GAME New Mexico State Aggies@Saint Mary's Gaels
-
-GAME Loyola Marymount Lions@Nevada Wolf Pack
 
 GAME Hawaiʻi Hilo Vulcans@Hawai'i Rainbow Warriors

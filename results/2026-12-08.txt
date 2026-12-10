@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-08 (US Eastern date) from ESPN scoreboard, fetched 2026-12-10 00:21Z
+# NCAAB results 2026-12-08 (US Eastern date) from ESPN scoreboard, fetched 2026-12-10 03:21Z
 
 GAME Alabama Crimson Tide@Houston Cougars
 NEUTRAL
