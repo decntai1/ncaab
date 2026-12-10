@@ -1,0 +1,36 @@
+# NCAAB slate 2026-12-11 (US Eastern date) from ESPN scoreboard, fetched 2026-12-10 06:16Z
+
+GAME Brescia Bearcats@Evansville Purple Aces
+
+GAME Denver Pioneers@UTSA Roadrunners
+
+GAME Cumberland Phoenix@North Alabama Lions
+
+GAME Kentucky Christian Knights@Liberty Flames
+
+GAME South Carolina State Bulldogs@Northern Kentucky Norse
+
+GAME North Carolina Greensboro Spartans@North Carolina State Wolfpack
+
+GAME Army Black Knights@Columbia Lions
+
+GAME Tennessee State Tigers@Western Illinois Leathernecks
+
+GAME NC Central Eagles@Drake Bulldogs
+
+GAME Tennessee Volunteers@Purdue Boilermakers
+
+GAME Wyoming Cowboys@Colorado State Rams
+
+GAME Grand Canyon Antelopes@Memphis Tigers
+
+GAME Wichita State Shockers@Kansas State Wildcats
+NEUTRAL
+
+GAME Lamar Cardinals@Oregon State Beavers
+
+GAME Prairie View A&M Panthers@San Diego Toreros
+
+GAME Northern Iowa Panthers@UC Irvine Anteaters
+
+GAME Montana State Bobcats@San Diego State Aztecs
