@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-09 (US Eastern date) from ESPN scoreboard, fetched 2026-12-10 06:15Z
+# NCAAB results 2026-12-09 (US Eastern date) from ESPN scoreboard, fetched 2026-12-11 02:52Z
 
 GAME Michigan State Spartans@Maryland Terrapins
 H Maryland Terrapins: 29 37
@@ -253,3 +253,7 @@ H New Mexico State Aggies: 32 41
 GAME Loyola Marymount Lions@Nevada Wolf Pack
 H Nevada Wolf Pack: 32 46
 H Loyola Marymount Lions: 28 40
+
+GAME Hawaiʻi Hilo Vulcans@Hawai'i Rainbow Warriors
+H Hawai'i Rainbow Warriors: 50 42
+H Hawaiʻi Hilo Vulcans: 28 42

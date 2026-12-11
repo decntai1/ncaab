@@ -1,4 +1,18 @@
-# NCAAB slate 2026-12-10 (US Eastern date) from ESPN scoreboard, fetched 2026-12-10 06:16Z
+# NCAAB slate 2026-12-10 (US Eastern date) from ESPN scoreboard, fetched 2026-12-11 02:53Z
+
+GAME Nelson American Indian Warriors@Northern Arizona Lumberjacks
+
+GAME Chicago Ramblers@Howard Bison
+
+GAME Nicholls State Colonels@Rice Owls
+
+GAME North Carolina Asheville Bulldogs@St. Thomas Tommies
+
+GAME Air Force Falcons@Austin Peay Governors
+
+GAME Justice Lions@Utah Tech Trailblazers
+
+GAME Cal State Fullerton Titans@Idaho State Bengals
 
 GAME Lamar Cardinals@Portland Pilots
 
@@ -21,19 +35,5 @@ GAME Bryant Bulldogs@Fordham Rams
 GAME Iowa State Cyclones@Iowa Hawkeyes
 
 GAME Southern Miss Golden Eagles@McNeese State
-
-GAME Nelson American Indian Warriors@Northern Arizona Lumberjacks
-
-GAME Chicago Ramblers@Howard Bison
-
-GAME Nicholls State Colonels@Rice Owls
-
-GAME North Carolina Asheville Bulldogs@St. Thomas Tommies
-
-GAME Air Force Falcons@Austin Peay Governors
-
-GAME Justice Lions@Utah Tech Trailblazers
-
-GAME Cal State Fullerton Titans@Idaho State Bengals
 
 GAME SE Louisiana Lions@California Golden Bears
