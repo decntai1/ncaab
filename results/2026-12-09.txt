@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-09 (US Eastern date) from ESPN scoreboard, fetched 2026-12-11 02:52Z
+# NCAAB results 2026-12-09 (US Eastern date) from ESPN scoreboard, fetched 2026-12-11 05:59Z
 
 GAME Michigan State Spartans@Maryland Terrapins
 H Maryland Terrapins: 29 37

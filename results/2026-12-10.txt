@@ -1,0 +1,85 @@
+# NCAAB results 2026-12-10 (US Eastern date) from ESPN scoreboard, fetched 2026-12-11 05:59Z
+
+GAME Lamar Cardinals@Portland Pilots
+H Portland Pilots: 48 40
+H Lamar Cardinals: 38 41
+
+GAME Bluefield Ramblin' Rams@VMI Keydets
+H VMI Keydets: 36 53
+H Bluefield Ramblin' Rams: 23 23
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Long Beach State Beach@Illinois State Redbirds
+H Illinois State Redbirds: 45 33
+H Long Beach State Beach: 33 21
+
+GAME Spalding Pelicans@Bellarmine Knights
+H Bellarmine Knights: 40 40
+H Spalding Pelicans: 20 24
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME Mount St. Mary`s Mountaineers@Coppin State Eagles
+H Coppin State Eagles: 28 35
+H Mount St. Mary`s Mountaineers: 29 31
+RACE 5:A1 10:A1 15:A1 20:H1 25:A1 30:A2 35:A2 40:A2 45:A2 50:H2 55:H2 60:A2
+
+GAME Vermont Catamounts@Merrimack Warriors
+H Merrimack Warriors: 35 39
+H Vermont Catamounts: 44 40
+
+GAME Maryland Eastern Shore Hawks@Virginia Tech Hokies
+H Virginia Tech Hokies: 46 37
+H Maryland Eastern Shore Hawks: 27 24
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME William & Mary Tribe@Delaware Fightin`Blue Hens
+H Delaware Fightin`Blue Hens: 47 37
+H William & Mary Tribe: 38 31
+
+GAME Bryant Bulldogs@Fordham Rams
+H Fordham Rams: 41 36
+H Bryant Bulldogs: 25 35
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME Iowa State Cyclones@Iowa Hawkeyes
+H Iowa Hawkeyes: 23 38
+H Iowa State Cyclones: 32 41
+
+GAME Southern Miss Golden Eagles@McNeese State
+H McNeese State: 43 40
+H Southern Miss Golden Eagles: 32 36
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME Nelson American Indian Warriors@Northern Arizona Lumberjacks
+H Northern Arizona Lumberjacks: 40 42
+H Nelson American Indian Warriors: 44 24
+
+GAME Chicago Ramblers@Howard Bison
+H Howard Bison: 26 35
+H Chicago Ramblers: 41 30
+
+GAME Nicholls State Colonels@Rice Owls
+H Rice Owls: 47 41
+H Nicholls State Colonels: 35 24
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME North Carolina Asheville Bulldogs@St. Thomas Tommies
+H St. Thomas Tommies: 40 42
+H North Carolina Asheville Bulldogs: 36 39
+
+GAME Air Force Falcons@Austin Peay Governors
+H Austin Peay Governors: 38 38
+H Air Force Falcons: 27 41
+
+GAME Justice Lions@Utah Tech Trailblazers
+H Utah Tech Trailblazers: 61 49
+H Justice Lions: 37 42
+
+GAME Cal State Fullerton Titans@Idaho State Bengals
+H Idaho State Bengals: 24 27
+H Cal State Fullerton Titans: 31 50
+
+GAME SE Louisiana Lions@California Golden Bears
+H California Golden Bears: 34 43
+H SE Louisiana Lions: 26 36
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H2 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
