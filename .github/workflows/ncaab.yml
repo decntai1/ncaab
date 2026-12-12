@@ -52,6 +52,10 @@ jobs:
         env:
           CBBD_API_KEY: ${{ secrets.CBBD_API_KEY }}
         run: python ncaab_grade.py lines --from 2025-11-01 --out lines
+      - name: player box scores (ESPN) for player props
+        continue-on-error: true            # never blocks the commit of results; a cut-short backfill resumes next run
+        timeout-minutes: 60
+        run: python ncaab_box.py --from 2026-11-02 --out box --budget-min 45
       - name: commit
         run: |
           git config user.name ncaab-bot
@@ -63,4 +67,3 @@ jobs:
         run: |
           ls results/*.txt > /dev/null 2>&1 || { echo "::error::no results files at all: ESPN unreachable from GitHub?"; exit 1; }
           [[ "$FAILED" -eq 0 ]] || { echo "::error::$FAILED fetches failed, see the scrape step"; exit 1; }
- 
