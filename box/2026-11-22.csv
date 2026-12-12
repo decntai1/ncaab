@@ -1,0 +1,1297 @@
+date,event,away,home,periods,team,abbr,player,pid,starter,dnp,min,pts,reb,oreb,dreb,ast,stl,blk,to,pf,fgm,fga,tpm,tpa,ftm,fta,box_ok
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,Southern Indiana Screaming Eagles,USI,Johann Pautsch,5462450,1,0,18,3,0,0,0,0,0,2,0,3,1,2,0,0,1,1,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,Southern Indiana Screaming Eagles,USI,Josh Smith,5462447,1,0,24,4,2,0,2,2,3,2,0,1,2,4,0,0,0,1,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,Southern Indiana Screaming Eagles,USI,Fredy-Salam Sylla,5312391,1,0,13,6,2,1,1,2,0,0,0,1,2,3,0,0,2,2,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,Southern Indiana Screaming Eagles,USI,Afan Trnka,5243002,1,0,19,3,3,1,2,1,1,0,5,1,1,5,1,3,0,0,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,Southern Indiana Screaming Eagles,USI,Kaden Brown,5177219,1,0,18,0,2,1,1,1,0,0,4,0,0,7,0,4,0,0,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,Southern Indiana Screaming Eagles,USI,Maksym Hryshchuk,5462448,0,0,4,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,Southern Indiana Screaming Eagles,USI,Didier Maleng,5314642,0,0,7,2,2,0,2,0,0,0,0,2,1,2,0,0,0,0,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,Southern Indiana Screaming Eagles,USI,Donovan Hunter,5176207,0,0,24,16,4,2,2,0,2,0,0,4,6,13,4,8,0,0,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,Southern Indiana Screaming Eagles,USI,Yuto Yamanouchi-Williams,5108086,0,0,15,3,2,2,0,0,0,0,1,4,1,4,0,1,1,2,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,Southern Indiana Screaming Eagles,USI,Malachi Knight,5462449,0,0,11,4,1,1,0,0,0,0,0,2,2,5,0,1,0,0,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,Southern Indiana Screaming Eagles,USI,Yesan Warren,5312314,0,0,15,0,1,0,1,6,1,0,0,0,0,2,0,0,0,0,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,Southern Indiana Screaming Eagles,USI,Josiah Dunham,5242982,0,0,24,18,1,0,1,0,4,0,2,2,5,8,4,7,4,5,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,Southern Indiana Screaming Eagles,USI,LA Hayes,5176206,0,0,8,2,1,0,1,1,0,0,0,1,1,4,0,3,0,1,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,Southern Indiana Screaming Eagles,USI,Alem Fejzic,5314341,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,Southern Indiana Screaming Eagles,USI,Ari Gooch,5312078,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,UT Austin Longhorns,TEX,David Punch,5164368,1,0,23,11,5,1,4,0,0,0,1,2,5,6,0,1,1,3,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,UT Austin Longhorns,TEX,Matas Vokietaitis,5239838,1,0,25,20,10,6,4,0,1,1,5,2,9,14,0,0,2,6,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,UT Austin Longhorns,TEX,Elyjah Freeman,5311502,1,0,28,17,5,0,5,1,2,0,1,1,8,10,0,2,1,2,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,UT Austin Longhorns,TEX,Isaiah Johnson,5254159,1,0,4,0,1,1,0,0,1,0,1,0,0,1,0,0,0,0,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,UT Austin Longhorns,TEX,Austin Goosby,5210802,1,0,31,6,7,2,5,5,2,0,2,3,2,8,0,1,2,2,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,UT Austin Longhorns,TEX,Coleman Elkins,5326456,0,0,0,2,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,UT Austin Longhorns,TEX,Marcus Spears Jr.,5210957,0,0,23,13,8,3,5,3,1,1,6,2,5,8,0,1,3,8,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,UT Austin Longhorns,TEX,Lewis Obiorah,5311529,0,0,7,4,2,2,0,1,1,1,0,1,2,2,0,0,0,0,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,UT Austin Longhorns,TEX,Mantas Laurencikas,5351498,0,0,1,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,UT Austin Longhorns,TEX,Joe Sterling,5210817,0,0,17,9,1,1,0,2,0,0,0,0,3,10,3,10,0,0,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,UT Austin Longhorns,TEX,Bo Ogden,5210408,0,0,18,0,4,1,3,1,0,1,2,1,0,3,0,3,0,0,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,UT Austin Longhorns,TEX,Amari Evans,5196914,0,0,22,12,4,1,3,0,1,1,0,1,4,5,0,1,4,5,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,UT Austin Longhorns,TEX,Anthon McDermott,5191718,0,0,1,3,0,0,0,0,0,0,0,0,1,1,1,1,0,0,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,UT Austin Longhorns,TEX,John Clark,5149079,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401906868,Southern Indiana Screaming Eagles,UT Austin Longhorns,2,UT Austin Longhorns,TEX,Mikey Lewis,5240980,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,Delaware Fightin`Blue Hens,DEL,Eugene Alvin,5314182,1,0,12,2,3,0,3,0,0,0,0,0,1,2,0,0,0,0,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,Delaware Fightin`Blue Hens,DEL,Kachi Nzeh,4895787,1,0,23,9,3,0,3,0,0,0,0,0,4,5,1,1,0,0,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,Delaware Fightin`Blue Hens,DEL,Steven Solano,5061599,1,0,21,4,7,3,4,0,0,1,2,2,2,6,0,0,0,0,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,Delaware Fightin`Blue Hens,DEL,Nick Petronio,5238155,1,0,30,7,3,1,2,1,1,0,4,2,3,9,1,5,0,0,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,Delaware Fightin`Blue Hens,DEL,DeShawn Harris-Smith,4848622,1,0,24,5,0,0,0,3,1,0,5,1,2,7,0,2,1,4,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,Delaware Fightin`Blue Hens,DEL,Favour Egbuna,5460628,0,0,15,6,2,1,1,0,2,0,2,4,2,3,0,0,2,5,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,Delaware Fightin`Blue Hens,DEL,Jayden Taylor,5312332,0,0,4,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,Delaware Fightin`Blue Hens,DEL,Jafet Valencia,5460627,0,0,15,5,2,1,1,1,0,0,0,4,2,3,1,2,0,0,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,Delaware Fightin`Blue Hens,DEL,Alex Kazanecki,5312333,0,0,14,0,1,0,1,0,0,0,0,0,0,1,0,1,0,0,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,Delaware Fightin`Blue Hens,DEL,Mason Ellison,5312331,0,0,16,0,0,0,0,0,0,0,4,3,0,2,0,1,0,2,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,Delaware Fightin`Blue Hens,DEL,Devin Dinkins,5105895,0,0,9,2,1,0,1,0,0,0,3,0,0,1,0,1,2,2,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,Delaware Fightin`Blue Hens,DEL,Jameel Brown,5105846,0,0,17,8,1,0,1,1,1,0,0,0,2,6,2,6,2,2,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,Delaware Fightin`Blue Hens,DEL,Alex McFadden,5239620,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,Delaware Fightin`Blue Hens,DEL,Brandon Baffone,5181545,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,Delaware Fightin`Blue Hens,DEL,Chuck Bailey III,5177732,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,UCLA Bruins,UCLA,Nikola Kusturica,5369499,1,0,28,12,1,0,1,4,2,0,0,1,5,11,0,3,2,2,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,UCLA Bruins,UCLA,Brandon Williams,5174981,1,0,19,7,2,0,2,0,0,0,0,0,2,5,1,3,2,2,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,UCLA Bruins,UCLA,Eric Dailey Jr.,4610012,1,0,25,9,9,2,7,3,2,0,1,1,3,7,0,2,3,4,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,UCLA Bruins,UCLA,Xavier Booker,4711304,1,0,21,10,4,2,2,1,3,0,1,1,4,9,0,3,2,2,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,UCLA Bruins,UCLA,Trent Perry,5060706,1,0,32,15,3,1,2,4,0,0,1,3,5,9,3,5,2,2,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,UCLA Bruins,UCLA,Gunars Grinvalds,5458351,0,0,2,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,UCLA Bruins,UCLA,Joe Philon III,5144546,0,0,30,8,5,1,4,2,3,3,4,3,4,5,0,0,0,2,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,UCLA Bruins,UCLA,Javonte Floyd,5327788,0,0,2,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,UCLA Bruins,UCLA,Filip Jovic,5311506,0,0,19,17,6,2,4,2,0,0,0,1,7,8,0,0,3,5,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,UCLA Bruins,UCLA,Jordan Houegban,5466586,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,UCLA Bruins,UCLA,Markell Alston,5312038,0,0,2,0,0,0,0,1,0,0,1,0,0,1,0,1,0,0,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,UCLA Bruins,UCLA,Azavier Robinson,5101796,0,0,18,7,1,0,1,3,1,0,1,3,2,2,1,1,2,2,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,UCLA Bruins,UCLA,Sergej Macura,5311740,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,UCLA Bruins,UCLA,Jaylen Petty,5221321,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920905,Delaware Fightin`Blue Hens,UCLA Bruins,2,UCLA Bruins,UCLA,Eric Freeny,5149633,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,Dani Pounds,5176571,1,0,17,5,7,1,6,1,0,0,1,5,2,5,0,2,1,1,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,Jeremiah Evans,4873220,1,0,20,2,4,2,2,0,2,2,2,3,1,3,0,0,0,2,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,Isaiah Wilks,5460928,1,0,33,5,2,1,1,4,0,0,3,4,2,11,0,3,1,2,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,De'Vion Lavergne,5241686,1,0,33,8,3,1,2,4,3,1,1,2,3,7,2,5,0,0,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,Jamyron Keller,4711257,1,0,27,13,1,0,1,2,0,0,0,5,5,12,3,5,0,2,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,Mikhail Dulkay,5460932,0,0,24,6,6,3,3,0,0,1,1,3,1,4,0,1,4,6,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,Rahman Olajuwon,5313130,0,0,11,4,1,0,1,0,2,0,1,0,1,1,0,0,2,2,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,Todd Jones Jr.,5240972,0,0,11,3,5,4,1,0,0,0,1,5,1,3,0,0,1,2,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,Deion Ware,5240613,0,0,24,10,0,0,0,2,2,0,5,4,4,8,2,6,0,2,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,Derrick Florence III,5460931,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,Tyshawn Duncan,5308464,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,Josiah Harris,5106292,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,Christian Bernard,5460930,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,Logan Myers,5313129,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,Mekhi Cooper,5176213,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,Louisiana Lafayette Ragin Cajuns,UL,Trent Middleton Jr.,5176166,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,USC Trojans,USC,Adonis Ratliff,5210968,1,0,23,14,8,3,5,2,2,0,1,3,3,5,3,4,5,6,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,USC Trojans,USC,Jacob Cofie,4873219,1,0,23,6,2,0,2,1,0,1,1,5,2,4,0,1,2,4,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,USC Trojans,USC,Darius Ratliff,5210865,1,0,24,17,6,3,3,3,1,4,2,3,5,9,1,2,6,8,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,USC Trojans,USC,Alijah Arenas,5144495,1,0,29,18,0,0,0,2,0,0,1,1,4,9,2,3,8,10,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,USC Trojans,USC,Rodney Rice,4684634,1,0,34,18,3,1,2,6,1,0,2,0,3,5,2,4,10,11,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,USC Trojans,USC,Christian Collins,5217192,0,0,7,0,2,0,2,1,0,0,1,2,0,0,0,0,0,1,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,USC Trojans,USC,Joshua Hughes,5177734,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,USC Trojans,USC,Onyeka Joe Agu,5388939,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,USC Trojans,USC,Aaron Hunkin-Claytor,5241898,0,0,6,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,USC Trojans,USC,Isaac Bruns,5177042,0,0,2,0,2,0,2,0,0,0,1,1,0,1,0,1,0,0,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,USC Trojans,USC,Jalen Cox,5176046,0,0,7,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,USC Trojans,USC,KJ Lewis,5174952,0,0,28,7,6,0,6,1,3,0,3,1,3,8,1,4,0,0,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,USC Trojans,USC,Jadis Jones,4873146,0,0,10,2,0,0,0,0,0,0,0,2,1,2,0,0,0,0,1
+2026-11-22,401926774,Louisiana Lafayette Ragin Cajuns,USC Trojans,2,USC Trojans,USC,Eric Reibe,5152763,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Nebraska Cornhuskers,NEB,Braden Frager,5239571,1,0,28,17,1,0,1,1,0,0,1,3,5,12,2,5,5,5,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Nebraska Cornhuskers,NEB,Boden Kapke,5103631,1,0,13,7,0,0,0,1,0,0,0,3,3,5,0,1,1,1,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Nebraska Cornhuskers,NEB,Pryce Sandfort,4858604,1,0,33,14,6,0,6,2,3,0,2,2,5,11,2,5,2,2,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Nebraska Cornhuskers,NEB,Cale Jacobsen,5105827,1,0,34,6,7,1,6,1,1,1,1,3,2,6,1,2,1,2,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Nebraska Cornhuskers,NEB,Trevan Leonhardt,5105468,1,0,14,0,3,1,2,4,0,0,0,2,0,0,0,0,0,0,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Nebraska Cornhuskers,NEB,Damon Wilkinson,5177051,0,0,27,17,5,2,3,0,1,2,2,2,6,10,0,1,5,8,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Nebraska Cornhuskers,NEB,Sam Orme,5176310,0,0,18,0,4,1,3,0,0,0,0,0,0,1,0,1,0,0,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Nebraska Cornhuskers,NEB,Jacob Lanier,5144502,0,0,22,15,0,0,0,4,1,0,1,2,5,7,3,4,2,5,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Nebraska Cornhuskers,NEB,Connor Essegian,5105861,0,0,3,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Nebraska Cornhuskers,NEB,Taj DeGourville,4873147,0,0,8,0,1,0,1,0,2,0,2,0,0,1,0,0,0,0,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Nebraska Cornhuskers,NEB,Leo Curtis,5263670,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Nebraska Cornhuskers,NEB,Will Cooper,5248172,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Nebraska Cornhuskers,NEB,Henry Burt,5105828,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Nebraska Cornhuskers,NEB,Kadyn Betts,5105819,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Nebraska Cornhuskers,NEB,Colin Rice,5292605,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Butler Bulldogs,BTLR,Asim Djulovic,5459441,1,0,34,28,7,3,4,2,1,1,2,3,8,18,6,9,6,7,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Butler Bulldogs,BTLR,Samis Calderon,5252599,1,0,33,4,2,1,1,3,0,1,2,2,2,5,0,2,0,0,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Butler Bulldogs,BTLR,Drayton Jones,5143607,1,0,30,6,13,6,7,5,0,0,0,4,2,2,0,0,2,2,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Butler Bulldogs,BTLR,Eduardo Klafke,5171788,1,0,27,15,5,2,3,4,2,0,3,4,5,15,5,13,0,0,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Butler Bulldogs,BTLR,Jalen Jackson,5107876,1,0,38,21,3,1,2,3,2,0,6,3,7,17,1,5,6,7,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Butler Bulldogs,BTLR,Treyson Anderson,5241642,0,0,9,0,2,0,2,0,0,0,0,2,0,2,0,2,0,0,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Butler Bulldogs,BTLR,Samu Adler,5459440,0,0,14,0,1,0,1,2,0,0,0,2,0,1,0,1,0,0,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Butler Bulldogs,BTLR,Baron Walker,5327786,0,0,6,0,1,1,0,0,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Butler Bulldogs,BTLR,Jordan Ellerbee,5236221,0,0,9,0,3,1,2,1,0,1,1,2,0,2,0,1,0,0,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Butler Bulldogs,BTLR,Marko Maric,5459439,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Butler Bulldogs,BTLR,Bryson Cardinal,5311947,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Butler Bulldogs,BTLR,Christian Moore,5176171,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Butler Bulldogs,BTLR,Herly Brutus,5144527,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Butler Bulldogs,BTLR,Kevin Ndzie,5311948,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401902281,Nebraska Cornhuskers,Butler Bulldogs,2,Butler Bulldogs,BTLR,Ethan McComb,5175355,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Almar Atlason,5176313,1,0,31,9,3,0,3,1,2,2,5,3,3,10,3,10,0,0,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Antwone Woolfolk,5105859,1,0,30,5,5,1,4,4,0,0,5,3,1,1,1,1,2,2,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Justin Kirby,5313370,1,0,27,6,4,0,4,2,0,0,1,0,2,7,0,3,2,2,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Evan Ipsaro,5176212,1,0,32,16,5,1,4,6,1,0,1,3,6,8,4,6,0,1,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Luke Skaljac,5101653,1,0,23,13,2,1,1,3,1,0,1,4,5,10,1,3,2,2,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Kyle Waltz,5313373,0,0,21,2,0,0,0,1,1,0,2,1,1,2,0,1,0,0,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Tyler Robbins,5313371,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Preston Copeland,5312913,0,0,8,2,6,2,4,0,0,1,0,1,1,1,0,0,0,0,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Stevie Elam,5313243,0,0,27,18,5,0,5,0,0,0,0,1,6,12,6,12,0,0,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Danny Kelly,5459582,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Alan Horton,5459580,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Ethan Wright,5243054,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Jackson Kotecki,5176215,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Rich Rolf,5106862,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Anthony Fresh,5459581,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Leshawn Stowers,5313372,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Miami Ohio Redhawks,M-OH,Blake Anderson,5176216,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,Lucas Scroggins,5176401,1,0,25,10,2,0,2,1,0,0,1,0,4,8,0,0,2,4,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,Rashund Washington Jr.,5313879,1,0,30,14,5,0,5,0,2,0,1,1,5,11,2,4,2,2,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,Mekhi Lowery,5175146,1,0,37,9,2,0,2,1,3,1,0,3,4,8,0,0,1,2,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,Benny Gealer,5105633,1,0,31,11,2,0,2,4,0,0,1,3,3,7,1,3,4,4,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,Gabe Cupps,4845387,1,0,32,5,2,0,2,4,3,0,3,1,2,6,1,2,0,0,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,Dikembe Shaw,5461337,0,0,10,0,0,0,0,1,1,0,1,2,0,1,0,1,0,0,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,Jayce Nathaniel,5174452,0,0,18,5,2,1,1,0,1,0,1,1,2,5,1,1,0,2,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,Elijah Garrett,5461333,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,Ahmad Henderson II,5177126,0,0,14,6,0,0,0,1,0,0,2,4,2,3,0,1,2,2,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,DJ Hudson,5461334,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,Nano Barrantes,5313878,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,Rocco Pagliocca,5461336,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,Mario Wooden Jr.,5461335,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,Andy Johnson,5313880,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,Nicolas Ortiz,5184134,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911024,Miami Ohio Redhawks,Illinois Chicago Flames,2,Illinois Chicago Flames,UIC,Asa Thomas,4895755,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Western Illinois Leathernecks,WIU,Jack Riley,5314439,1,0,35,19,12,5,7,1,2,0,2,3,8,17,2,4,1,2,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Western Illinois Leathernecks,WIU,Matthieu Biembongo,5260344,1,0,7,0,2,0,2,1,0,0,1,5,0,1,0,0,0,0,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Western Illinois Leathernecks,WIU,Shay Stephens,5462470,1,0,28,4,4,1,3,2,0,1,1,0,1,4,1,4,1,2,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Western Illinois Leathernecks,WIU,Hunter Vaughn,5462466,1,0,16,5,1,1,0,0,2,0,0,1,1,6,0,5,3,4,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Western Illinois Leathernecks,WIU,Makai Kvamme,5314443,1,0,25,4,3,0,3,3,1,0,1,0,2,5,0,0,0,0,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Western Illinois Leathernecks,WIU,Danny Stephens,5174298,0,0,33,13,2,1,1,0,3,0,1,2,4,9,3,6,2,2,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Western Illinois Leathernecks,WIU,Jordan Cain,5462469,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Western Illinois Leathernecks,WIU,Tayelor Moore,5462468,0,0,23,11,2,1,1,2,1,0,3,1,4,8,2,4,1,2,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Western Illinois Leathernecks,WIU,Abdoulaye Konate,5462467,0,0,5,0,0,0,0,1,0,0,0,0,0,1,0,0,0,1,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Western Illinois Leathernecks,WIU,Davee Flowers,5462465,0,0,23,10,7,2,5,2,2,1,0,0,5,9,0,2,0,0,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Western Illinois Leathernecks,WIU,Stefan Higgins,5462473,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Western Illinois Leathernecks,WIU,Daivion Traylor,5462472,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Western Illinois Leathernecks,WIU,Isaiah Davis,5462471,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Canisius Golden Griffins,CAN,Clinton Efinda,5243252,1,0,39,13,3,0,3,1,0,0,3,1,6,16,0,6,1,2,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Canisius Golden Griffins,CAN,Nate Fouts,5177253,1,0,20,2,3,1,2,1,0,0,1,3,1,6,0,1,0,0,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Canisius Golden Griffins,CAN,Preist Ryan,5176268,1,0,39,17,13,2,11,0,0,0,1,3,6,11,0,3,5,5,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Canisius Golden Griffins,CAN,Jerry Guerrero,5455001,1,0,20,1,4,0,4,2,0,0,4,0,0,4,0,1,1,2,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Canisius Golden Griffins,CAN,Michael Wilson Jr.,5254207,1,0,34,5,6,2,4,1,2,0,3,2,2,9,0,4,1,2,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Canisius Golden Griffins,CAN,Nate Deer,5240688,0,0,6,2,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Canisius Golden Griffins,CAN,Alex Mack,5454999,0,0,19,0,1,0,1,0,0,0,0,1,0,1,0,1,0,0,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Canisius Golden Griffins,CAN,Will Fowler,5316248,0,0,23,6,0,0,0,1,0,0,2,2,3,3,0,0,0,0,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Canisius Golden Griffins,CAN,Abu Riak,5455002,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Canisius Golden Griffins,CAN,Will Taylor,5455000,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Canisius Golden Griffins,CAN,Channing Francis,5468197,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Canisius Golden Griffins,CAN,Dorsett Mulcahy,5455003,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Canisius Golden Griffins,CAN,Demarris Winters,5314732,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Canisius Golden Griffins,CAN,Trevor Augustine,5265865,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929023,Western Illinois Leathernecks,Canisius Golden Griffins,2,Canisius Golden Griffins,CAN,Vinny Sigona,5107219,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Timmy Hambright,5469802,1,0,29,15,4,1,3,1,2,1,5,2,6,12,3,8,0,1,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Landon Zeiset,5324696,1,0,15,0,5,2,3,0,1,1,0,1,0,0,0,0,0,0,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Connor Storr,5250900,1,0,11,3,3,0,3,0,0,1,0,2,1,6,1,3,0,0,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Camden Hurst,5250899,1,0,13,2,0,0,0,0,1,1,1,1,1,6,0,1,0,0,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Trey Grube,5250888,1,0,23,12,4,0,4,1,1,0,0,0,3,12,3,10,3,3,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Malachi Coleman,5469804,0,0,6,2,0,0,0,1,0,0,0,1,0,1,0,1,2,2,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Chase Hurst,5469801,0,0,20,6,2,1,1,3,0,0,6,1,1,5,0,0,4,5,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Jayden Thompson,5469799,0,0,3,2,0,0,0,0,0,0,0,0,1,2,0,0,0,0,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Silas Leonard,5469797,0,0,17,3,5,0,5,0,1,1,1,0,1,1,0,0,1,2,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Matt Johnson,5324698,0,0,12,0,0,0,0,1,0,0,0,2,0,3,0,1,0,0,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Micah Washington,5324694,0,0,12,8,3,1,2,0,0,0,2,1,3,5,0,0,2,2,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Doug Adiok,5250904,0,0,10,0,2,2,0,0,0,0,1,1,0,1,0,0,0,0,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Zach Wickenheiser,5469798,0,0,14,2,2,1,1,0,0,0,1,0,0,2,0,2,2,2,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Evan Milanesi,5250897,0,0,15,0,2,0,2,1,1,0,1,2,0,6,0,1,0,0,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Elijah Cyrus,5469803,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Nate Costume,5469800,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Jacob Lewis,5324699,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Micah Gray,5324697,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Lancaster Bible Chargers,LBC,Bennett Bowers,5185307,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Maryland Baltimore,UMBC,Riley Jacobs,5313189,1,0,11,4,6,0,6,1,1,0,0,0,2,2,0,0,0,0,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Maryland Baltimore,UMBC,Aidan Able,5457859,1,0,21,3,6,1,5,3,0,0,1,2,1,7,1,3,0,0,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Maryland Baltimore,UMBC,Evan Morton,5457858,1,0,20,12,3,0,3,2,0,0,1,0,4,9,3,7,1,2,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Maryland Baltimore,UMBC,Flash Burton,5242911,1,0,19,14,1,0,1,6,3,0,0,2,6,8,2,3,0,0,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Maryland Baltimore,UMBC,Jovan Ristic,5176566,1,0,16,7,6,4,2,1,1,0,1,0,2,5,0,2,3,4,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Maryland Baltimore,UMBC,Alpha Barry,5457864,0,0,7,3,3,2,1,1,1,0,0,0,1,3,0,1,1,2,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Maryland Baltimore,UMBC,Steven Huan,5457861,0,0,14,3,5,4,1,0,1,0,2,1,0,2,0,0,3,6,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Maryland Baltimore,UMBC,JP Ndong,5457857,0,0,10,11,3,0,3,0,1,0,0,1,4,6,3,4,0,0,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Maryland Baltimore,UMBC,Regimantas Ciunys,5107238,0,0,15,11,7,1,6,1,2,1,1,0,5,7,0,2,1,1,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Maryland Baltimore,UMBC,Leo Ferry,5457865,0,0,8,0,1,0,1,0,0,0,0,1,0,2,0,2,0,0,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Maryland Baltimore,UMBC,Taesyn Slating,5457863,0,0,8,4,8,4,4,0,1,0,0,0,2,4,0,2,0,0,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Maryland Baltimore,UMBC,Carlos Varela,5457860,0,0,14,3,1,0,1,4,1,0,2,2,1,3,0,1,1,2,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Maryland Baltimore,UMBC,Austin Cross,5240749,0,0,17,8,0,0,0,0,0,0,2,1,3,4,2,3,0,0,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Maryland Baltimore,UMBC,Devin Ceaser,4888718,0,0,20,6,1,0,1,3,0,0,2,4,1,10,0,4,4,4,1
+2026-11-22,401921088,Lancaster Bible Chargers,Maryland Baltimore,2,Maryland Baltimore,UMBC,Jaiden Reynolds,5457862,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Grant Randall,5242905,1,0,21,13,5,0,5,0,0,0,0,3,4,8,4,8,1,1,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Amaël L'Etang,5239526,1,0,28,16,4,2,2,0,0,0,3,0,4,8,2,6,6,8,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Tristian Ford,5313869,1,0,36,9,3,1,2,3,1,1,3,2,4,11,1,5,0,0,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Aiden Derkack,5210401,1,0,27,3,2,1,1,2,0,0,3,5,0,4,0,1,3,6,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Zaide Lowery,4895750,1,0,30,7,5,2,3,3,2,1,0,1,2,4,1,2,2,2,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Cody Peck,5239134,0,0,8,1,1,0,1,1,0,0,0,0,0,0,0,0,1,2,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Damon Friery,5196941,0,0,3,0,1,1,0,0,0,0,1,0,0,1,0,1,0,0,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Jaiun Simon,5174574,0,0,10,0,1,1,0,0,1,0,1,2,0,0,0,0,0,0,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Jalen Haynes,4709151,0,0,12,0,0,0,0,0,0,0,2,3,0,1,0,1,0,1,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Julian Washington,5325991,0,0,3,0,1,0,1,0,0,0,0,0,0,1,0,1,0,0,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Jaron McKie,5101777,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Travis Perry,4873100,0,0,21,6,0,0,0,1,0,0,1,1,2,7,2,7,0,0,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Malcolm Thomas,5101681,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Landen Joseph,5313148,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Makai Grant,5174578,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Will Maxwell,5174577,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Dayton Flyers,DAY,Evan Dickey,5174575,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Northwestern Wildcats,NU,Okku Federiko,5186601,1,0,18,2,2,0,2,0,1,1,0,5,1,1,0,0,0,0,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Northwestern Wildcats,NU,Jack Karasinski,5106735,1,0,32,26,4,0,4,0,1,0,0,4,9,12,2,4,6,6,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Northwestern Wildcats,NU,Angelo Ciaravino,5239575,1,0,27,9,1,1,0,3,1,0,1,3,4,8,1,2,0,0,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Northwestern Wildcats,NU,Jake West,5221322,1,0,38,21,1,0,1,8,1,0,1,0,7,14,3,6,4,4,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Northwestern Wildcats,NU,LA Pratt,5105787,1,0,33,13,2,0,2,4,1,0,2,1,5,9,3,5,0,0,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Northwestern Wildcats,NU,Colin Smith,4684812,0,0,11,0,1,1,0,0,0,0,1,3,0,1,0,1,0,0,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Northwestern Wildcats,NU,Symon Ghai,5210966,0,0,17,4,9,2,7,0,2,2,1,3,2,2,0,0,0,0,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Northwestern Wildcats,NU,Aleksej Kostic,5311908,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Northwestern Wildcats,NU,Phoenix Gill,5254158,0,0,22,4,2,0,2,1,0,0,1,0,1,3,0,1,2,4,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Northwestern Wildcats,NU,Dylan Williams,5241734,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Northwestern Wildcats,NU,Elijah Eschmeyer,5456493,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Northwestern Wildcats,NU,Luke McEldon,5176362,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Northwestern Wildcats,NU,Ryan Soulis,5174631,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920736,Dayton Flyers,Northwestern Wildcats,2,Northwestern Wildcats,NU,Jayden Hodge,5142720,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Peyton Smith,5177111,1,0,19,9,7,3,4,1,0,2,1,2,3,7,0,0,3,3,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Jah Hatchett,5455005,1,0,33,5,6,1,5,3,1,0,3,2,1,7,1,2,2,2,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Declan Wucherpfennig,5311735,1,0,38,20,13,3,10,1,1,1,4,1,8,11,0,0,4,8,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Halon Rawlins,5311733,1,0,22,6,1,1,0,2,1,0,2,2,2,6,2,3,0,0,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Tony Williams,5311732,1,0,37,29,3,1,2,2,6,1,2,0,9,16,3,8,8,9,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Brayden Jones,5331072,0,0,4,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Isaac Munkadi,5241486,0,0,1,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Qadir Martin,4873160,0,0,18,2,2,1,1,1,1,0,1,2,1,3,0,0,0,0,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Jaden Brown,5455006,0,0,11,3,1,0,1,0,0,0,1,3,1,3,0,1,1,2,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Cole Edelen,5455004,0,0,17,0,1,0,1,2,0,0,0,1,0,4,0,3,0,0,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Marko Radunovic,5309819,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Oesoemana Sacko,5144577,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Nasir Rodriguez,5311731,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Eric Mejia,5311730,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Tanner Ostop,5241487,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Joe Ganton,5177110,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Fairfield Stags,FAIR,Noah Best,5105888,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Liu Sharks,LIU,Justin Johnson,5239588,1,0,21,4,0,0,0,3,1,0,1,1,1,8,0,2,2,2,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Liu Sharks,LIU,Ryan Bewley,5177730,1,0,5,0,0,0,0,0,1,1,0,4,0,0,0,0,0,0,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Liu Sharks,LIU,Jahki Howard,4869769,1,0,33,14,5,0,5,1,0,1,4,2,2,7,0,3,10,11,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Liu Sharks,LIU,Josh Pickett,5241915,1,0,28,2,3,0,3,0,1,0,0,1,1,5,0,4,0,0,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Liu Sharks,LIU,Daquan Davis,5101651,1,0,27,9,1,0,1,5,3,0,3,2,3,7,1,3,2,2,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Liu Sharks,LIU,Tyrell Bowles,5460982,0,0,35,20,14,5,9,3,2,5,2,3,9,11,0,0,2,3,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Liu Sharks,LIU,Joshua Skinner,5460983,0,0,6,0,0,0,0,0,0,0,2,1,0,0,0,0,0,0,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Liu Sharks,LIU,Vasean Allette,5176569,0,0,17,6,1,0,1,3,1,0,1,4,3,7,0,0,0,0,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Liu Sharks,LIU,Kamari Jones,5176378,0,0,8,3,1,1,0,2,1,0,1,1,1,3,1,2,0,0,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Liu Sharks,LIU,Deshawn Jean-Charles,5109770,0,0,20,13,2,0,2,0,1,0,0,2,3,7,3,7,4,4,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Liu Sharks,LIU,Travis Triplett Jr.,5460984,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Liu Sharks,LIU,Xinyi Li,5181768,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Liu Sharks,LIU,Matt Bewley,5177729,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919809,Fairfield Stags,Liu Sharks,2,Liu Sharks,LIU,Max Ndlovu-Fraser,5314164,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,Towson Tigers,TOW,Caleb Embeya,5242587,1,0,23,8,6,2,4,0,1,0,2,3,3,3,0,0,2,2,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,Towson Tigers,TOW,Jaquan Womack,5312322,1,0,37,15,5,1,4,1,1,0,3,2,6,11,2,3,1,5,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,Towson Tigers,TOW,Christian Doerr,5242550,1,0,26,3,3,1,2,0,1,0,1,3,1,4,0,1,1,2,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,Towson Tigers,TOW,Zion Stanford,5175067,1,0,28,22,5,0,5,3,1,0,3,5,7,12,3,3,5,5,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,Towson Tigers,TOW,Ben Roseborough,4873192,1,0,34,20,3,1,2,1,1,0,1,3,8,19,2,10,2,3,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,Towson Tigers,TOW,Alex Atkinson,5459984,0,0,17,2,5,2,3,1,0,1,0,2,1,2,0,0,0,0,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,Towson Tigers,TOW,Denis Badalau,5312037,0,0,19,3,3,2,1,0,0,0,2,1,1,5,1,2,0,0,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,Towson Tigers,TOW,Jaylin Williams Crawford,5459985,0,0,8,2,2,2,0,1,0,1,0,2,1,1,0,0,0,0,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,Towson Tigers,TOW,Jon Barton,5312321,0,0,6,0,0,0,0,1,1,0,3,2,0,3,0,1,0,0,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,Towson Tigers,TOW,Chike Ndefo,5242583,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,Towson Tigers,TOW,Devan Kirk,5459983,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,Towson Tigers,TOW,Brandon Holmes,5312323,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,Towson Tigers,TOW,Stephon Ashley Wright,5459982,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,Towson Tigers,TOW,Mani Sajid,5308427,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,Towson Tigers,TOW,Ryan Skerry,5242586,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Julen Iturbe,5242761,1,0,23,6,3,1,2,0,1,0,1,5,2,4,2,3,0,1,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Eric Michaels,5242760,1,0,25,3,4,1,3,0,0,1,2,2,1,1,0,0,1,3,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Matt Mayock,5176029,1,0,30,9,3,0,3,0,1,1,1,1,4,6,1,1,0,0,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Greg Jones,5176028,1,0,27,15,2,0,2,1,1,0,1,2,4,7,1,2,6,6,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Madden Collins,5314444,1,0,34,21,6,0,6,7,1,0,2,2,7,11,0,1,7,8,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Chris Eagan,5314451,0,0,7,0,1,0,1,0,0,0,1,2,0,0,0,0,0,0,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,DJ Sandi,5461247,0,0,6,2,0,0,0,2,4,0,2,0,0,0,0,0,2,3,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Kade Sebastian,5314446,0,0,12,3,1,1,0,0,0,0,0,1,1,2,1,2,0,0,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Dean Hogans,5314445,0,0,18,22,2,1,1,0,1,0,0,1,7,14,5,10,3,3,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Wyatt Nausadis,5242758,0,0,18,5,1,0,1,0,0,0,2,1,1,4,1,3,2,2,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Merrick Smith,5461249,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Alexander Bryant,5461248,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Carson McDonald,5314449,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Noah Jones,5176027,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Matthew Casey,5314448,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Jack Anderson,5314447,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401912212,Towson Tigers,American Eagles,2,American Eagles,AMER,Kamran Prince,5236228,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Bryan Akanmu,5317318,1,0,15,2,2,0,2,0,0,0,0,0,1,4,0,0,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Ben Kalonji,5181536,1,0,24,8,1,0,1,0,0,0,0,2,3,3,0,0,2,2,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Malek Robinson,5313920,1,0,27,6,0,0,0,4,1,0,1,3,2,2,0,0,2,6,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Armari Carraway,5313447,1,0,6,0,0,0,0,1,0,0,1,0,0,1,0,1,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Will Lovings-Watts,5176223,1,0,24,9,3,2,1,1,0,0,1,0,4,10,1,4,0,1,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Lyonel Hodges Jr.,5463675,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Foday Sheriff,5463670,0,0,18,5,3,2,1,4,1,0,0,0,2,3,0,0,1,2,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Lohan Stephane Djiya,5318081,0,0,12,0,2,2,0,1,1,0,1,2,0,3,0,0,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Davius Loury,5312429,0,0,15,11,1,1,0,0,1,0,3,2,4,5,3,3,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Kameron Foman,5243192,0,0,15,2,2,1,1,0,0,0,0,0,1,3,0,0,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Kaleb Popotte,5463673,0,0,11,6,1,0,1,2,1,0,1,1,2,3,2,2,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Jaylen Pazon,5243265,0,0,7,0,2,2,0,1,0,0,0,0,0,1,0,0,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Mike Price,5241842,0,0,26,13,2,1,1,2,1,0,2,1,4,18,2,9,3,5,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Andre Stanton,5463674,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Najee Graham,5463671,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Chicago State Cougars,CHST,Malik Olafioye,5177742,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Sananda Fru,5311967,1,0,21,13,4,4,0,2,0,2,0,2,6,7,0,0,1,2,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Royce Parham,5101676,1,0,24,16,3,0,3,3,0,0,1,1,6,9,3,4,1,2,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Nolan Minessale,5241415,1,0,20,2,5,2,3,4,1,1,1,2,1,2,0,1,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Adrien Stevens,5196920,1,0,22,18,2,0,2,4,2,1,0,0,6,11,5,9,1,1,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Nigel James Jr.,5144086,1,0,20,11,3,1,2,7,2,0,1,4,5,10,1,4,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Braeden Brenn,5311977,0,0,5,0,2,0,2,0,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Joshua Clark,5240527,0,0,19,4,4,2,2,1,0,1,0,0,1,1,0,0,2,2,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Alex Egbuonu,5459458,0,0,10,3,1,0,1,2,0,0,0,0,1,2,0,1,1,2,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Michael Phillips II,5248300,0,0,16,13,3,1,2,1,0,0,0,1,5,6,3,4,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Ian Miletic,5248297,0,0,6,9,1,1,0,0,0,0,0,1,3,3,3,3,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Damarius Owens,5061595,0,0,13,6,3,3,0,0,0,0,1,2,2,4,1,2,1,2,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Colton Crowdis,5351497,0,0,1,0,1,0,1,1,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Nash Walker,5326288,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Ethan Johnston,5281998,0,0,12,5,3,1,2,3,0,0,2,1,2,4,1,3,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Colin Porter,5107070,0,0,10,6,1,1,0,3,1,0,3,1,2,5,2,5,0,0,1
+2026-11-22,401909527,Chicago State Cougars,Marquette Golden Eagles,2,Marquette Golden Eagles,MARQ,Caedin Hamilton,5175364,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Lovro Urbiha,5458208,1,0,32,10,8,3,5,2,1,1,2,4,3,10,2,7,2,2,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Dylan James,4895794,1,0,23,10,5,3,2,1,0,2,2,4,5,8,0,0,0,2,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Omari Witherspoon,5237300,1,0,31,14,7,0,7,3,1,0,1,5,5,11,2,6,2,3,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Jean Aranguren,5177098,1,0,26,14,7,3,4,0,2,0,7,1,4,9,0,2,6,8,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Terrance Arceneaux,5106059,1,0,12,0,1,0,1,1,1,0,0,0,0,6,0,4,0,0,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Ryder Frost,5312257,0,0,13,5,1,0,1,0,0,0,0,3,2,8,1,6,0,0,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Andrija Vukovic,5240264,0,0,8,1,2,0,2,0,0,0,1,0,0,1,0,0,1,2,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Promis N'Landu,5458206,0,0,19,11,2,2,0,5,0,0,3,1,4,5,2,2,1,3,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Felix Kossaras,5214643,0,0,17,2,2,1,1,0,1,0,0,2,0,4,0,4,2,2,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Andrew Phillips,5176067,0,0,19,11,4,2,2,1,0,0,0,3,4,5,2,3,1,4,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Deng Manyang,5458209,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Jayvon Rampersant,5458207,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Malachi Arrington,5239761,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Aidan Shaw,5105543,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Jalen Rougier-Roane,5254175,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,George Washington Revolutionaries,GW,Amir Arrington,5174600,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,Western Kentucky Hilltoppers,WKU,Emondrek Erkins-Ford,5312342,1,0,24,15,2,1,1,1,1,1,1,1,6,11,2,3,1,2,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,Western Kentucky Hilltoppers,WKU,EJ Walker,5101846,1,0,15,2,7,0,7,1,0,0,0,4,0,3,0,2,2,2,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,Western Kentucky Hilltoppers,WKU,Armelo Boone,5313164,1,0,16,6,1,0,1,2,0,1,4,2,3,5,0,0,0,0,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,Western Kentucky Hilltoppers,WKU,Sharron Young,5241470,1,0,34,12,4,2,2,6,3,0,4,2,4,12,2,6,2,3,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,Western Kentucky Hilltoppers,WKU,Teagan Moore,5176780,1,0,32,19,5,1,4,4,7,0,2,1,5,12,1,4,8,9,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,Western Kentucky Hilltoppers,WKU,Moussa Konare,5460049,0,0,13,4,3,0,3,0,0,0,0,2,2,3,0,0,0,0,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,Western Kentucky Hilltoppers,WKU,Gabe Weis,5460048,0,0,11,8,3,1,2,0,3,0,0,1,3,7,0,1,2,2,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,Western Kentucky Hilltoppers,WKU,LJ Hackman,5313163,0,0,28,18,4,1,3,0,0,0,2,3,6,8,1,2,5,6,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,Western Kentucky Hilltoppers,WKU,Trevion LaBeaux,5239835,0,0,27,2,7,3,4,0,1,1,1,3,0,3,0,1,2,5,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,Western Kentucky Hilltoppers,WKU,Joseph Adebayo,5460050,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,Western Kentucky Hilltoppers,WKU,Gavin Murphy,5460047,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,Western Kentucky Hilltoppers,WKU,Noah Norgaard,5314570,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,Western Kentucky Hilltoppers,WKU,Lawson Rice,5313165,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928802,George Washington Revolutionaries,Western Kentucky Hilltoppers,2,Western Kentucky Hilltoppers,WKU,Kade Unseld,5242615,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Stef van Bussel,5174643,1,0,29,13,11,3,8,0,0,0,1,1,6,9,0,0,1,2,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Vince Buzelis,5314751,1,0,32,17,8,2,6,0,2,1,2,0,6,13,0,2,5,6,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Cade Kelderman,5175036,1,0,35,8,1,0,1,1,0,0,1,1,3,10,2,7,0,0,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Kajus Kublickas,5174659,1,0,32,10,2,1,1,3,0,0,2,3,2,6,0,0,6,7,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Josiah Dotzler,5093266,1,0,36,19,2,2,0,5,2,0,1,2,9,14,1,3,0,0,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Jake Brack,5177043,0,0,3,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Ethan Kizer,5176683,0,0,5,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Josh Townley-Thomas,5175359,0,0,9,2,4,1,3,0,0,1,0,1,1,3,0,0,0,0,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Iliam Fevry,5461750,0,0,2,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Jahni Summers,5241384,0,0,17,5,0,0,0,1,0,0,1,2,2,9,1,5,0,0,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Tyler Netolicky,5461752,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Brandon Domsch,5461751,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Michael Nee,5461749,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Marvin Richard III,5461748,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Melo Sanchez,5116128,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,South Dakota Coyotes,SDAK,Elisha Warren,5108002,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,Utah Tech Trailblazers,UTU,Ethan Potter,5105471,1,0,32,23,6,2,4,4,0,3,1,4,9,18,1,3,4,4,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,Utah Tech Trailblazers,UTU,Owen Mackay,5455868,1,0,32,16,3,0,3,0,1,0,3,1,6,10,1,4,3,3,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,Utah Tech Trailblazers,UTU,Mark Brown Jr.,5313887,1,0,24,8,3,0,3,5,0,0,3,0,3,5,2,3,0,0,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,Utah Tech Trailblazers,UTU,Christian Gibson,5210803,1,0,31,7,1,0,1,3,1,0,2,3,3,9,0,1,1,2,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,Utah Tech Trailblazers,UTU,Aaron Bliss,5455867,1,0,14,5,6,3,3,2,1,1,1,2,1,1,0,0,3,4,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,Utah Tech Trailblazers,UTU,Aris Rodriguez,5455864,0,0,26,12,3,0,3,0,0,0,0,0,5,9,2,2,0,0,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,Utah Tech Trailblazers,UTU,Boston Harker,5314821,0,0,17,2,1,0,1,0,1,0,2,1,0,1,0,0,2,2,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,Utah Tech Trailblazers,UTU,Preston Vandermyde,5241401,0,0,24,0,3,1,2,0,0,0,0,1,0,2,0,0,0,0,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,Utah Tech Trailblazers,UTU,Jax Clark,5455865,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,Utah Tech Trailblazers,UTU,Dallin Grant,5176272,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,Utah Tech Trailblazers,UTU,Samuel Ariyibi,4898377,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,Utah Tech Trailblazers,UTU,Kyle Lemke,5455866,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,Utah Tech Trailblazers,UTU,Petros Ragkos,5455863,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,Utah Tech Trailblazers,UTU,Alex Dupre,5241305,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925942,South Dakota Coyotes,Utah Tech Trailblazers,2,Utah Tech Trailblazers,UTU,Rex Sunderland,5107184,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,UMass Lowell River Hawks,UML,Victor Okojie,5313153,1,0,34,14,9,4,5,1,0,0,1,4,5,12,2,4,2,2,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,UMass Lowell River Hawks,UML,Jayden Harris,5239786,1,0,30,5,6,3,3,4,0,0,2,0,1,7,1,5,2,2,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,UMass Lowell River Hawks,UML,Christian Jones,5314193,1,0,34,12,1,0,1,3,0,0,3,0,4,11,2,7,2,3,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,UMass Lowell River Hawks,UML,Isaiah Walter,5239822,1,0,27,7,1,0,1,3,0,0,0,2,2,6,1,3,2,2,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,UMass Lowell River Hawks,UML,Jakai Newton,4895743,1,0,30,13,6,1,5,1,2,0,0,0,5,9,3,4,0,2,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,UMass Lowell River Hawks,UML,Elhadji Diallo,5210970,0,0,13,2,2,1,1,0,0,0,2,1,0,1,0,0,2,2,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,UMass Lowell River Hawks,UML,Jerrell Roberson II,5107225,0,0,2,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,UMass Lowell River Hawks,UML,Kenyon Giles,5457833,0,0,5,3,1,0,1,0,0,0,0,2,1,1,0,0,1,1,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,UMass Lowell River Hawks,UML,Jasiah Cannady,5144471,0,0,25,12,1,0,1,2,2,0,1,0,3,8,2,4,4,4,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,UMass Lowell River Hawks,UML,Donovan Hand,5457835,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,UMass Lowell River Hawks,UML,Jaden Flemons,5457838,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,UMass Lowell River Hawks,UML,Max Ellis,5457837,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,Tyler Tejada,5175148,1,0,25,10,5,1,4,3,1,0,0,4,5,9,0,2,0,0,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,Riley Allenspach,4838752,1,0,13,2,3,1,2,0,0,0,1,1,1,3,0,0,0,0,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,Elijah Perryman,5255260,1,0,14,7,1,0,1,4,2,0,3,1,3,5,1,2,0,0,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,MJ Collins Jr.,5105401,1,0,29,15,2,2,0,0,2,1,0,1,7,12,1,4,0,1,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,Myles Colvin,4894452,1,0,12,2,1,0,1,1,0,0,0,1,1,4,0,2,0,0,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,David Iweze,5255259,0,0,10,2,2,0,2,1,0,1,0,2,1,1,0,0,0,0,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,Adlan Elamin,5195079,0,0,7,3,1,1,0,0,0,0,2,0,1,1,0,0,1,2,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,Amani Lyles,5108060,0,0,3,0,0,0,0,0,0,0,0,0,0,1,0,1,0,2,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,Jayden Hastings,4685671,0,0,14,6,6,0,6,2,0,6,0,0,3,6,0,0,0,0,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,Trevian Carson,5314778,0,0,19,1,3,2,1,1,2,0,0,0,0,2,0,2,1,2,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,Eric Mahaffey,5241471,0,0,14,4,1,1,0,0,0,0,0,0,2,3,0,0,0,0,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,Tylen Riley,5178210,0,0,25,24,3,2,1,3,0,0,0,3,9,13,2,2,4,4,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,Akai Fleming,5101784,0,0,15,2,4,1,3,0,0,1,1,2,0,3,0,0,2,2,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,Deshaun Vaden,5455692,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,Javontae Campbell,5242560,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921748,UMass Lowell River Hawks,Cincinnati Bearcats,2,Cincinnati Bearcats,CIN,Grant Darbyshire,5105282,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Wyoming Cowboys,WYO,Gavin Gores,5313754,1,0,27,11,8,2,6,3,1,1,3,2,4,7,0,1,3,4,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Wyoming Cowboys,WYO,Mike Mora,5174855,1,0,27,8,3,1,2,1,0,1,0,1,3,7,2,5,0,0,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Wyoming Cowboys,WYO,Nasir Meyer,5313752,1,0,33,20,10,4,6,6,0,0,5,0,8,13,2,3,2,2,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Wyoming Cowboys,WYO,Khaden Bennett,5177137,1,0,38,11,5,2,3,1,3,0,2,1,4,10,1,3,2,3,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Wyoming Cowboys,WYO,Parker Gerrits,5117606,1,0,23,3,2,1,1,1,2,0,2,3,1,3,1,2,0,0,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Wyoming Cowboys,WYO,Renars Sondors,5240758,0,0,21,3,3,2,1,1,0,2,1,0,1,3,1,3,0,0,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Wyoming Cowboys,WYO,Linus Ruf,5461254,0,0,6,4,1,1,0,0,1,0,0,0,1,2,0,0,2,2,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Wyoming Cowboys,WYO,Madden Smiley,5461250,0,0,3,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Wyoming Cowboys,WYO,Uriyah Rojas,5313751,0,0,22,19,4,0,4,2,0,0,1,3,6,12,5,10,2,2,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Wyoming Cowboys,WYO,Canin Jefferson,5176200,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Wyoming Cowboys,WYO,Chris Pohl,5461252,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Wyoming Cowboys,WYO,Micah Curtis,5314758,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Wyoming Cowboys,WYO,Neil Summers,5313757,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Wyoming Cowboys,WYO,Mattia De Martin,5461253,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Wyoming Cowboys,WYO,Kelan Gruver,5461251,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Kerem Konan,5311955,1,0,35,10,8,4,4,3,2,1,3,2,5,8,0,0,0,0,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Yoav Berman,5240006,1,0,35,13,0,0,0,2,1,0,0,1,5,11,1,4,2,2,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Ege Demir,5312018,1,0,24,12,8,4,4,1,0,2,1,2,6,9,0,0,0,1,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Izaiah Pasha,5239617,1,0,19,6,0,0,0,0,0,0,1,2,1,4,1,1,3,4,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Arness Lawson,5101772,1,0,27,2,1,0,1,1,2,0,4,2,1,7,0,4,0,0,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Frederik Jellum,5311859,0,0,4,0,1,0,1,0,0,0,0,0,0,1,0,1,0,0,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Stephen Olowoniyi,5176335,0,0,4,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Brandon Hall,5239529,0,0,6,0,0,0,0,1,0,0,0,0,0,1,0,1,0,0,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Josh Smith,5179291,0,0,25,10,1,0,1,2,1,0,1,0,3,8,1,3,3,4,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Jake DiMichele,5174586,0,0,21,8,1,0,1,0,1,0,2,0,3,5,0,1,2,2,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Dimitrios Ntapsis,5458173,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Chaim Galbut,5458172,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Zoje Owinje,5458170,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Jackson Williams,5458171,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Tarence Guinyard,5243000,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921706,Wyoming Cowboys,Duquesne Dukes,2,Duquesne Dukes,DUQ,Ethan Anish,5174583,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Evansville Purple Aces,EVAN,Gustav Winther,5314209,1,0,22,12,2,1,1,3,1,1,0,2,3,5,0,0,6,7,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Evansville Purple Aces,EVAN,Aaron Gutman,5313848,1,0,35,8,8,4,4,1,2,1,2,2,3,5,1,1,1,2,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Evansville Purple Aces,EVAN,Bryce Quinet,5313845,1,0,38,8,2,0,2,4,2,0,5,3,3,7,0,2,2,5,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Evansville Purple Aces,EVAN,Max Langenfeld,5239839,1,0,35,8,4,1,3,0,0,0,1,1,3,8,2,6,0,1,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Evansville Purple Aces,EVAN,Makuei Riek,5176833,1,0,24,3,4,0,4,2,1,0,3,2,1,7,0,4,1,2,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Evansville Purple Aces,EVAN,James Dyson-Merwe,5313846,0,0,18,10,7,4,3,1,1,0,3,4,4,9,0,0,2,2,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Evansville Purple Aces,EVAN,Caden Symons,5460138,0,0,28,13,4,1,3,0,1,0,2,2,4,11,3,7,2,3,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Evansville Purple Aces,EVAN,Bryce Renn,5460139,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Evansville Purple Aces,EVAN,Jake Genschaw,5460137,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Evansville Purple Aces,EVAN,Yannick Pinas,5460136,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Evansville Purple Aces,EVAN,David Nejezchleb,5460135,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Evansville Purple Aces,EVAN,AJ Casey,4433286,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Evansville Purple Aces,EVAN,Junior Kemm,5460134,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Evansville Purple Aces,EVAN,Luke Ellspermann,5460133,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Evansville Purple Aces,EVAN,Rafayel Masumyan,5460132,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Memphis Tigers,MEM,Tylik Weeks,5313270,1,0,32,14,3,0,3,8,2,0,3,4,6,15,1,5,1,3,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Memphis Tigers,MEM,Maxim Logue,5240885,1,0,6,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Memphis Tigers,MEM,Rihards Vavers,5177139,1,0,29,4,4,0,4,3,1,0,2,0,1,8,1,6,1,2,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Memphis Tigers,MEM,Luke Almodovar,5314339,1,0,28,22,2,1,1,1,1,1,2,2,6,9,5,6,5,6,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Memphis Tigers,MEM,Jayden Reid,4895746,1,0,33,13,4,0,4,3,2,0,1,2,4,9,1,4,4,4,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Memphis Tigers,MEM,William Whorton,5177047,0,0,10,4,2,1,1,0,1,1,1,3,2,3,0,0,0,0,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Memphis Tigers,MEM,Corneilous Williams,5105533,0,0,22,10,9,6,3,1,1,1,0,3,5,5,0,0,0,3,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Memphis Tigers,MEM,Cello Jackson Jr.,5458630,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Memphis Tigers,MEM,Parker Pounds,5391237,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Memphis Tigers,MEM,Julius Thedford,5242617,0,0,19,8,8,2,6,1,1,0,1,1,2,6,2,5,2,4,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Memphis Tigers,MEM,Josh Holloway,5176160,0,0,2,0,0,0,0,0,0,0,1,2,0,0,0,0,0,0,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Memphis Tigers,MEM,Brandin Cummings,5060728,0,0,15,7,1,1,0,1,0,0,0,0,3,6,1,3,0,1,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Memphis Tigers,MEM,Nemanja Popovic,5458631,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Memphis Tigers,MEM,Fred Smith Jr.,5297733,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918988,Evansville Purple Aces,Memphis Tigers,2,Memphis Tigers,MEM,Jerry Deng,5174958,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,William & Mary Tribe,W&M,John Roland Jr.,5459999,1,0,7,0,1,0,1,1,1,0,1,2,0,4,0,3,0,0,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,William & Mary Tribe,W&M,Jesse McIntosh,5314753,1,0,14,0,2,0,2,0,0,0,0,0,0,1,0,1,0,0,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,William & Mary Tribe,W&M,Ethan Connery,5312327,1,0,24,4,6,1,5,3,3,0,2,1,1,4,0,0,2,2,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,William & Mary Tribe,W&M,Tre Blassingame,5106590,1,0,24,9,5,3,2,2,1,0,1,0,2,2,1,1,4,6,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,William & Mary Tribe,W&M,Josh Baldwin,5106245,1,0,23,23,2,0,2,0,0,0,0,0,8,11,3,6,4,6,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,William & Mary Tribe,W&M,Brian Carter Jr.,5459998,0,0,28,17,6,4,2,3,0,0,2,2,4,8,1,1,8,10,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,William & Mary Tribe,W&M,Stas Sivka,5239595,0,0,17,0,4,0,4,3,2,1,2,1,0,6,0,6,0,0,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,William & Mary Tribe,W&M,Gavin Ward,5460001,0,0,22,6,2,1,1,2,2,0,0,2,2,5,2,4,0,0,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,William & Mary Tribe,W&M,Will Feagles,5460000,0,0,13,9,1,0,1,0,0,2,0,2,3,8,3,7,0,0,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,William & Mary Tribe,W&M,ZZ Clark,5242264,0,0,25,7,7,3,4,3,1,0,1,2,2,5,1,3,2,2,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,William & Mary Tribe,W&M,Nilavan Daniels,5240530,0,0,3,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,William & Mary Tribe,W&M,Chris Richards,5460002,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,William & Mary Tribe,W&M,Nick Byrd,5459997,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,William & Mary Tribe,W&M,Colin Lamine Ndaw,5242593,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,William & Mary Tribe,W&M,Jayden Forsythe,5237433,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,Youngstown State Penguins,YSU,Kelvin Amoako,5459416,1,0,29,12,9,4,5,0,0,2,3,1,5,10,0,0,2,5,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,Youngstown State Penguins,YSU,Jaiden Haynes,5314622,1,0,32,11,5,2,3,0,1,1,1,4,4,7,1,3,2,3,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,Youngstown State Penguins,YSU,Dom Aekins,5311857,1,0,28,9,3,0,3,0,0,0,3,1,4,11,1,2,0,0,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,Youngstown State Penguins,YSU,Linus Holmstrom,5243263,1,0,22,3,1,0,1,3,1,0,0,2,1,5,1,5,0,0,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,Youngstown State Penguins,YSU,Jeff Nwankwo,5238220,1,0,36,19,8,3,5,1,1,0,1,3,6,14,4,9,3,4,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,Youngstown State Penguins,YSU,Japhet Moupadele,5313931,0,0,11,2,1,0,1,0,1,0,1,3,1,2,0,0,0,1,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,Youngstown State Penguins,YSU,Jermaine Coleman,5177708,0,0,3,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,Youngstown State Penguins,YSU,Kaelen Destin,5459417,0,0,5,0,0,0,0,1,0,0,2,0,0,0,0,0,0,0,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,Youngstown State Penguins,YSU,Jayden Tyler,5314613,0,0,14,1,1,0,1,2,0,0,0,3,0,3,0,3,1,2,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,Youngstown State Penguins,YSU,Jamar Livingston,5243268,0,0,20,6,1,0,1,3,2,0,1,3,1,3,0,2,4,4,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,Youngstown State Penguins,YSU,Elijah Summers-Livingston,5459420,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,Youngstown State Penguins,YSU,Luka Lokhmanchuk,5459418,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,Youngstown State Penguins,YSU,Jacob Spurlock,5459421,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401918455,William & Mary Tribe,Youngstown State Penguins,2,Youngstown State Penguins,YSU,Andrew Adcock-Vidouria,5459419,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,Fordham Rams,FOR,Abass Bodija,5241956,1,0,30,11,8,3,5,0,1,2,6,3,5,6,1,1,0,0,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,Fordham Rams,FOR,Akira Jacobs,5176374,1,0,27,5,3,0,3,2,1,0,3,2,2,7,1,5,0,0,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,Fordham Rams,FOR,Jack Whitbourn,5241957,1,0,30,12,10,3,7,3,1,0,4,3,5,9,0,0,2,3,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,Fordham Rams,FOR,Lateef Patrick Jr.,5314591,1,0,22,3,1,0,1,3,0,1,2,3,1,6,1,5,0,0,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,Fordham Rams,FOR,Amir Lindsey,5239812,1,0,25,9,3,1,2,2,2,0,4,2,3,13,1,5,2,2,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,Fordham Rams,FOR,Frank Siaca Bey,5458198,0,0,3,2,0,0,0,0,0,0,0,1,1,1,0,0,0,0,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,Fordham Rams,FOR,Roor Akhuar,5311861,0,0,14,0,2,2,0,0,0,0,2,2,0,5,0,3,0,0,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,Fordham Rams,FOR,JJ Laboy,5311985,0,0,3,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,Fordham Rams,FOR,Kelvin Odih,5226072,0,0,12,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,Fordham Rams,FOR,Hassan Koureissi,5210838,0,0,20,11,1,0,1,1,1,0,0,2,3,9,1,3,4,4,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,Fordham Rams,FOR,Desmond Bellot Jr.,5144494,0,0,14,5,0,0,0,1,3,0,0,3,2,4,0,2,1,2,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,Fordham Rams,FOR,Rikus Schulte,5174571,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,Fordham Rams,FOR,Omar Essam,5308463,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,Fordham Rams,FOR,Max Miller,5239548,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,Fordham Rams,FOR,Aidan Crotty,5239547,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,San Diego Toreros,USD,Sekou Konneh,5240519,1,0,22,13,1,1,0,0,1,0,0,3,4,4,0,0,5,6,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,San Diego Toreros,USD,Jevon Hill,5108951,1,0,22,3,3,0,3,0,1,0,1,1,1,5,1,5,0,0,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,San Diego Toreros,USD,Davion Hill,5176370,1,0,17,10,4,2,2,3,0,0,3,0,3,7,1,1,3,4,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,San Diego Toreros,USD,Marqui Worthy Jr.,5174613,1,0,23,12,1,0,1,2,1,0,1,1,5,8,2,5,0,1,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,San Diego Toreros,USD,Dusty Stromer,4685662,1,0,30,8,6,0,6,3,2,0,3,0,2,5,1,4,3,5,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,San Diego Toreros,USD,Brannon Martinsen,5458435,0,0,14,4,3,2,1,0,0,0,0,0,2,3,0,0,0,0,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,San Diego Toreros,USD,Antonio Munoz,5314746,0,0,10,3,1,0,1,1,1,1,0,3,1,2,1,1,0,0,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,San Diego Toreros,USD,Terry McMorris,5242423,0,0,17,5,1,0,1,1,1,0,0,2,2,3,0,0,1,2,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,San Diego Toreros,USD,Jose Roberto Tanchyn,5182581,0,0,18,8,1,0,1,3,2,0,0,2,2,3,2,3,2,2,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,San Diego Toreros,USD,Braylon Roman,5458436,0,0,10,7,0,0,0,1,0,0,1,1,2,5,0,0,3,6,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,San Diego Toreros,USD,Chace Holley,5458434,0,0,17,7,2,2,0,2,2,0,2,1,3,8,0,1,1,1,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,San Diego Toreros,USD,Alejandro Aviles,5101837,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,San Diego Toreros,USD,Caleb Versher,5313157,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,San Diego Toreros,USD,Boden Grant,5313156,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911200,Fordham Rams,San Diego Toreros,2,San Diego Toreros,USD,Nick Del Bosque,5241005,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,Robert Morris Colonials,RMU,Samuel Obenjo,5313732,1,0,27,7,4,1,3,0,1,1,1,4,3,4,0,0,1,1,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,Robert Morris Colonials,RMU,Jalik Dunkley,5313592,1,0,31,14,13,4,9,1,1,0,1,5,6,10,2,3,0,0,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,Robert Morris Colonials,RMU,Darius Livingston,5313731,1,0,40,11,2,0,2,6,1,1,6,3,3,7,3,6,2,4,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,Robert Morris Colonials,RMU,KJ Garris Jr.,5312312,1,0,37,24,9,2,7,3,1,0,2,2,6,12,2,5,10,12,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,Robert Morris Colonials,RMU,Ace Valentine,5174860,1,0,38,14,3,0,3,5,1,1,3,2,3,11,1,7,7,10,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,Robert Morris Colonials,RMU,KC Ugwuakazi,5176686,0,0,14,4,6,2,4,0,0,1,1,0,2,2,0,0,0,0,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,Robert Morris Colonials,RMU,Will Occomy,5459382,0,0,7,0,3,0,3,0,0,2,1,2,0,0,0,0,0,0,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,Robert Morris Colonials,RMU,Eddie Cooke III,5257959,0,0,17,2,0,0,0,1,0,0,0,4,0,1,0,0,2,5,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,Robert Morris Colonials,RMU,Ta'Zir Smith,5240756,0,0,14,8,3,1,2,1,0,0,4,1,2,4,2,4,2,2,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,Robert Morris Colonials,RMU,Bolaji Oderinlo,5459387,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,Robert Morris Colonials,RMU,Daniil Stolbetskiy,5459385,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,Robert Morris Colonials,RMU,Dylan Donovan,5459386,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,Robert Morris Colonials,RMU,Stefan Bozhinovski,5459384,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,Robert Morris Colonials,RMU,Michael Parlow,5459383,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,Robert Morris Colonials,RMU,Lukas Sloane,5459381,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,New Mexico State Aggies,NMSU,Mark Lavrenov,5313277,1,0,21,8,3,1,2,1,1,0,0,4,2,8,1,3,3,3,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,New Mexico State Aggies,NMSU,Jae'Coby Osborne,5242603,1,0,34,11,10,6,4,1,0,2,1,2,3,7,0,3,5,6,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,New Mexico State Aggies,NMSU,Adrame Diongue,5105656,1,0,12,2,3,2,1,0,0,0,2,2,1,4,0,0,0,0,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,New Mexico State Aggies,NMSU,Jermaine Washington,5241251,1,0,33,28,0,0,0,1,4,0,2,0,7,17,2,12,12,16,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,New Mexico State Aggies,NMSU,KK Robinson,4565207,1,0,13,2,3,1,2,1,2,0,0,4,1,6,0,4,0,0,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,New Mexico State Aggies,NMSU,Leopold Levillain,5312977,0,0,9,0,0,0,0,0,0,0,0,2,0,1,0,0,0,0,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,New Mexico State Aggies,NMSU,Phoenix Woodson,5222141,0,0,27,8,4,3,1,1,1,0,0,1,3,4,0,0,2,4,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,New Mexico State Aggies,NMSU,Jachai Cantave,5460052,0,0,15,11,2,1,1,0,3,0,0,3,4,8,1,2,2,2,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,New Mexico State Aggies,NMSU,Caden Deffebaugh,5460051,0,0,22,1,3,1,2,0,0,0,1,5,0,2,0,2,1,2,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,New Mexico State Aggies,NMSU,Omarr Smith,5314526,0,0,12,7,1,0,1,1,1,0,1,1,2,7,2,6,1,2,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,New Mexico State Aggies,NMSU,DJ Dudley,5313667,0,0,13,1,2,1,1,1,1,0,1,0,0,3,0,1,1,2,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,New Mexico State Aggies,NMSU,Gabe Pickens,5242601,0,0,14,0,0,0,0,2,0,0,1,0,0,3,0,2,0,0,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,New Mexico State Aggies,NMSU,Stephon Payne,5108891,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,New Mexico State Aggies,NMSU,DeLan Grant,5310562,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928790,Robert Morris Colonials,New Mexico State Aggies,3,New Mexico State Aggies,NMSU,Gabe Warren,5143603,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Troy Trojans,TROY,Kerrington Kiel,5176731,1,0,33,15,2,0,2,2,2,0,1,1,4,8,1,1,6,10,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Troy Trojans,TROY,Sam Walters,4683781,1,0,8,2,2,1,1,2,0,0,0,0,1,3,0,2,0,0,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Troy Trojans,TROY,Caua Pacheco,5461627,1,0,40,5,3,2,1,6,4,0,3,0,2,9,1,4,0,1,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Troy Trojans,TROY,Robert Davis Jr.,5174612,1,0,12,0,3,1,2,0,0,1,1,2,0,0,0,0,0,0,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Troy Trojans,TROY,Donovan Oday,5107298,1,0,39,37,6,0,6,3,2,0,2,1,12,19,7,10,6,7,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Troy Trojans,TROY,Evan Griffin,5240748,0,0,12,9,3,0,3,0,0,0,1,3,4,4,0,0,1,2,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Troy Trojans,TROY,Mobi Ikegwuruka,5240263,0,0,20,3,1,1,0,0,0,0,1,2,1,1,0,0,1,2,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Troy Trojans,TROY,Caden Diggs,5196866,0,0,4,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Troy Trojans,TROY,Tucker Wadsworth,5461630,0,0,24,4,0,0,0,1,0,0,0,3,2,3,0,1,0,0,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Troy Trojans,TROY,Romain Valakou,5461629,0,0,2,0,1,0,1,0,0,0,0,0,0,1,0,1,0,0,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Troy Trojans,TROY,Willie Piggott Jr.,5461628,0,0,6,3,3,1,2,0,0,0,1,0,1,3,0,1,1,2,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Troy Trojans,TROY,Afonso Pacheco,5461631,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Troy Trojans,TROY,Hikaru Awata,5313367,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Troy Trojans,TROY,Jayme Kontuniemi,5311994,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Troy Trojans,TROY,Jacoi Hutchinson,4845378,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Nicholls State Colonels,NICH,Jared Taylor,5462680,1,0,5,0,0,0,0,0,0,1,0,0,0,1,0,1,0,0,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Nicholls State Colonels,NICH,AJ Dent,5314856,1,0,38,21,9,3,6,3,2,1,3,3,8,17,2,5,3,4,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Nicholls State Colonels,NICH,Jah-Mel Bruce,5462679,1,0,37,9,2,0,2,3,0,1,3,4,2,6,0,2,5,6,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Nicholls State Colonels,NICH,Doyel Cockrill III,5247705,1,0,39,18,2,1,1,0,3,0,1,1,6,11,6,8,0,0,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Nicholls State Colonels,NICH,Sheridan Sharp,5176388,1,0,25,8,1,0,1,4,3,0,1,2,3,6,0,1,2,2,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Nicholls State Colonels,NICH,Junior Sileu,5243099,0,0,15,4,4,1,3,0,0,0,0,1,1,1,0,0,2,4,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Nicholls State Colonels,NICH,Arop Arop,5175888,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Nicholls State Colonels,NICH,Cheikh Biteye,5462682,0,0,10,4,2,0,2,1,0,1,1,4,2,2,0,0,0,0,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Nicholls State Colonels,NICH,Christian Winborne,5105975,0,0,27,13,1,0,1,1,0,1,1,2,5,9,3,7,0,0,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Nicholls State Colonels,NICH,Mor Mboup,5462678,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Nicholls State Colonels,NICH,AJ McPeters,5462681,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Nicholls State Colonels,NICH,Jordan Matthews,5313590,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Nicholls State Colonels,NICH,Hunter Carter,5254318,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925066,Troy Trojans,Nicholls State Colonels,2,Nicholls State Colonels,NICH,Cameron Simpson,5183926,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,West Florida Argonauts,UWF,Sano Rutatika,5458840,1,0,25,1,4,0,4,0,0,0,0,3,0,0,0,0,1,2,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,West Florida Argonauts,UWF,Isaiah Alexander,5105686,1,0,24,0,3,0,3,0,1,0,1,2,0,1,0,1,0,0,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,West Florida Argonauts,UWF,Alex Godley Jr.,5458837,1,0,24,4,2,1,1,1,2,0,0,2,1,6,0,4,2,2,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,West Florida Argonauts,UWF,Eze Wali,5243243,1,0,17,2,0,0,0,4,0,0,3,1,1,4,0,3,0,0,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,West Florida Argonauts,UWF,DJ Shine,5186457,1,0,30,26,2,1,1,2,3,0,3,0,8,17,8,16,2,2,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,West Florida Argonauts,UWF,Tim Hall Jr.,5458835,0,0,14,3,3,2,1,0,1,1,1,0,1,2,0,0,1,2,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,West Florida Argonauts,UWF,Daylon Dickerson,5239816,0,0,4,0,1,0,1,0,0,0,1,2,0,0,0,0,0,0,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,West Florida Argonauts,UWF,Christian Valarezo,5458842,0,0,21,0,0,0,0,4,0,0,0,2,0,2,0,2,0,0,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,West Florida Argonauts,UWF,Jay King,5458836,0,0,23,24,2,0,2,2,0,0,2,3,8,13,8,13,0,0,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,West Florida Argonauts,UWF,Rodrigo Farias,4895744,0,0,18,6,1,0,1,1,2,0,0,1,2,11,2,11,0,0,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,West Florida Argonauts,UWF,Jordan Samuel,5458838,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,West Florida Argonauts,UWF,Trajan Thompson,5314637,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,West Florida Argonauts,UWF,Oluwatomisin Ayodele-Osho,5458841,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,West Florida Argonauts,UWF,Hutson Rowe,5458839,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,West Florida Argonauts,UWF,Christian Monroe,5182851,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,South Alabama Jaguars,USA,Peyton Law,5313205,1,0,33,20,10,3,7,4,2,0,1,1,7,11,0,2,6,6,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,South Alabama Jaguars,USA,Stephen Williams,5313202,1,0,34,17,10,5,5,2,0,0,3,2,7,12,0,0,3,3,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,South Alabama Jaguars,USA,Diego Roman,5461609,1,0,15,0,2,0,2,1,1,0,2,0,0,2,0,2,0,0,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,South Alabama Jaguars,USA,Jalen Langsy,5461606,1,0,36,20,2,1,1,1,2,0,2,0,7,14,4,9,2,2,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,South Alabama Jaguars,USA,Samuel Shoptaw,5313201,1,0,30,11,2,0,2,3,2,0,3,2,5,9,1,2,0,1,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,South Alabama Jaguars,USA,Lenni Kunzewitsch,5461607,0,0,28,5,7,1,6,4,0,0,1,2,2,5,1,4,0,0,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,South Alabama Jaguars,USA,Roderick Williams Jr.,5316281,0,0,10,2,3,3,0,0,0,0,0,4,1,2,0,0,0,1,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,South Alabama Jaguars,USA,Desmond Williams,5313204,0,0,14,4,2,0,2,0,0,0,1,1,1,3,0,0,2,2,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,South Alabama Jaguars,USA,Alexey Sereda,5461612,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,South Alabama Jaguars,USA,Keyne Costa,5461610,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,South Alabama Jaguars,USA,Owen Kenney,5461608,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,South Alabama Jaguars,USA,Davaughn Hueitt,5325144,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,South Alabama Jaguars,USA,Aaron Goldstein,5461611,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922252,West Florida Argonauts,South Alabama Jaguars,2,South Alabama Jaguars,USA,Aedan Lewis,5250439,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,Alier Maluk,5238166,1,0,21,5,4,3,1,1,0,1,2,3,2,5,1,1,0,0,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,Christian Nitu,5238164,1,0,12,0,1,1,0,0,0,0,2,1,0,4,0,2,0,2,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,Larry Johnson,5144375,1,0,32,29,2,0,2,3,3,0,2,2,12,24,1,4,4,6,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,Elijah Moore,5074087,1,0,37,20,0,0,0,1,1,0,1,3,7,15,4,9,2,3,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,Dellquan Warren,4873112,1,0,28,4,0,0,0,1,1,0,2,5,2,4,0,1,0,0,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,MJ Madison,5280901,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,Corey Chest,4858606,0,0,22,4,5,2,3,2,3,0,0,4,2,3,0,0,0,0,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,Jerrell Colbert,4433273,0,0,6,0,0,0,0,0,0,1,1,4,0,0,0,0,0,0,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,Jaylon Dean-Vines,5221327,0,0,28,2,6,3,3,0,2,0,2,3,1,4,0,2,0,0,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,Carl Cherenfant,4711271,0,0,13,5,1,0,1,1,2,0,1,3,2,4,0,0,1,2,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,Akim Mazou,5313570,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,Tyrease Hunter,5462484,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,Joe DeVall,5462483,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,Nicholas DeVall,5462482,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,Erik Villarreal,5242577,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,McNeese State,MCN,JJ Rembert,5186554,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,Texas State Bobcats,TXST,DJ Hall,5313358,1,0,20,12,3,1,2,2,0,0,1,2,4,4,0,0,4,5,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,Texas State Bobcats,TXST,Paul Djobet,5095063,1,0,35,19,10,4,6,0,0,0,3,0,6,12,3,7,4,5,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,Texas State Bobcats,TXST,Robert Fields,5313360,1,0,31,9,6,4,2,1,1,0,0,3,3,5,0,0,3,7,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,Texas State Bobcats,TXST,Dimp Pernell,5313361,1,0,29,12,0,0,0,2,1,0,2,2,4,9,2,3,2,2,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,Texas State Bobcats,TXST,Kaden Gumbs,5176728,1,0,30,14,5,0,5,4,2,0,3,1,3,6,2,3,6,6,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,Texas State Bobcats,TXST,Kole Grandison,5210859,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,Texas State Bobcats,TXST,Ronald Jessamy,4895782,0,0,4,3,2,2,0,0,0,1,0,3,0,0,0,0,3,4,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,Texas State Bobcats,TXST,KJ Younger,5314574,0,0,21,11,6,3,3,3,1,0,0,1,1,7,0,3,9,10,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,Texas State Bobcats,TXST,Ky Pernell,5313359,0,0,8,0,0,0,0,1,0,0,1,0,0,3,0,2,0,0,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,Texas State Bobcats,TXST,Quel'Ron House,5242121,0,0,10,2,2,0,2,4,0,0,3,0,0,2,0,1,2,2,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,Texas State Bobcats,TXST,Caleb Steger,5196919,0,0,11,13,3,1,2,0,1,0,0,2,4,6,2,4,3,4,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,Texas State Bobcats,TXST,King Sanders,5460833,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,Texas State Bobcats,TXST,David Abisogun,5460832,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,Texas State Bobcats,TXST,Mark Drone,5240685,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929202,McNeese State,Texas State Bobcats,2,Texas State Bobcats,TXST,Randy Livingston Jr.,5144470,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Mercyhurst Lakers,MERC,Cameron Johnson,5315592,1,0,34,14,5,1,4,1,2,3,2,3,4,11,1,5,5,8,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Mercyhurst Lakers,MERC,Deraje Agbaosi,4897606,1,0,26,10,6,0,6,0,0,2,2,3,3,5,0,0,4,5,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Mercyhurst Lakers,MERC,Hunter Te Ratana,5461360,1,0,4,0,1,0,1,0,0,0,0,1,0,1,0,1,0,0,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Mercyhurst Lakers,MERC,Jake Lemelman,5243381,1,0,39,29,6,2,4,4,0,0,5,1,10,20,5,10,4,4,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Mercyhurst Lakers,MERC,Geoff Sprouse,5105660,1,0,37,8,1,0,1,1,1,0,1,4,2,7,1,4,3,4,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Mercyhurst Lakers,MERC,Shane Kirker,5461358,0,0,28,4,7,5,2,1,0,0,0,3,2,5,0,0,0,0,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Mercyhurst Lakers,MERC,Markus Maxwell-Grimes,5461359,0,0,22,13,3,0,3,3,0,0,0,4,5,7,3,5,0,0,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Mercyhurst Lakers,MERC,Or Faran,5315594,0,0,10,0,2,1,1,1,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Mercyhurst Lakers,MERC,Chris Leman,5315593,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Mercyhurst Lakers,MERC,Tennessee Rainwater,5176649,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Mercyhurst Lakers,MERC,Shuto Sakihama,5461362,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Mercyhurst Lakers,MERC,Brady Conner,5315591,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Mercyhurst Lakers,MERC,Daemar Kelly,5177140,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Mercyhurst Lakers,MERC,Marcus Jackson,5106044,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Mercyhurst Lakers,MERC,Johnathon Pierce,5461361,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Albany Great Danes,UALB,U-Mier Graham,5457805,1,0,19,7,6,4,2,0,0,0,1,5,3,7,0,0,1,2,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Albany Great Danes,UALB,Kean Webb,5241003,1,0,16,7,2,0,2,1,0,0,1,1,3,3,0,0,1,3,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Albany Great Danes,UALB,Ollie Engen,5457801,1,0,40,11,4,0,4,3,0,0,0,1,5,9,1,3,0,0,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Albany Great Danes,UALB,Tyler Jones,5457800,1,0,29,26,2,0,2,3,2,0,3,4,8,13,1,3,9,11,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Albany Great Danes,UALB,Pedro Santos,5243004,1,0,22,3,5,1,4,2,2,0,0,1,0,5,0,3,3,3,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Albany Great Danes,UALB,Erwann Bussing,5457802,0,0,19,5,3,1,2,0,1,1,0,2,2,5,0,1,1,1,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Albany Great Danes,UALB,Papa Kounta,5457799,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Albany Great Danes,UALB,Wilkin Paulino,5313143,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Albany Great Danes,UALB,Zacharie Matulu,5175797,0,0,25,6,2,0,2,1,0,0,1,3,1,7,0,4,4,4,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Albany Great Danes,UALB,Miles Rose,5174669,0,0,27,10,2,1,1,0,0,1,2,2,2,5,0,0,6,6,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Albany Great Danes,UALB,Petar Miovic,5457804,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Albany Great Danes,UALB,Benjamin Michaels,5243028,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Albany Great Danes,UALB,Callum Smith,5457806,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Albany Great Danes,UALB,Moustapha Ndao,5457803,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401923323,Mercyhurst Lakers,Albany Great Danes,2,Albany Great Danes,UALB,Abdoulaye Fall,5313145,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Virginia Tech Hokies,VT,Miles Heide,5176243,1,0,16,5,3,3,0,2,0,0,0,4,2,4,0,0,1,2,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Virginia Tech Hokies,VT,Amani Hansberry,4685673,1,0,35,9,6,4,2,3,1,1,2,2,3,10,1,4,2,2,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Virginia Tech Hokies,VT,Jaylen Curry,5174611,1,0,34,18,1,0,1,7,1,0,2,3,6,16,2,7,4,4,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Virginia Tech Hokies,VT,Ben Hammond,4873105,1,0,32,24,5,1,4,2,1,0,4,0,8,13,4,7,4,5,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Virginia Tech Hokies,VT,Isaiah Elohim,4869767,1,0,22,8,2,1,1,1,1,0,0,1,3,7,2,2,0,0,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Virginia Tech Hokies,VT,Sin'Cere Jones,5311826,0,0,6,2,0,0,0,0,0,0,0,0,0,1,0,0,2,2,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Virginia Tech Hokies,VT,Kuol Atak,5144388,0,0,12,5,0,0,0,1,0,0,0,2,2,5,1,4,0,0,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Virginia Tech Hokies,VT,Musa Sagnia,5311995,0,0,11,0,2,1,1,0,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Virginia Tech Hokies,VT,Tyler Johnson,5165275,0,0,20,6,6,2,4,1,1,0,1,2,2,2,1,1,1,1,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Virginia Tech Hokies,VT,Butta Johnson,5107144,0,0,12,3,0,0,0,0,0,0,2,0,1,4,1,4,0,0,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Virginia Tech Hokies,VT,Solomon Davis,5311830,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Virginia Tech Hokies,VT,James Caldarella,5458718,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Virginia Tech Hokies,VT,Eltayeb Eltayeb,5458717,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Virginia Tech Hokies,VT,Ethan Copeland,5314558,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Virginia Tech Hokies,VT,Ned Hull,5174940,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Oklahoma State Cowboys,OKST,Jordan Burks,5060684,1,0,26,9,6,1,5,3,1,0,4,2,4,9,1,4,0,0,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Oklahoma State Cowboys,OKST,Julius Halaifonua,5240524,1,0,29,22,5,2,3,2,0,1,0,2,9,14,3,4,1,2,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Oklahoma State Cowboys,OKST,Anthony Felesi,5457345,1,0,22,7,3,3,0,2,1,1,2,1,2,2,0,0,3,4,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Oklahoma State Cowboys,OKST,Jacob Walker,5314535,1,0,29,9,2,1,1,9,1,0,0,1,4,6,0,0,1,2,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Oklahoma State Cowboys,OKST,Kashie Natt,5117648,1,0,26,21,7,1,6,3,5,0,0,3,8,9,3,3,2,2,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Oklahoma State Cowboys,OKST,Latrell Allmond,5457346,0,0,4,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Oklahoma State Cowboys,OKST,Andrija Grbovic,5311900,0,0,12,5,2,0,2,0,0,1,1,1,2,3,1,2,0,0,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Oklahoma State Cowboys,OKST,Benjamin Ahmed,5210965,0,0,9,11,2,1,1,0,0,0,0,0,5,5,0,0,1,1,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Oklahoma State Cowboys,OKST,Luka Bogavac,5312014,0,0,23,17,2,0,2,3,0,0,0,4,6,11,3,6,2,2,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Oklahoma State Cowboys,OKST,Ryan Crotty,5215268,0,0,2,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Oklahoma State Cowboys,OKST,Parker Robinson,5210807,0,0,2,3,0,0,0,0,0,0,0,0,1,1,1,1,0,0,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Oklahoma State Cowboys,OKST,Jalen Montonati,5142730,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Oklahoma State Cowboys,OKST,Kanye Clary,5105844,0,0,14,2,1,0,1,2,1,0,1,0,1,2,0,0,0,1,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Oklahoma State Cowboys,OKST,Mekhi Ragland,5196960,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920381,Virginia Tech Hokies,Oklahoma State Cowboys,2,Oklahoma State Cowboys,OKST,Parsa Fallah,4897970,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Braxton Highbaugh,5469789,1,0,36,25,8,2,6,5,4,0,1,2,10,18,3,5,2,2,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Evin Eversole,5322188,1,0,36,19,14,2,12,3,1,1,3,2,8,19,2,6,1,2,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Jackson Tackett,5187755,1,0,31,4,2,0,2,1,0,1,2,3,2,4,0,1,0,0,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Desmier Hatchett,5247277,1,0,30,8,2,0,2,7,3,0,5,3,2,7,1,3,3,4,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Landon Napier,5117332,1,0,32,21,0,0,0,2,0,1,3,2,9,14,3,6,0,2,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Andrew Bloomfield,5327667,0,0,2,0,0,0,0,0,1,0,1,0,0,0,0,0,0,1,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Christian Large,5322185,0,0,9,3,1,0,1,0,0,0,0,1,1,3,1,3,0,0,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Naz Welch,5247279,0,0,13,3,2,0,2,1,0,0,2,1,1,2,0,0,1,2,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Daniel Carmical,5187752,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Aden Slone,5183824,0,0,9,2,0,0,0,2,0,0,1,1,1,1,0,0,0,0,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Bodie Bentley,5187754,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Tysson Crabtree,5469796,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Auckley Mangabu,5469791,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Tayson Parks,5247278,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Tay'ren Pryor,5469795,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Owen Johnson,5469794,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Issac Meddings,5469793,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Ryan Durham,5469792,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Jerrod Roark,5469790,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Micah Shelton,5322186,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Alice Lloyd Eagles,AL,Will Alexander,5322183,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Eastern Kentucky Colonels,EKU,Shadrak Lasu,5243273,1,0,19,5,16,8,8,1,0,1,1,1,2,9,0,2,1,3,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Eastern Kentucky Colonels,EKU,Yvens Paul,5239788,1,0,10,2,3,3,0,0,1,0,2,1,1,1,0,0,0,0,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Eastern Kentucky Colonels,EKU,Drae Vasser,5461521,1,0,10,4,1,0,1,1,1,0,0,0,1,2,1,2,1,2,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Eastern Kentucky Colonels,EKU,Justin McCarter,5461520,1,0,10,6,2,1,1,1,1,0,1,1,1,6,1,2,3,4,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Eastern Kentucky Colonels,EKU,Damone King,5239657,1,0,9,5,0,0,0,2,0,0,1,0,2,4,1,2,0,0,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Eastern Kentucky Colonels,EKU,Josh Lowe,5461522,0,0,21,16,7,2,5,0,0,2,1,1,7,8,0,0,2,2,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Eastern Kentucky Colonels,EKU,Austin Ball,4895779,0,0,25,23,7,1,6,0,0,2,0,3,9,17,5,11,0,1,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Eastern Kentucky Colonels,EKU,Cade Murphy,5461525,0,0,9,8,4,1,3,0,0,0,0,1,3,5,2,4,0,0,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Eastern Kentucky Colonels,EKU,Bobby Hardison,5461524,0,0,3,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Eastern Kentucky Colonels,EKU,Amari Owens,5461523,0,0,30,11,2,0,2,12,4,1,5,1,5,10,0,1,1,2,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Eastern Kentucky Colonels,EKU,Mason Miles,5313637,0,0,1,0,0,0,0,0,0,0,0,0,0,2,0,2,0,0,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Eastern Kentucky Colonels,EKU,Omer Hamama,5313328,0,0,27,13,2,0,2,9,1,0,0,2,5,9,1,3,2,4,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Eastern Kentucky Colonels,EKU,Jackson Holt,5106707,0,0,26,21,4,0,4,3,1,0,0,1,6,8,6,8,3,3,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Eastern Kentucky Colonels,EKU,Duje Dujmovic,5461519,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929387,Alice Lloyd Eagles,Eastern Kentucky Colonels,2,Eastern Kentucky Colonels,EKU,Mouhamed Camara,5311966,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Jamie Kaiser Jr.,5060688,1,0,44,12,4,1,3,0,0,0,0,1,4,7,2,3,2,2,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Amon Dorries,5314477,1,0,32,16,8,3,5,1,0,0,2,5,5,12,0,1,6,6,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Aiden Argabright,5254316,1,0,43,21,1,0,1,4,2,0,2,1,8,14,0,3,5,8,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Derin Saran,5176395,1,0,18,3,2,0,2,0,0,0,0,1,1,2,1,2,0,0,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Dominick Stewart,5173445,1,0,40,24,4,2,2,0,1,1,1,1,8,17,4,9,4,5,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Chad Cook,5458281,0,0,18,4,4,1,3,3,1,0,0,3,2,2,0,0,0,0,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Andrew Ball,5106702,0,0,15,3,4,2,2,1,0,0,0,1,1,6,0,3,1,2,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Sam Simmons Jr.,5458282,0,0,19,7,3,0,3,1,1,0,0,1,2,3,1,2,2,2,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Will Harper III,5254321,0,0,18,2,1,0,1,3,1,0,1,3,1,4,0,2,0,0,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Collin Tanner,5174628,0,0,3,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Dane Caldwell,5458285,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Jack McCaffery,5101835,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Dylan Homenick,5311870,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Jaden Shoultz,5458283,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Donovan Richardson,5254319,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Richmond Spiders,RICH,Kirby Mooney,5239672,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Liberty Flames,LIB,Osmar Garcia-Araujo,5460096,1,0,18,7,3,1,2,3,1,0,2,1,3,6,0,0,1,2,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Liberty Flames,LIB,Eli Herbert,5460093,1,0,39,3,0,0,0,2,0,0,2,4,1,6,1,6,0,0,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Liberty Flames,LIB,Eli Sancomb,5308470,1,0,45,25,9,1,8,1,2,0,2,5,8,15,1,3,8,8,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Liberty Flames,LIB,Zander Carter,5254332,1,0,37,8,6,0,6,1,2,0,3,5,3,9,1,5,1,2,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Liberty Flames,LIB,Cooper Campbell,5240745,1,0,45,16,6,3,3,7,0,1,2,1,6,17,3,6,1,2,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Liberty Flames,LIB,Reece Davidson,5460097,0,0,23,11,4,3,1,1,0,0,1,1,3,3,1,1,4,4,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Liberty Flames,LIB,TJ Drain,5254331,0,0,27,18,7,5,2,1,1,1,0,3,7,9,0,1,4,4,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Liberty Flames,LIB,Ryan Jones Jr.,5238192,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Liberty Flames,LIB,Matthew Shelton,5460098,0,0,3,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Liberty Flames,LIB,Cobi Campbell,5240746,0,0,13,0,1,0,1,0,0,0,0,2,0,3,0,3,0,0,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Liberty Flames,LIB,Sean Register Jr.,5460095,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Liberty Flames,LIB,Dillon Claussen,5460094,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Liberty Flames,LIB,Brady Kester,5313665,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Liberty Flames,LIB,Torr Sorensen,5313663,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401926795,Richmond Spiders,Liberty Flames,4,Liberty Flames,LIB,Drew Grimes,5254335,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,IUPUI Jaguars,IUIN,Kameron Tinsley,5313214,1,0,22,8,7,2,5,1,0,1,1,2,3,6,2,3,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,IUPUI Jaguars,IUIN,Reece Hagy,5313207,1,0,17,4,4,0,4,1,0,0,0,0,2,4,0,0,0,1,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,IUPUI Jaguars,IUIN,Precious Idiaru,5109028,1,0,14,2,2,0,2,1,0,0,1,4,1,3,0,2,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,IUPUI Jaguars,IUIN,Peyton Heiss,5459228,1,0,17,5,6,2,4,2,0,0,1,2,2,8,1,5,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,IUPUI Jaguars,IUIN,Gus Etchison,4898348,1,0,18,16,0,0,0,2,0,1,1,1,5,9,0,3,6,7,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,IUPUI Jaguars,IUIN,Antoine Arnett,5459227,0,0,11,3,0,0,0,0,0,1,0,0,0,0,0,0,3,4,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,IUPUI Jaguars,IUIN,Manasseh Stackhouse,5241670,0,0,15,5,6,1,5,5,3,1,0,0,2,3,1,1,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,IUPUI Jaguars,IUIN,Markus Pastorcic-Straun,5459233,0,0,17,8,5,3,2,0,0,1,2,1,4,5,0,0,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,IUPUI Jaguars,IUIN,Landon Osswald,5459232,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,IUPUI Jaguars,IUIN,Kaloyan Kolev,5459231,0,0,4,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,IUPUI Jaguars,IUIN,Tarik Fadel Mula,5459230,0,0,18,2,3,2,1,1,0,0,0,2,1,5,0,1,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,IUPUI Jaguars,IUIN,Trey Drexler,5459229,0,0,10,0,2,0,2,2,0,0,2,2,0,2,0,1,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,IUPUI Jaguars,IUIN,Jason Clarke Jr.,5239579,0,0,17,10,1,0,1,3,1,1,0,1,3,5,2,3,2,4,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,IUPUI Jaguars,IUIN,Billy Smith,5108028,0,0,18,18,0,0,0,0,0,0,0,1,6,8,4,5,2,2,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,Maryland Eastern Shore Hawks,UMES,Alvin Cole,5324366,1,0,26,4,6,0,6,1,0,0,1,4,2,11,0,4,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,Maryland Eastern Shore Hawks,UMES,Ebenezer Ogoh,5241664,1,0,14,4,1,1,0,0,0,0,0,3,1,2,0,0,2,5,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,Maryland Eastern Shore Hawks,UMES,Victor Ezeh,5459604,1,0,24,7,4,0,4,3,1,0,0,2,3,6,1,3,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,Maryland Eastern Shore Hawks,UMES,Bobby Gardner,5459600,1,0,33,16,4,0,4,2,2,0,2,1,8,17,0,4,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,Maryland Eastern Shore Hawks,UMES,Isaiah Griffin,5177342,1,0,32,16,4,2,2,7,0,0,1,1,4,10,2,3,6,7,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,Maryland Eastern Shore Hawks,UMES,Souleymane Sylla,5459605,0,0,4,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,Maryland Eastern Shore Hawks,UMES,Roman Cummings,5459601,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,Maryland Eastern Shore Hawks,UMES,Da'Shawn Hall-Johnson,5459599,0,0,5,2,1,0,1,0,2,0,0,0,0,2,0,1,2,2,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,Maryland Eastern Shore Hawks,UMES,Gerlouis Tokody,5320720,0,0,5,2,0,0,0,0,0,0,1,1,1,2,0,0,0,1,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,Maryland Eastern Shore Hawks,UMES,Lucius Gibson-Savadel,5177281,0,0,12,2,3,1,2,0,0,0,0,1,1,3,0,0,0,1,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,Maryland Eastern Shore Hawks,UMES,Levi Beckwith,5314177,0,0,16,3,1,1,0,0,0,0,0,0,1,5,1,2,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,Maryland Eastern Shore Hawks,UMES,Emmanuel Johnson III,5459602,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,Maryland Eastern Shore Hawks,UMES,Saadiq Moore,5241317,0,0,21,3,0,0,0,1,1,0,1,1,1,1,1,1,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,Maryland Eastern Shore Hawks,UMES,Israel Hall,5181474,0,0,5,2,2,1,1,1,0,0,0,0,1,1,0,0,0,0,1
+2026-11-22,401921176,IUPUI Jaguars,Maryland Eastern Shore Hawks,2,Maryland Eastern Shore Hawks,UMES,Elson Berhanu,5317692,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,Andy Sigiscar,5241444,1,0,17,6,5,3,2,2,0,1,1,4,3,6,0,0,0,0,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,Jevon Porter,4684798,1,0,24,8,5,1,4,0,0,1,1,4,2,6,1,4,3,4,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,Zion Sensley,5242262,1,0,36,11,8,1,7,1,4,0,1,1,3,11,2,6,3,3,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,Mazi Mosley,5144106,1,0,20,2,2,0,2,5,0,0,2,2,1,7,0,1,0,0,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,Jasai Miles,5143601,1,0,34,23,6,1,5,2,0,0,1,4,9,10,4,4,1,3,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,JJ Harris,5458402,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,Christian Humphrey-Rembert,5323979,0,0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,Aaron McBride,4872743,0,0,19,4,3,1,2,0,1,1,1,4,2,8,0,1,0,1,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,Zamir Paschal,5308421,0,0,8,0,1,0,1,1,0,0,2,0,0,4,0,1,0,0,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,All Wright,5241430,0,0,37,18,1,0,1,6,1,0,3,2,6,10,1,1,5,7,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,Abdoul Bare,5458404,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,Donovan Miller,5458403,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,George Tupy,5197991,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,Donovan Rivers,5179287,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,Aaron Banks,5458405,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,Cooper Smith,5314802,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,Loyola Marymount Lions,LMU,AJ Thomas,5314795,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Olivier Rioux,5184753,1,0,17,9,4,1,3,0,0,0,1,1,4,6,0,0,1,5,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Tama Isaac,5313007,1,0,30,6,2,0,2,9,1,0,2,0,2,5,0,0,2,3,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Jovan Jester Jr.,5241931,1,0,25,11,2,0,2,1,2,0,1,3,5,11,0,4,1,4,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Nils Cooper,5176518,1,0,28,13,6,1,5,3,2,1,0,2,4,6,0,1,5,6,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Langston Redfield,4897677,1,0,17,2,0,0,0,0,0,0,2,3,1,2,0,0,0,0,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Dom Bentho,5458679,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Parker Spees,5458678,0,0,6,0,2,0,2,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Nes Emeneke,5254329,0,0,22,12,4,0,4,1,0,2,1,3,4,7,0,0,4,6,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Luke Isaak,5313009,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Josiah Johnson,5308007,0,0,29,13,7,0,7,2,0,0,5,2,6,13,1,2,0,0,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Bryce Goldman,5254330,0,0,7,2,3,0,3,1,0,0,0,2,0,1,0,0,2,2,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Torian Lee,5241929,0,0,13,0,1,0,1,0,0,0,1,2,0,2,0,2,0,1,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Ben Egbo,5176396,0,0,2,0,1,1,0,0,0,0,1,1,0,0,0,0,0,0,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Mason Hodges,5313010,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Elijah Chol,5107163,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Harrison Carrington,5105615,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Josh Palmer,5313008,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917540,Loyola Marymount Lions,UC Irvine Anteaters,2,UC Irvine Anteaters,UCI,Tishan Ahir,5241932,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Eternity Eguagie,5312069,1,0,9,0,2,1,1,0,0,0,3,3,0,1,0,0,0,0,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Jimmy Oladokun Jr.,5117583,1,0,28,15,7,2,5,0,1,3,0,2,7,8,0,0,1,2,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Jaxson Thompson,5327884,1,0,22,20,2,0,2,6,0,0,3,4,7,11,3,4,3,5,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Carmelo Adkins,5183294,1,0,28,9,3,0,3,2,3,0,3,4,3,10,1,4,2,2,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Jacob Dar,5111629,1,0,34,23,11,1,10,1,3,4,4,1,6,8,3,3,8,10,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Alexander Leeth,5327880,0,0,23,9,6,0,6,1,0,1,0,3,3,5,2,4,1,3,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Jarne Elouna Eyenga,5312041,0,0,10,2,2,0,2,0,0,0,1,2,1,1,0,0,0,0,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Tristan Vukotic,5458687,0,0,4,2,1,0,1,1,1,0,0,0,0,1,0,1,2,2,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Kaiden Myers,5458686,0,0,15,0,1,1,0,2,0,1,2,1,0,2,0,2,0,0,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Dallas Hobbs,5177125,0,0,27,5,0,0,0,7,0,0,4,4,2,5,1,3,0,0,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Zalan Flasar,5458685,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Evan Cochran,5254172,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Rohan Amin,5458688,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Bodey Howell,5254173,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Cole Andrews-Heitz,5175820,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Rice Owls,RICE,Cam Carroll,5144088,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Lamar Cardinals,LAM,Dominic Eason,5460774,1,0,23,8,5,3,2,0,0,0,3,2,4,8,0,2,0,0,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Lamar Cardinals,LAM,Caden Hinker,5460771,1,0,19,5,0,0,0,0,2,1,2,5,2,5,1,3,0,0,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Lamar Cardinals,LAM,Jeremiah Jones,5460776,1,0,26,6,6,2,4,1,2,0,0,5,2,6,0,1,2,3,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Lamar Cardinals,LAM,Niccolo Moretti,5126036,1,0,33,18,4,1,3,7,0,0,2,1,6,9,1,4,5,6,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Lamar Cardinals,LAM,Quante Berry,5105618,1,0,30,27,9,2,7,2,3,0,2,3,11,25,1,10,4,5,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Lamar Cardinals,LAM,Abeeng Agot,5460773,0,0,4,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Lamar Cardinals,LAM,Martin Minarovjech,5460778,0,0,18,3,8,7,1,0,1,0,1,2,0,5,0,2,3,4,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Lamar Cardinals,LAM,M.J. Wardlow,5460777,0,0,22,9,3,3,0,0,0,0,0,2,3,9,3,5,0,0,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Lamar Cardinals,LAM,Mike Collins,5313127,0,0,12,5,1,1,0,1,1,0,0,0,2,8,0,0,1,3,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Lamar Cardinals,LAM,Filip Radakovic,5243012,0,0,13,0,0,0,0,0,1,0,1,0,0,2,0,1,0,0,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Lamar Cardinals,LAM,Marko Ljubicic,5246878,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Lamar Cardinals,LAM,Matt Reed,4858602,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Lamar Cardinals,LAM,Santana Lynch,5460775,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401925013,Rice Owls,Lamar Cardinals,2,Lamar Cardinals,LAM,Lamont Hartfileld,5460772,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,North Carolina Asheville Bulldogs,UNCA,Myles Mayfield,5313542,1,0,34,12,9,2,7,2,1,1,1,0,6,10,0,1,0,1,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,North Carolina Asheville Bulldogs,UNCA,Daniel Thomas,5241247,1,0,22,6,3,1,2,1,0,1,1,4,1,5,0,0,4,4,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,North Carolina Asheville Bulldogs,UNCA,Ja'Corey Lipkins,5313720,1,0,18,5,3,0,3,3,0,0,2,3,2,6,1,4,0,0,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,North Carolina Asheville Bulldogs,UNCA,Khayri Dunn,5312451,1,0,24,14,3,0,3,1,1,0,1,1,4,11,2,8,4,4,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,North Carolina Asheville Bulldogs,UNCA,Kelcy Phipps,5175677,1,0,20,7,3,1,2,1,0,0,1,5,2,5,0,2,3,4,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,North Carolina Asheville Bulldogs,UNCA,Abou Magassa,5174639,0,0,14,2,3,1,2,1,0,0,0,3,1,3,0,0,0,0,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,North Carolina Asheville Bulldogs,UNCA,Logan Johnson,5459896,0,0,13,3,2,0,2,0,1,0,0,1,1,1,1,1,0,0,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,North Carolina Asheville Bulldogs,UNCA,Tylon Chatman,5459895,0,0,30,11,2,0,2,1,0,0,1,4,4,8,1,2,2,3,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,North Carolina Asheville Bulldogs,UNCA,Connor Dubsky,5174622,0,0,25,17,1,0,1,0,0,0,2,2,4,8,4,6,5,5,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,North Carolina Asheville Bulldogs,UNCA,Quintin Mansfield,5459894,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,North Carolina Asheville Bulldogs,UNCA,Sage Tolentino,4838724,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,North Carolina Asheville Bulldogs,UNCA,Brayden Rivers,5313544,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,North Carolina Asheville Bulldogs,UNCA,Ian Bailey,5459897,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,North Carolina Asheville Bulldogs,UNCA,Jermaurhiyun Anderson,5313668,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,North Carolina Asheville Bulldogs,UNCA,Corey Jones,5176357,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Will Shaver,4684838,1,0,28,17,10,1,9,1,0,3,0,2,6,9,0,1,5,9,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Cade Norris,5241374,1,0,32,11,1,0,1,4,0,0,0,1,4,11,0,1,3,5,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Ty Davis,5149116,1,0,29,8,3,0,3,2,1,0,1,2,3,7,1,4,1,2,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Cooper Noard,5106247,1,0,34,13,6,0,6,0,1,0,1,0,3,7,2,6,5,6,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Isaiah Campbell-Finch,5101768,1,0,22,14,0,0,0,2,2,0,2,2,5,6,0,1,4,6,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Caleb Harrison,5243240,0,0,7,0,2,0,2,0,0,2,0,2,0,0,0,0,0,0,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Braeden MacVicar,5176792,0,0,2,3,2,0,2,0,0,0,0,1,1,1,1,1,0,3,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Lawson Lee,5462475,0,0,3,0,1,1,0,1,0,0,0,1,0,1,0,0,0,0,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,JD Gossett,5314543,0,0,4,0,1,0,1,0,0,0,0,1,0,2,0,0,0,1,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Najimi George,5314323,0,0,17,4,3,2,1,0,1,0,0,3,2,3,0,0,0,0,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Brandon Fussell,5189546,0,0,12,2,1,0,1,0,1,0,1,2,1,3,0,1,0,0,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Win Miller,5176308,0,0,10,8,0,0,0,1,0,0,0,1,2,3,2,3,2,2,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Bradley Kemp,5462474,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Judson Bjornstad,5247933,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Joshua Hughes,5107366,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Cooper Davenport,5314544,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Corey Brown,5243239,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401922293,North Carolina Asheville Bulldogs,Samford Bulldogs,2,Samford Bulldogs,SAM,Zach Lamey,5176194,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,William Robinson,5464456,1,0,24,8,5,0,5,0,1,2,3,4,4,6,0,0,0,2,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Jackson Simmons,5464452,1,0,19,8,0,0,0,1,0,0,1,3,3,9,2,6,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Trent Clark,5464451,1,0,20,3,4,0,4,2,1,0,0,3,1,6,0,2,1,2,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Ahmari Hicks,5316999,1,0,24,8,1,0,1,0,0,0,0,1,3,8,2,4,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Bo Koebbe,5260433,1,0,21,7,2,0,2,1,1,0,2,3,3,7,0,1,1,1,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Elias Norman,5464455,0,0,3,8,0,0,0,0,0,0,0,1,3,3,2,2,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Stas Toderasco,5464454,0,0,10,2,3,2,1,2,3,1,0,1,1,7,0,3,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Sterling Bohn,5464453,0,0,5,0,2,0,2,0,1,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Judah Carlyle,5464450,0,0,23,8,3,0,3,0,0,0,0,1,3,8,2,3,0,2,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Sergej Cvetkovic,5317003,0,0,10,2,1,0,1,0,0,0,0,0,1,3,0,2,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Stefan Janevski,5317002,0,0,9,6,1,1,0,1,0,0,1,0,3,6,0,2,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Jake Benham,5316998,0,0,12,0,3,1,2,3,0,0,2,0,0,3,0,2,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Zack Turner,5316997,0,0,11,5,2,0,2,1,1,0,1,1,1,3,1,2,2,2,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Grant Hensley,5185303,0,0,9,2,0,0,0,0,3,0,0,0,0,1,0,1,2,2,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Cairo Morales,5464449,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Te'Jon McDaniel-McCormick,5317005,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Milligan Buffaloes,MILG,Liviu Anton,5317001,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Or Ashkenazi,5313706,1,0,10,9,4,1,3,0,1,0,1,1,2,3,1,2,4,5,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Truman Byrne,5312919,1,0,17,8,1,0,1,3,1,0,0,1,2,9,2,7,2,2,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Titas Sargiunas,5175660,1,0,10,7,4,0,4,0,0,0,0,0,3,6,1,4,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Hugo Tidare,5458819,1,0,18,2,6,1,5,1,2,1,2,1,1,4,0,2,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Mateo Esmeraldo,5107530,1,0,14,4,5,1,4,3,1,0,0,0,2,3,0,1,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Sam Groth,5458821,0,0,4,2,1,1,0,0,0,0,1,0,1,1,0,0,0,2,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Sawyer Dotson,5327889,0,0,21,14,9,3,6,0,0,1,0,1,5,7,3,5,1,4,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Hendrix Loughridge,5327883,0,0,17,11,7,2,5,0,0,0,2,2,5,7,1,2,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Josh Scott,5313707,0,0,18,10,6,1,5,1,0,0,1,0,4,5,2,3,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Luke Jack,5313703,0,0,21,13,2,0,2,4,2,0,4,1,4,10,1,3,4,7,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Kellen Quinn,5458820,0,0,9,5,2,1,1,1,0,0,0,0,2,6,1,4,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Vuk Visnjic,5458818,0,0,21,2,5,4,1,4,0,0,2,4,1,4,0,1,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Zion Wells,5327897,0,0,20,5,5,0,5,3,0,0,3,1,2,7,1,4,0,0,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Kennedy Okpara,5313705,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Devyn Martin,5313704,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920708,Milligan Buffaloes,Lipscomb Bisons,2,Lipscomb Bisons,LIP,Takai Simpkins,5174937,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Tiernan Stynes,5464743,1,0,29,21,6,3,3,4,0,1,0,3,7,14,4,9,3,4,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Matthew Willenborg,5464742,1,0,32,13,10,2,8,3,1,3,0,5,3,9,2,7,5,6,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Anthony Ponga,5464739,1,0,35,11,5,1,4,2,1,0,1,1,4,7,1,2,2,2,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Christian Williams,5312315,1,0,28,21,2,0,2,6,3,0,1,3,8,16,5,9,0,2,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Joshua Ward,5180837,1,0,29,17,2,0,2,5,4,1,4,3,7,12,0,2,3,4,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Kendrick De Luna,5175763,0,0,11,0,1,0,1,0,0,0,1,4,0,0,0,0,0,0,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Rockwell Reynolds,5175393,0,0,3,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Marley Zeller,5240614,0,0,11,5,1,1,0,0,1,1,1,1,2,6,1,4,0,0,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Bailey Nunn,5175404,0,0,22,4,1,0,1,2,0,0,0,0,0,2,0,1,4,4,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Sean Chris Tresvant,5464741,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Malcolm Bell,5464740,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Henry Beckett,5328515,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Matthew Quinlan,5312319,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Davis White,5312311,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Greg Howard Jr.,5309816,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Troy Jenkins,5241236,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Cal State Fullerton Titans,CSUF,Drew McConnell,4897705,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,Jaquay Randolph,5321954,1,0,26,10,6,2,4,2,0,1,0,2,3,9,0,1,4,5,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,KC Ibekwe,5105631,1,0,16,10,2,2,0,0,0,1,0,1,5,7,0,0,0,0,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,Dennis Johnson III,5455853,1,0,32,18,6,0,6,5,0,0,1,0,7,13,3,4,1,2,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,Yaroslav Nikonov,5455852,1,0,33,10,4,1,3,5,0,0,6,2,4,13,0,5,2,2,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,Emil Skytta,5108046,1,0,27,2,4,3,1,3,0,0,1,1,1,5,0,1,0,0,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,Antonio Pusateri,5455859,0,0,5,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,Luke Kearney,5182081,0,0,23,7,4,2,2,1,0,0,1,3,2,7,1,4,2,2,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,Charles Chukwu,4838708,0,0,9,8,4,0,4,0,0,1,0,1,2,3,0,0,4,4,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,Trevor Frank,5455855,0,0,4,0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,Nehemiah Pollard,5455854,0,0,10,6,2,0,2,0,0,0,0,3,2,2,2,2,0,0,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,Koren Johnson,5105649,0,0,15,4,1,0,1,4,3,0,5,5,2,4,0,2,0,0,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,Alexandros Skliros,5455857,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,Francesco Corato,5455856,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,Brayden Barron,5313266,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,Gantas Krizanauskas,5455858,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401920159,Cal State Fullerton Titans,Portland State Vikings,2,Portland State Vikings,PRST,Colt Ness,5313264,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,NJIT Highlanders,NJIT,Victor Vanderstraeten,5457798,1,0,35,6,7,0,7,2,0,0,0,2,2,6,0,0,2,6,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,NJIT Highlanders,NJIT,John Kelly,5239759,1,0,30,5,4,3,1,1,2,0,1,2,2,6,0,2,1,2,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,NJIT Highlanders,NJIT,Mario Tatum Jr.,5314580,1,0,34,18,2,1,1,0,0,0,0,3,4,9,2,4,8,10,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,NJIT Highlanders,NJIT,David Bolden,5313131,1,0,31,11,3,0,3,4,0,0,2,5,4,10,2,4,1,3,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,NJIT Highlanders,NJIT,Brandon Stores Jr.,5144109,1,0,19,4,1,0,1,1,1,0,2,3,1,5,0,2,2,2,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,NJIT Highlanders,NJIT,Brendan Oliver,5311728,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,NJIT Highlanders,NJIT,Stefan Jimenez-Vojnic,5239756,0,0,5,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,NJIT Highlanders,NJIT,Jayonni Durrough,5457797,0,0,12,3,0,0,0,0,0,0,0,3,1,1,0,0,1,2,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,NJIT Highlanders,NJIT,Rocco Awad,5313134,0,0,22,9,1,0,1,1,0,0,1,2,4,7,1,2,0,0,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,NJIT Highlanders,NJIT,Quentin Duncan,5239757,0,0,11,3,0,0,0,0,1,0,1,0,1,3,1,2,0,0,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,NJIT Highlanders,NJIT,Matheo Coffi,5313655,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,NJIT Highlanders,NJIT,Zack Scherler,5313133,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,NJIT Highlanders,NJIT,AJ Altobelli,5313132,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,Boston College Eagles,BC,Colby Duggan,5174947,1,0,31,22,7,3,4,0,0,0,0,2,8,12,4,8,2,2,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,Boston College Eagles,BC,Luke Hunger,5105833,1,0,7,0,1,1,0,0,0,0,2,0,0,2,0,1,0,0,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,Boston College Eagles,BC,Zak Smrekar,5351298,1,0,31,16,4,0,4,3,2,0,1,4,6,9,1,3,3,5,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,Boston College Eagles,BC,Ernest Shelton,5314297,1,0,24,10,2,0,2,2,1,1,2,4,3,8,3,8,1,2,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,Boston College Eagles,BC,Armoni Zeigler,5177148,1,0,36,10,3,1,2,7,2,2,1,0,3,6,0,1,4,4,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,Boston College Eagles,BC,Brandon Benjamin,5311734,0,0,33,11,13,3,10,3,0,4,2,3,4,4,0,0,3,5,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,Boston College Eagles,BC,Andrija Bukumirovic,5242999,0,0,20,10,3,0,3,0,0,0,0,4,4,9,1,6,1,2,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,Boston College Eagles,BC,Aly Tounkara,5242438,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,Boston College Eagles,BC,Jacob Furphy,5248294,0,0,6,0,0,0,0,1,0,0,0,3,0,1,0,1,0,0,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,Boston College Eagles,BC,Will Eggemeier,5238156,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,Boston College Eagles,BC,JB Frankel,5175017,0,0,12,0,3,1,2,2,1,0,1,1,0,3,0,2,0,0,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,Boston College Eagles,BC,Jameson O'Toole,5174589,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,Boston College Eagles,BC,Jack Bailey,5144146,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,Boston College Eagles,BC,Jordan Ghee,5351294,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401909556,NJIT Highlanders,Boston College Eagles,2,Boston College Eagles,BC,Money Williams,5177694,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,Temple Owls,TEM,Sir Issac Herron,4897258,1,0,18,4,5,2,3,0,0,0,2,3,2,3,0,0,0,0,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,Temple Owls,TEM,Dallis Dillard,5458747,1,0,26,5,2,0,2,3,1,0,0,4,1,3,1,2,2,2,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,Temple Owls,TEM,Gavin Griffiths,4884255,1,0,31,13,6,3,3,1,0,1,1,3,4,12,3,7,2,2,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,Temple Owls,TEM,Cam Scott,4869784,1,0,34,24,2,1,1,0,4,1,0,0,5,17,4,9,10,11,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,Temple Owls,TEM,Derrian Ford,4684720,1,0,31,15,2,1,1,1,0,0,0,0,3,13,1,2,8,10,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,Temple Owls,TEM,Edwin Suarez Jr.,5313291,0,0,9,2,2,1,1,0,0,0,1,4,1,2,0,0,0,0,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,Temple Owls,TEM,Baboucarr Njie,5240407,0,0,14,0,5,4,1,0,0,1,1,5,0,2,0,0,0,2,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,Temple Owls,TEM,Christian Beam,5313071,0,0,3,0,0,0,0,0,0,1,1,1,0,1,0,0,0,0,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,Temple Owls,TEM,Cam Wallace,5254181,0,0,2,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,Temple Owls,TEM,Dez White,5175842,0,0,16,0,1,0,1,1,1,0,0,1,0,3,0,3,0,0,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,Temple Owls,TEM,Deuce Drake,5106739,0,0,16,7,2,1,1,2,0,0,1,4,2,4,0,0,3,5,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,Temple Owls,TEM,Mohamed Keita,5105605,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,Temple Owls,TEM,Derrick Morton-Rivera,5327882,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,Temple Owls,TEM,Jordan Marsh,5176755,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,Temple Owls,TEM,Olin Chamberlain Jr.,5101771,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,SFA Lumberjacks,SFA,Gediminas Alisas,5314593,1,0,23,11,6,4,2,1,0,0,2,2,5,6,0,0,1,2,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,SFA Lumberjacks,SFA,Erik Makke,5462742,1,0,29,22,4,2,2,3,0,0,4,3,4,8,2,5,12,13,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,SFA Lumberjacks,SFA,Narit Chotikavanic,5314587,1,0,31,11,5,0,5,1,0,0,0,2,4,10,3,6,0,0,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,SFA Lumberjacks,SFA,Christian Green,5247636,1,0,17,5,5,0,5,1,0,0,0,5,2,3,0,0,1,3,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,SFA Lumberjacks,SFA,MJ Russell,5105539,1,0,20,0,7,2,5,1,0,1,2,5,0,3,0,3,0,0,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,SFA Lumberjacks,SFA,Kobi Pearson,5314703,0,0,22,13,3,1,2,1,0,0,1,3,4,4,0,0,5,6,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,SFA Lumberjacks,SFA,Edwin Daniel,5311865,0,0,17,6,6,1,5,0,0,5,2,0,2,4,0,0,2,4,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,SFA Lumberjacks,SFA,Amari Reed,5196935,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,SFA Lumberjacks,SFA,Courterius Scott,5462741,0,0,6,0,0,0,0,0,0,0,1,4,0,0,0,0,0,0,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,SFA Lumberjacks,SFA,Marcus Scurry,5314586,0,0,26,2,3,0,3,0,0,0,1,0,0,7,0,3,2,2,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,SFA Lumberjacks,SFA,Ashton Simmons,5179086,0,0,9,2,1,0,1,1,0,0,2,1,0,0,0,0,2,2,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,SFA Lumberjacks,SFA,Kensington Candler,5462743,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,SFA Lumberjacks,SFA,Manu Manciel,5325988,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,SFA Lumberjacks,SFA,Bryceson Melvin,5314588,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921205,Temple Owls,SFA Lumberjacks,2,SFA Lumberjacks,SFA,Easton Hupp,5313452,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Cameron Wallace,5314309,1,0,27,16,7,4,3,2,0,1,0,5,6,10,0,0,4,4,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Fallou Diagne,5106839,1,0,7,3,0,0,0,0,0,0,0,2,1,2,1,2,0,0,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Anthony Igiede,5461619,1,0,39,13,9,1,8,3,1,2,2,2,6,12,0,2,1,2,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Jalyke Gaines-Wyatt,5177538,1,0,32,22,4,0,4,1,1,0,4,2,6,13,1,5,9,11,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Isaac Taveras,5176218,1,0,25,17,6,0,6,1,3,0,3,4,6,8,1,1,4,5,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Marcus Overstreet,5243238,0,0,13,6,4,2,2,0,0,1,0,2,2,2,0,0,2,2,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,DeAndre Harvey,5461617,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Elliot Tulip,5461616,0,0,11,9,1,0,1,0,0,0,0,1,3,5,3,4,0,0,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Camden Cerese,5322159,0,0,7,3,2,1,1,1,0,0,0,0,1,2,1,2,0,1,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Chandler Watts,5313271,0,0,19,4,1,0,1,0,0,2,1,4,1,5,0,0,2,3,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Brandon Weston,4577803,0,0,19,6,3,2,1,1,1,0,1,2,2,3,0,1,2,2,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Mike Montano,5461618,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Max Blank,5461621,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Brooks Roberts,5471855,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Dorion Bowen,5461620,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Cy Merrett,5461615,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Southern Miss Golden Eagles,USM,Brewer Carruth,5240665,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,Carter Hopoi,5313888,1,0,35,15,0,0,0,2,0,2,0,3,5,6,0,0,5,6,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,JT Pettigrew,5313886,1,0,32,22,8,2,6,1,0,0,3,5,6,10,0,0,10,14,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,Terron Garrett,5461332,1,0,29,9,1,0,1,1,1,2,1,4,2,6,0,1,5,5,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,Rakim Chaney,5313883,1,0,28,12,4,2,2,1,2,0,0,2,4,10,3,6,1,2,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,Justus McNair,5241429,1,0,30,7,0,0,0,0,1,0,1,3,3,10,0,2,1,3,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,Hudson Scroggins,5461331,0,0,4,0,1,1,0,1,0,0,0,0,0,2,0,0,0,0,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,Kai Yu,5175971,0,0,4,0,3,1,2,0,0,0,1,1,0,0,0,0,0,0,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,Rajan Roberts,5461327,0,0,28,24,1,0,1,1,1,0,3,3,9,12,5,7,1,2,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,Bruno Alocen,5241387,0,0,10,0,1,0,1,1,1,0,0,1,0,3,0,2,0,0,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,George Richardson,5461330,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,Kobe Walker,5313889,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,Justin Curry II,5461329,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,Dylan Moles,5461328,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,Sader Servilus,5313892,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,Camden Webster,5313885,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401928999,Southern Miss Golden Eagles,Valparaiso Beacons,2,Valparaiso Beacons,VAL,Nick Lombardi,5241433,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,Alec Anigbata,5457377,1,0,25,0,2,0,2,0,0,1,0,1,0,6,0,3,0,0,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,Malek Gomma,5177717,1,0,15,2,3,0,3,1,0,0,1,2,1,3,0,0,0,0,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,TJ Burch,5241483,1,0,29,13,3,0,3,1,4,0,1,0,6,8,1,2,0,1,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,Jackson Holcombe,5176632,1,0,28,7,2,0,2,4,2,0,1,1,3,9,0,4,1,1,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,Trey Campbell,5107887,1,0,32,9,0,0,0,6,0,0,4,1,3,8,2,4,1,2,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,Jaxon Johnson,5457374,0,0,18,6,1,0,1,0,1,0,0,3,2,5,2,5,0,0,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,Babacar Faye,4897000,0,0,10,5,6,2,4,1,0,0,1,1,2,3,0,1,1,1,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,Fynn Schott,5457376,0,0,15,9,4,4,0,0,0,0,0,2,4,7,0,0,1,2,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,Styles Clemmons,5308415,0,0,7,2,2,0,2,0,0,0,0,0,1,2,0,0,0,0,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,Taison Chatman,4685646,0,0,21,9,4,1,3,1,1,0,4,4,3,5,3,4,0,0,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,Zati Loubaki,5457379,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,Grayson Gaddis,5241294,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,Lukas McCanna,5457378,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,David Katoa,5457375,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,Lucas Langarita,5331713,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Utah Utes,UTAH,Obomate Abbey,5311937,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Minnesota Golden Gophers,MINN,Grayson Grove,5239570,1,0,17,3,2,0,2,0,0,0,0,1,1,2,1,1,0,0,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Minnesota Golden Gophers,MINN,Bobby Durkin,5174568,1,0,25,10,5,1,4,4,1,0,1,0,3,9,2,7,2,2,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Minnesota Golden Gophers,MINN,Jaylen Crocker-Johnson,4894462,1,0,37,31,8,3,5,1,0,0,1,2,11,14,8,8,1,1,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Minnesota Golden Gophers,MINN,Isaac Asuma,5144165,1,0,35,6,8,1,7,4,4,0,5,4,2,9,2,6,0,0,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Minnesota Golden Gophers,MINN,Kyan Evans,5093253,1,0,31,9,5,2,3,8,3,0,1,2,3,8,1,3,2,2,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Minnesota Golden Gophers,MINN,Malick Kordel,5311988,0,0,21,9,1,1,0,1,0,2,0,1,4,5,0,0,1,2,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Minnesota Golden Gophers,MINN,Nolan Groves,5311929,0,0,12,0,0,0,0,1,0,0,1,0,0,2,0,1,0,0,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Minnesota Golden Gophers,MINN,Kai Shinholster,5254164,0,0,18,9,3,1,2,1,0,0,2,0,3,8,3,5,0,0,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Minnesota Golden Gophers,MINN,Malachi Palmer,5239554,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Minnesota Golden Gophers,MINN,Nolen Anderson,5310820,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Minnesota Golden Gophers,MINN,Chadrack Mpoyi,5456491,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Minnesota Golden Gophers,MINN,Blake Nixon Jr.,5456490,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Minnesota Golden Gophers,MINN,Max Lorenson,5311996,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Minnesota Golden Gophers,MINN,Cedric Tomes,5310821,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921420,Utah Utes,Minnesota Golden Gophers,2,Minnesota Golden Gophers,MINN,Winters Grady,5174808,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,Portland Pilots,PORT,Timo George,5314717,1,0,25,10,8,1,7,1,0,0,0,4,4,5,0,0,2,5,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,Portland Pilots,PORT,Dante Censori-Hercules,5314718,1,0,17,1,1,0,1,2,1,0,0,2,0,0,0,0,1,2,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,Portland Pilots,PORT,Riley Parker,5242402,1,0,37,9,3,0,3,3,0,0,3,2,4,10,1,6,0,0,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,Portland Pilots,PORT,Jaxon Olvera,5240934,1,0,33,11,4,2,2,4,0,0,3,4,5,15,1,3,0,0,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,Portland Pilots,PORT,Hunter Adam,5174570,1,0,43,17,7,1,6,1,0,2,2,2,6,13,2,9,3,4,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,Portland Pilots,PORT,Henry Sewell,5458427,0,0,12,4,2,0,2,0,0,0,0,1,2,2,0,0,0,0,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,Portland Pilots,PORT,Kaia Isaac,5314859,0,0,33,10,2,0,2,2,0,0,1,4,4,8,0,3,2,5,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,Portland Pilots,PORT,RJ Nance Jr.,5243135,0,0,25,9,0,0,0,2,1,0,0,1,2,7,2,7,3,4,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,Portland Pilots,PORT,Omer Sukur,5458424,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,Portland Pilots,PORT,Vito Perkovic,5312052,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,Portland Pilots,PORT,James O'Donnell,5241061,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,Portland Pilots,PORT,Dylan Moran,5458426,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,Portland Pilots,PORT,Austin Foxwell,5458425,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,Portland Pilots,PORT,Marchelo Moreira,5314721,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,Portland Pilots,PORT,Carlin Briggs,5240968,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,California Baptist Lancers,CBU,Aleksa Milenkovic,5458656,1,0,23,10,5,2,3,0,1,0,0,5,3,6,0,1,4,6,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,California Baptist Lancers,CBU,Rene D'Amelio,5314831,1,0,35,10,10,2,8,1,0,0,0,1,5,11,0,2,0,0,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,California Baptist Lancers,CBU,Terry Coner Jr.,5458652,1,0,40,34,6,1,5,8,3,0,2,3,12,16,4,5,6,7,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,California Baptist Lancers,CBU,Jordan Muller,5314832,1,0,39,2,2,0,2,3,0,0,1,0,1,9,0,5,0,0,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,California Baptist Lancers,CBU,Justas Stonkus,5239612,1,0,29,4,5,1,4,1,1,0,1,4,2,9,0,4,0,0,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,California Baptist Lancers,CBU,Jonas Zilinskas,5458657,0,0,16,7,3,1,2,0,0,0,0,1,3,6,1,2,0,1,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,California Baptist Lancers,CBU,Nick Richart,5175050,0,0,4,0,2,1,1,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,California Baptist Lancers,CBU,Steven Reynolds III,5458654,0,0,12,2,0,0,0,0,0,0,1,2,1,2,0,1,0,0,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,California Baptist Lancers,CBU,Odartey Blankson,5314833,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,California Baptist Lancers,CBU,Ethan Duncan,4897775,0,0,22,10,3,0,3,3,0,0,2,2,3,6,2,4,2,2,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,California Baptist Lancers,CBU,Anton Safin,5458658,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,California Baptist Lancers,CBU,Marko Kovac,5458660,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,California Baptist Lancers,CBU,Daniel Hansen,5458655,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,California Baptist Lancers,CBU,Brody Postorino,5458653,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917541,Portland Pilots,California Baptist Lancers,3,California Baptist Lancers,CBU,Jalen Dollar,5241322,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Nedas Raupelis,5458225,1,0,23,2,6,4,2,3,0,1,2,2,1,3,0,0,0,0,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Jonah Hinton,5239711,1,0,30,23,7,3,4,0,2,0,1,1,7,13,7,10,2,2,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Jason Fontenet II,5176464,1,0,28,6,6,1,5,0,0,0,2,2,2,10,1,3,1,2,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Dylan Williamson,5106727,1,0,36,13,1,0,1,7,0,0,1,0,6,13,1,5,0,0,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Jahmere Tripp,4848629,1,0,34,12,11,3,8,3,2,1,3,2,4,10,0,2,4,4,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Matas Deniusas,5314377,0,0,19,10,3,0,3,1,0,0,0,4,4,4,1,1,1,2,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Mouhamed Sow,4898259,0,0,18,8,2,1,1,0,1,2,1,1,2,2,0,0,4,6,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Jalen Harper,5311868,0,0,8,3,0,0,0,0,0,0,0,2,1,4,1,3,0,0,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Jaen Chatman,5308006,0,0,4,2,0,0,0,0,0,0,1,2,1,1,0,0,0,0,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Dashiell Mabilon,5458227,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Tim Martin II,5458226,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Javon Perry,5311869,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Steven Sherman,5458224,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Barrett Loer,5254325,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Jaymien Aponte,5239658,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,Rhode Island Rams,URI,Miftah Ibiyemi,5184110,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,UAB Blazers,UAB,Aleks Alston,5311975,1,0,19,4,7,4,3,0,0,0,0,2,1,6,0,2,2,3,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,UAB Blazers,UAB,Elijah Duval,5314849,1,0,22,8,3,1,2,2,1,0,2,2,3,7,0,1,2,3,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,UAB Blazers,UAB,Jeremy Elyzee,5243102,1,0,23,4,6,4,2,1,2,0,1,3,2,6,0,0,0,0,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,UAB Blazers,UAB,Salim London,5101806,1,0,34,12,5,0,5,2,2,0,1,1,5,7,0,1,2,2,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,UAB Blazers,UAB,Deuce Jones,4873087,1,0,32,15,1,0,1,2,1,0,3,1,4,8,0,2,7,11,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,UAB Blazers,UAB,KyeRon Lindsay-Martin,5105531,0,0,26,12,2,1,1,0,1,0,1,0,5,13,0,2,2,3,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,UAB Blazers,UAB,Antallah Sandlin-El,5177213,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,UAB Blazers,UAB,Kaleb Davis,5458763,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,UAB Blazers,UAB,Matt Mbole,5458761,0,0,10,2,3,0,3,0,0,0,0,3,1,1,0,0,0,0,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,UAB Blazers,UAB,Tim Holliday,5458762,0,0,4,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,UAB Blazers,UAB,Korie Corbett,5144525,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,UAB Blazers,UAB,T.J. Caldwell,5105545,0,0,26,7,2,2,0,0,1,1,0,0,2,9,1,5,2,2,1
+2026-11-22,401919020,Rhode Island Rams,UAB Blazers,2,UAB Blazers,UAB,Justyn Fernandez,4917385,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,James Porter III,5464887,1,0,20,2,0,0,0,1,0,0,2,3,1,2,0,0,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,Salim Arikat,5186839,1,0,22,25,2,0,2,0,2,1,2,3,9,13,6,8,1,1,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,Daniel Huerta,5464884,1,0,17,5,1,0,1,1,1,0,0,1,2,5,1,3,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,Amani Johnson,5464883,1,0,19,0,2,1,1,4,1,1,2,0,0,2,0,1,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,Kai Brown,5259873,1,0,25,8,2,1,1,5,1,0,3,0,3,8,0,2,2,2,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,Diego Sarabia,5464888,0,0,6,2,1,0,1,0,0,1,1,0,1,2,0,0,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,Alec Day,5464886,0,0,7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,Alex Jacob,5464889,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,Reed Nagel,5464885,0,0,5,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,Kingston Matin,5316131,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,Jamison Beesley,5316129,0,0,13,4,0,0,0,1,0,0,0,1,2,4,0,1,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,Devon Woods,5316127,0,0,13,2,1,1,0,3,0,0,0,2,1,5,0,3,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,Jonathan Moxie,5252494,0,0,15,6,2,0,2,1,3,0,1,4,1,4,0,2,4,4,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,Quentin Thompson,5251966,0,0,24,17,3,2,1,1,0,0,2,1,6,8,1,2,4,5,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,Marvin Brumfield,5191632,0,0,12,7,2,1,1,0,1,0,0,0,3,4,1,2,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Menlo Oaks,MNLO,Faris Mucharbach,5241259,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Vangelis Zougris,5311969,1,0,23,8,9,5,4,0,0,0,4,2,4,5,0,1,0,1,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Jazz Gardner,4685682,1,0,10,6,4,4,0,0,0,0,1,0,3,5,0,1,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Mantas Juzenas,5313030,1,0,29,20,8,3,5,3,1,1,3,2,6,12,4,9,4,5,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Jeremy Dent-Smith,5189814,1,0,22,12,1,0,1,3,3,0,0,0,4,13,2,8,2,2,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Joshua Dent,5183875,1,0,29,12,1,0,1,2,1,0,1,1,4,8,2,5,2,3,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Trent MacLean,5313032,0,0,1,3,0,0,0,0,0,0,0,0,1,2,1,2,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Thomas Ndong,5175014,0,0,10,6,3,1,2,1,0,1,0,1,3,3,0,0,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Kevin Gad,5105421,0,0,15,9,2,0,2,3,0,0,2,1,3,4,1,2,2,2,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Flynn Pavely,5458431,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Salih Altuntas,5311984,0,0,13,3,7,5,2,0,1,0,2,3,1,4,0,0,1,4,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Luke Fennell,5311847,0,0,9,3,0,0,0,2,0,0,0,2,1,2,1,2,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Darius Bivins,5210403,0,0,31,12,3,0,3,7,4,2,0,1,5,8,2,5,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Rory Hawke,5123978,0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Sam Curvy,5351500,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Jalen Lewis,5218271,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401929595,Menlo Oaks,Saint Mary's Gaels,2,Saint Mary's Gaels,SMC,Cooper Lewis,5458432,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,UT Martin Skyhawks,UTM,Gabrielius Bubnys,5462460,1,0,9,1,0,0,0,0,0,0,0,0,0,2,0,1,1,2,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,UT Martin Skyhawks,UTM,Ousseynou Sambe,5462458,1,0,22,5,12,6,6,0,1,0,1,3,2,5,0,0,1,2,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,UT Martin Skyhawks,UTM,Sasha Savkov,5462456,1,0,37,13,9,1,8,0,0,1,2,1,4,7,3,6,2,3,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,UT Martin Skyhawks,UTM,Filip Petkovski,5314376,1,0,36,10,2,0,2,5,0,0,2,3,3,9,0,3,4,4,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,UT Martin Skyhawks,UTM,Davi Remagen,5311960,1,0,30,21,2,1,1,1,3,0,4,4,7,13,3,4,4,6,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,UT Martin Skyhawks,UTM,Arminas Vilkas,5462462,0,0,16,10,8,5,3,0,0,0,1,4,3,4,0,0,4,4,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,UT Martin Skyhawks,UTM,Armandas Bancevicius,5462455,0,0,23,2,2,0,2,0,0,0,0,4,1,4,0,2,0,0,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,UT Martin Skyhawks,UTM,Kaan Onat,5462463,0,0,24,10,3,0,3,2,0,0,5,2,2,8,0,2,6,9,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,UT Martin Skyhawks,UTM,Nikola Janicic,5462459,0,0,21,4,1,0,1,1,1,0,0,2,1,3,1,3,1,2,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,UT Martin Skyhawks,UTM,Nikas Stuknys,5462457,0,0,7,0,2,1,1,1,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,UT Martin Skyhawks,UTM,Giorgi Sulaberidze,5462461,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,UT Martin Skyhawks,UTM,Vladimir Khryapa,5314375,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,UT Martin Skyhawks,UTM,Mai Hong,5462464,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,UT Martin Skyhawks,UTM,Reid Conley,5462454,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,UT Martin Skyhawks,UTM,Enrique Moya,5314370,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,Isaac Hawkins,5314813,1,0,31,12,4,3,1,1,0,1,0,4,4,7,0,0,4,6,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,Isaac Davis,4873202,1,0,12,6,2,1,1,0,0,0,1,4,2,4,0,1,2,2,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,Dominick Nelson,5241380,1,0,39,28,7,1,6,2,2,0,4,1,10,20,2,4,6,9,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,Jordy Barnes,5241264,1,0,37,15,4,0,4,5,2,0,0,1,5,9,4,7,1,2,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,Braden Housley,5105495,1,0,34,6,2,0,2,2,0,1,1,3,2,5,2,4,0,0,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,Deng Deng,5458708,0,0,16,3,2,0,2,1,0,1,1,5,1,3,1,2,0,0,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,Omar Mowafak,5458707,0,0,4,0,1,1,0,1,1,0,0,1,0,1,0,0,0,0,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,Tyler Weaver,5241382,0,0,16,3,1,0,1,1,1,0,0,3,1,5,0,1,1,2,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,Tyler Medaris,5241377,0,0,11,1,3,3,0,0,2,0,0,0,0,2,0,0,1,2,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,Tanner Davis,5314822,0,0,13,0,0,0,0,1,0,0,1,1,0,1,0,0,0,0,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,AJ Dixon,5243016,0,0,5,1,1,1,0,0,0,0,1,1,0,1,0,1,1,2,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,Sherman Weatherspoon IV,5176399,0,0,7,3,0,0,0,0,0,0,0,1,1,3,1,3,0,0,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,Jovan Nekic,5458711,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,Modestas Babraitis,5458710,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,Sebastian Muchitsch,5458709,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401921206,UT Martin Skyhawks,Utah Valley State Wolverines,3,Utah Valley State Wolverines,UVU,Jaxson Roberts,5314811,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Olavi Suutela,5313088,1,0,17,6,1,0,1,0,0,0,3,1,2,3,0,1,2,3,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Leo Beath,5106867,1,0,24,2,3,1,2,4,0,0,1,2,1,3,0,1,0,1,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Tom Beattie,5176372,1,0,20,2,1,0,1,2,0,0,2,4,1,2,0,0,0,0,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Treysen Eaglestaff,5107287,1,0,20,5,1,0,1,1,0,1,0,0,2,7,1,4,0,0,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Rahmir Barno,4895738,1,0,27,5,3,1,2,6,4,0,3,3,2,12,0,3,1,3,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Jake Holmes,5458703,0,0,20,11,1,0,1,1,0,1,1,3,4,8,3,7,0,3,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Jaden Vance,5313050,0,0,22,13,8,2,6,0,1,0,0,3,5,5,1,1,2,2,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Cade Pendleton,5107149,0,0,5,7,0,0,0,1,0,1,0,0,2,2,1,1,2,2,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Dimitrije Vukicevic,5241073,0,0,5,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Jordan Johnson,5458702,0,0,3,2,0,0,0,0,1,0,0,0,1,1,0,0,0,0,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Alex Chaikin,5243038,0,0,14,5,2,1,1,0,0,0,1,0,1,4,1,3,2,2,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Aidan Burke,5176423,0,0,9,3,0,0,0,2,0,0,0,0,1,1,1,1,0,0,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Jasen Brooks,5176421,0,0,14,3,2,0,2,1,2,0,1,3,1,2,1,2,0,0,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Kayde Dotson,5241246,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Yaqub Mir,5176424,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,UC San Diego Tritons,UCSD,Camp Wagner,5175821,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,Will Heimbrodt,5177716,1,0,23,14,8,2,6,1,2,1,2,2,5,8,1,2,3,3,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,Halvine Dzellat,5240256,1,0,23,13,8,3,5,0,0,0,0,1,5,11,1,2,2,2,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,Tyler Boston,5242942,1,0,24,7,2,0,2,1,1,0,3,2,2,4,0,2,3,4,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,Mason Williams,5175370,1,0,24,13,3,1,2,5,2,1,2,2,4,11,3,8,2,4,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,Maleek Arington,5107830,1,0,27,5,4,1,3,5,2,0,0,3,1,4,1,3,2,5,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,Yuto Kawashima,5241349,0,0,3,2,0,0,0,0,0,0,0,0,1,1,0,0,0,0,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,Ray Adams,5241346,0,0,3,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,Junseok Yeo,5176261,0,0,24,7,5,2,3,1,0,0,0,2,1,5,0,3,5,6,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,Ladji Coulibaly,5458454,0,0,14,4,4,1,3,0,1,0,1,3,2,2,0,0,0,0,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,Amare Larane,5458455,0,0,5,4,1,1,0,2,0,0,1,0,2,5,0,1,0,0,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,Jaden Bailes,5458452,0,0,16,6,0,0,0,1,1,0,1,2,2,4,2,3,0,0,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,Jeremiah Harshman,5313140,0,0,4,3,1,1,0,0,0,0,0,0,1,1,1,1,0,0,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,Kaden Hansen,5117700,0,0,10,12,0,0,0,0,0,0,1,2,3,3,2,2,4,6,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,Tomas Thrastarson,5241071,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,Shaun Stinson,5458453,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401917542,UC San Diego Tritons,Seattle University Redhawks,2,Seattle University Redhawks,SEA,JT White,5313142,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Jason Schofield,5177120,1,0,22,8,5,1,4,0,1,0,3,4,3,3,0,0,2,5,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Guillaume Grotzinger,5458220,1,0,26,11,0,0,0,4,3,0,3,2,3,9,1,3,4,4,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Dayan Nessah,5239604,1,0,16,7,1,0,1,1,3,0,0,2,2,3,0,0,3,4,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Jayden Dawson,5105964,1,0,24,8,4,0,4,3,0,0,1,5,3,8,1,6,1,2,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Ryan Agarwal,5105632,1,0,30,17,5,1,4,0,2,1,4,4,5,10,3,8,4,4,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Elias Rapieque,5311919,0,0,26,4,2,1,1,2,0,0,2,2,1,4,0,1,2,2,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Xavier Amos,5108022,0,0,5,0,1,0,1,0,0,0,0,2,0,0,0,0,0,0,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Malick Diallo,5061583,0,0,15,0,8,1,7,0,0,0,2,5,0,0,0,0,0,0,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Dayton Williams,5458222,0,0,5,4,0,0,0,0,1,0,1,2,2,2,0,0,0,0,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Nic Anderson,5252606,0,0,8,5,2,0,2,0,0,0,0,1,2,2,1,1,0,0,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Chris Jeffrey,5221332,0,0,23,8,0,0,0,5,0,0,4,3,2,5,0,1,4,4,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Aidan Wing,5458223,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Eddie Ricks III,5177359,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Ryan Kreager,5308465,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Sterling Knox,5175356,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,Chicago Ramblers,LUC,Donald Hand Jr.,4683629,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,San Jose State Spartans,SJSU,KJ Martin Jr.,5254174,1,0,25,4,6,1,5,1,2,1,0,2,1,4,0,1,2,2,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,San Jose State Spartans,SJSU,Robert Vaihola,4897515,1,0,25,6,6,1,5,0,0,1,0,4,1,1,0,0,4,10,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,San Jose State Spartans,SJSU,Joey Chammaa,5176449,1,0,39,20,5,1,4,3,2,1,5,1,4,12,1,7,11,12,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,San Jose State Spartans,SJSU,JaVaughn Hannah,5107997,1,0,31,2,2,1,1,1,4,0,4,4,1,5,0,1,0,0,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,San Jose State Spartans,SJSU,Mekhi Mason,4905250,1,0,32,14,3,3,0,2,1,0,3,3,2,13,1,5,9,12,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,San Jose State Spartans,SJSU,Zine Eddine Bedri,5113287,0,0,15,15,2,2,0,0,1,0,4,1,5,10,1,2,4,5,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,San Jose State Spartans,SJSU,Mookie Cook,4683767,0,0,15,2,1,0,1,0,0,0,1,2,1,3,0,2,0,0,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,San Jose State Spartans,SJSU,Oliver Kullamae,5461289,0,0,13,0,0,0,0,3,0,0,0,4,0,0,0,0,0,0,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,San Jose State Spartans,SJSU,Brayden Barrett,5461288,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,San Jose State Spartans,SJSU,Rokiem Green,5222133,0,0,6,0,1,0,1,0,1,0,0,1,0,0,0,0,0,0,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,San Jose State Spartans,SJSU,Luke Howard,4592277,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,San Jose State Spartans,SJSU,Moses Dau Nyangol,5461290,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,San Jose State Spartans,SJSU,Cade Krueger,5461287,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,San Jose State Spartans,SJSU,Pasha Goodarzi,5176252,0,1,,,,,,,,,,,,,,,,,1
+2026-11-22,401911233,Chicago Ramblers,San Jose State Spartans,2,San Jose State Spartans,SJSU,Maurice Odum,5105457,0,1,,,,,,,,,,,,,,,,,1
