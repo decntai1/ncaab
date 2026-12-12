@@ -1,4 +1,4 @@
-# NCAAB slate 2026-12-12 (US Eastern date) from ESPN scoreboard, fetched 2026-12-11 08:03Z
+# NCAAB slate 2026-12-12 (US Eastern date) from ESPN scoreboard, fetched 2026-12-12 08:38Z
 
 GAME Georgia Tech Yellow Jackets@Florida Gators
 NEUTRAL
@@ -166,7 +166,7 @@ GAME DePaul Blue Demons@Saint Louis Billikens
 
 GAME Mississippi State Bulldogs@Marquette Golden Eagles
 
-GAME Nebraska Cornhuskers@Missouri Tigers
+GAME Missouri Tigers@Nebraska Cornhuskers
 NEUTRAL
 
 GAME Samford Bulldogs@Presbyterian Blue Hose
@@ -180,9 +180,6 @@ GAME Kentucky Christian Knights@Marshall Thundering Herd
 GAME Colgate Raiders@Iona Gaels
 
 GAME UAB Blazers@Western Kentucky Hilltoppers
-
-GAME Santa Clara Broncos@Murray State Racers
-NEUTRAL
 
 GAME South Florida Bulls@Dayton Flyers
 
@@ -218,3 +215,6 @@ GAME Sam Houston State Bearkats@Nevada Wolf Pack
 GAME Gonzaga Bulldogs@Creighton Bluejays
 
 GAME SE Louisiana Lions@Hawai'i Rainbow Warriors
+
+GAME Santa Clara Broncos@Murray State Racers
+NEUTRAL

@@ -1,0 +1,75 @@
+# NCAAB results 2026-12-11 (US Eastern date) from ESPN scoreboard, fetched 2026-12-12 08:38Z
+
+GAME Tennessee Volunteers@Purdue Boilermakers
+H Purdue Boilermakers: 39 51
+H Tennessee Volunteers: 30 33
+
+GAME Brescia Bearcats@Evansville Purple Aces
+H Evansville Purple Aces: 47 58
+H Brescia Bearcats: 31 31
+
+GAME Denver Pioneers@UTSA Roadrunners
+H UTSA Roadrunners: 35 38
+H Denver Pioneers: 45 36
+RACE 5:A1 10:H1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A1 45:A1 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2 80:A2
+
+GAME Cumberland Phoenix@North Alabama Lions
+H North Alabama Lions: 50 68
+H Cumberland Phoenix: 35 36
+
+GAME Kentucky Christian Knights@Liberty Flames
+H Liberty Flames: 65 53
+H Kentucky Christian Knights: 23 24
+
+GAME South Carolina State Bulldogs@Northern Kentucky Norse
+H Northern Kentucky Norse: 36 34 12
+H South Carolina State Bulldogs: 29 41 6
+
+GAME North Carolina Greensboro Spartans@North Carolina State Wolfpack
+H North Carolina State Wolfpack: 48 32
+H North Carolina Greensboro Spartans: 27 22
+
+GAME Army Black Knights@Columbia Lions
+H Columbia Lions: 42 46
+H Army Black Knights: 32 50
+RACE 5:A1 10:H1 15:A1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:A2 80:A2 85:H2
+
+GAME Tennessee State Tigers@Western Illinois Leathernecks
+H Western Illinois Leathernecks: 22 34
+H Tennessee State Tigers: 25 45
+RACE 5:H1 10:H1 15:A1 20:A1 25:A1 30:A2 35:A2 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2
+
+GAME NC Central Eagles@Drake Bulldogs
+H Drake Bulldogs: 40 45
+H NC Central Eagles: 27 40
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Wyoming Cowboys@Colorado State Rams
+H Colorado State Rams: 34 35 10 9
+H Wyoming Cowboys: 38 31 10 5
+
+GAME Grand Canyon Antelopes@Memphis Tigers
+H Memphis Tigers: 31 39 8
+H Grand Canyon Antelopes: 38 32 14
+
+GAME Wichita State Shockers@Kansas State Wildcats
+NEUTRAL
+H Kansas State Wildcats: 36 39
+H Wichita State Shockers: 36 33
+RACE 5:H1 10:H1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A2 45:A2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME Lamar Cardinals@Oregon State Beavers
+H Oregon State Beavers: 67 50
+H Lamar Cardinals: 46 44
+
+GAME Prairie View A&M Panthers@San Diego Toreros
+H San Diego Toreros: 37 50
+H Prairie View A&M Panthers: 28 38
+
+GAME Northern Iowa Panthers@UC Irvine Anteaters
+H UC Irvine Anteaters: 41 48
+H Northern Iowa Panthers: 39 40
+
+GAME Montana State Bobcats@San Diego State Aztecs
+H San Diego State Aztecs: 44 37
+H Montana State Bobcats: 28 32

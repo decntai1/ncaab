@@ -1,0 +1,77 @@
+# NCAAB slate 2026-12-13 (US Eastern date) from ESPN scoreboard, fetched 2026-12-12 08:38Z
+
+GAME Western Carolina Catamounts@Virginia Cavaliers
+
+GAME Alcorn State Braves@Florida Gulf Coast Eagles
+
+GAME Navy Midshipmen@West Florida Argonauts
+
+GAME Radford Highlanders@Virginia Tech Hokies
+
+GAME East Carolina Pirates@Appalachian State Mountaineers
+
+GAME USC Trojans@Texas Tech Red Raiders
+NEUTRAL
+
+GAME Frostburg State Bobcats@Akron Zips
+
+GAME Monmouth Hawks@Robert Morris Colonials
+
+GAME Mansfield Mountaineers@Niagara Purple Eagles
+
+GAME Penn State Altoona Nittany Lions@Cleveland State Vikings
+
+GAME American Eagles@Maryland Eastern Shore Hawks
+
+GAME Alabama A&M Bulldogs@Georgia Bulldogs
+
+GAME Carolina University Bruins@C. Carolina Chanticleers
+
+GAME Johnson C. Smith Golden Bulls@NC Charlotte 49ers
+
+GAME New Orleans Privateers@Grambling St Tigers
+
+GAME Coppin State Eagles@West Virginia Mountaineers
+
+GAME Abilene Christian Wildcats@Utah Utes
+
+GAME LSU Tigers@Houston Cougars
+NEUTRAL
+
+GAME Kent State Tuscarawas Golden Eagles@Ohio Bobcats
+
+GAME Cleary University Cougars@Detroit Mercy Titans
+
+GAME Missouri Baptist Spartans@SIU Edwardsville Cougars
+
+GAME Drexel Dragons@NJIT Highlanders
+
+GAME Alabama State Hornets@Auburn Tigers
+
+GAME Lipscomb Bisons@Eastern Kentucky Colonels
+
+GAME Northeastern Huskies@Vermont Catamounts
+
+GAME Eastern Washington Eagles@Portland Pilots
+
+GAME Texas State Bobcats@North Texas Mean Green
+NEUTRAL
+
+GAME Texas Arlington Mavericks@Arkansas Razorbacks
+
+GAME North Dakota State Bison@Illinois State Redbirds
+
+GAME Central Connecticut Blue Devils@Loyola Maryland Greyhounds
+
+GAME Pepperdine Waves@Sacramento State Hornets
+
+GAME Le Moyne Dolphins@Fairfield Stags
+
+GAME Western Illinois Leathernecks@Iowa Hawkeyes
+
+GAME NC Central Eagles@Iowa State Cyclones
+
+GAME Loyola Marymount Lions@McNeese State
+NEUTRAL
+
+GAME UCLA Bruins@Washington Huskies
