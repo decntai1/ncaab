@@ -1,0 +1,34 @@
+# NCAAB slate 2026-12-14 (US Eastern date) from ESPN scoreboard, fetched 2026-12-13 06:25Z
+
+GAME Queens Royals@Sacred Heart Pioneers
+
+GAME Justice Lions@Northern Arizona Lumberjacks
+
+GAME Mount Aloysius Mounties@Mercyhurst Lakers
+
+GAME Towson Tigers@Howard Bison
+
+GAME Northwestern State Demons@UT Martin Skyhawks
+
+GAME Stetson Hatters@Cincinnati Bearcats
+
+GAME College of Charleston Cougars@Belmont Bruins
+
+GAME Cameron Aggies@Wichita State Shockers
+
+GAME Tuskegee Golden Tigers@Southern Miss Golden Eagles
+
+GAME Buena Vista Beavers@South Dakota State Jackrabbits
+
+GAME Winthrop Eagles@Wyoming Cowboys
+
+GAME Denver Pioneers@Utah Tech Trailblazers
+
+GAME Santa Clara Broncos@McNeese State
+NEUTRAL
+
+GAME California Baptist Lancers@UC Davis Aggies
+
+GAME Arizona State Sun Devils@Oregon State Beavers
+
+GAME Northern Colorado Bears@Stanford Cardinal
