@@ -1,11 +1,70 @@
-# NCAAB slate 2026-12-12 (US Eastern date) from ESPN scoreboard, fetched 2026-12-12 10:31Z
+# NCAAB slate 2026-12-12 (US Eastern date) from ESPN scoreboard, fetched 2026-12-13 01:33Z
+
+GAME Kansas Jayhawks@Connecticut Huskies
+
+GAME Missouri Tigers@Nebraska Cornhuskers
+NEUTRAL
+
+GAME Saint Mary's Gaels@New Mexico Lobos
+
+GAME DePaul Blue Demons@Saint Louis Billikens
+
+GAME Mississippi State Bulldogs@Marquette Golden Eagles
+
+GAME Samford Bulldogs@Presbyterian Blue Hose
+
+GAME SUNY Oneonta Red Dragons@Marist Red Foxes
+
+GAME Siena Saints@Albany Great Danes
+
+GAME Kentucky Christian Knights@Marshall Thundering Herd
+
+GAME Colgate Raiders@Iona Gaels
+
+GAME UAB Blazers@Western Kentucky Hilltoppers
+
+GAME South Florida Bulls@Dayton Flyers
+
+GAME Massachusetts Minutemen@Kent State Golden Flashes
+
+GAME Canisius Golden Griffins@Duquesne Dukes
+
+GAME Yale Bulldogs@UC Santa Barbara Gauchos
+NEUTRAL
+
+GAME IUPUI Jaguars@Chicago Ramblers
+
+GAME Southern Illinois Salukis@Arkansas Little Rock Trojans
+
+GAME Puget Sound Loggers@Seattle University Redhawks
+
+GAME Penn State Nittany Lions@Illinois Fighting Illini
+
+GAME Miami-Florida Hurricanes@UT Austin Longhorns
+NEUTRAL
+
+GAME Merrimack Warriors@Michigan State Spartans
+
+GAME St. John´s Red Storm@Alabama Crimson Tide
+NEUTRAL
 
 GAME Georgia Tech Yellow Jackets@Florida Gators
 NEUTRAL
 
+GAME West Georgia Wolves@Vanderbilt Commodores
+
+GAME Tennessee Tech Golden Eagles@Arizona Wildcats
+
 GAME Central Florida Knights@Indiana Hoosiers
 
-GAME Villanova Wildcats@Wisconsin Badgers
+GAME Louisville Cardinals@Kentucky Wildcats
+
+GAME Cal State Fullerton Titans@Brigham Young Cougars
+
+GAME Louisiana–Monroe Warhawks@Ole Miss Rebels
+NEUTRAL
+
+GAME Wisconsin Badgers@Villanova Wildcats
 NEUTRAL
 
 GAME George Washington Revolutionaries@Boston College Eagles
@@ -32,15 +91,6 @@ GAME Miami Ohio Redhawks@High Point Panthers
 NEUTRAL
 
 GAME Minnesota Golden Gophers@Southern Methodist Mustangs
-NEUTRAL
-
-GAME Penn State Nittany Lions@Illinois Fighting Illini
-
-GAME Merrimack Warriors@Michigan State Spartans
-
-GAME West Georgia Wolves@Vanderbilt Commodores
-
-GAME Louisiana–Monroe Warhawks@Ole Miss Rebels
 NEUTRAL
 
 GAME St Bonaventure Bonnies@Temple Owls
@@ -70,8 +120,6 @@ GAME Central Michigan Chippewas@Eastern Michigan Eagles
 
 GAME Purdue Fort Wayne Mastodons@Buffalo Bulls
 
-GAME Tennessee Tech Golden Eagles@Arizona Wildcats
-
 GAME Texas A&M-Corpus Christi Islanders@Boise State Broncos
 
 GAME VCU Rams@Florida Atlantic Owls
@@ -81,8 +129,6 @@ GAME Ohio State Buckeyes@Notre Dame Fighting Irish
 
 GAME Oklahoma State Cowboys@Oklahoma Sooners
 NEUTRAL
-
-GAME Texas Southern Tigers@Georgia State Panthers
 
 GAME Louisiana Lafayette Ragin Cajuns@Oral Roberts Golden Eagles
 
@@ -103,13 +149,10 @@ GAME UC Riverside Highlanders@California Golden Bears
 GAME Florida State Seminoles@Texas A&M Aggies
 NEUTRAL
 
-GAME St. John´s Red Storm@Alabama Crimson Tide
-NEUTRAL
+GAME Texas Southern Tigers@Georgia State Panthers
 
 GAME Washington State Cougars@UNLV Runnin Rebels
 NEUTRAL
-
-GAME Louisville Cardinals@Kentucky Wildcats
 
 GAME Indiana State Sycamores@Oregon Ducks
 
@@ -122,8 +165,6 @@ GAME SC Upstate Spartans@Davidson Wildcats
 GAME North Carolina A&T Aggies@Furman Paladins
 
 GAME Youngstown State Penguins@South Carolina Gamecocks
-
-GAME Cal State Fullerton Titans@Brigham Young Cougars
 
 GAME Mississippi U for Women Owls@Troy Trojans
 
@@ -147,9 +188,6 @@ GAME Utah Valley State Wolverines@Pacific Tigers
 
 GAME Mercyhurst Lakers@Syracuse Orange
 
-GAME Miami-Florida Hurricanes@UT Austin Longhorns
-NEUTRAL
-
 GAME Idaho Vandals@South Dakota State Jackrabbits
 
 GAME Montana Grizzlies@Cal Poly Mustangs
@@ -159,44 +197,6 @@ GAME Justice Lions@Idaho State Bengals
 GAME Elon Phoenix@Richmond Spiders
 
 GAME FIU Panthers@Xavier Musketeers
-
-GAME Saint Mary's Gaels@New Mexico Lobos
-
-GAME DePaul Blue Demons@Saint Louis Billikens
-
-GAME Mississippi State Bulldogs@Marquette Golden Eagles
-
-GAME Missouri Tigers@Nebraska Cornhuskers
-NEUTRAL
-
-GAME Samford Bulldogs@Presbyterian Blue Hose
-
-GAME SUNY Oneonta Red Dragons@Marist Red Foxes
-
-GAME Siena Saints@Albany Great Danes
-
-GAME Kentucky Christian Knights@Marshall Thundering Herd
-
-GAME Colgate Raiders@Iona Gaels
-
-GAME UAB Blazers@Western Kentucky Hilltoppers
-
-GAME South Florida Bulls@Dayton Flyers
-
-GAME Massachusetts Minutemen@Kent State Golden Flashes
-
-GAME Canisius Golden Griffins@Duquesne Dukes
-
-GAME Kansas Jayhawks@Connecticut Huskies
-
-GAME Yale Bulldogs@UC Santa Barbara Gauchos
-NEUTRAL
-
-GAME IUPUI Jaguars@Chicago Ramblers
-
-GAME Southern Illinois Salukis@Arkansas Little Rock Trojans
-
-GAME Puget Sound Loggers@Seattle University Redhawks
 
 GAME Stanton Elks@UC San Diego Tritons
 
