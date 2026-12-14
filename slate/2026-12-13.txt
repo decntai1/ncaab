@@ -1,9 +1,4 @@
-# NCAAB slate 2026-12-13 (US Eastern date) from ESPN scoreboard, fetched 2026-12-14 01:20Z
-
-GAME UCLA Bruins@Washington Huskies
-
-GAME McNeese State@Loyola Marymount Lions
-NEUTRAL
+# NCAAB slate 2026-12-13 (US Eastern date) from ESPN scoreboard, fetched 2026-12-14 03:52Z
 
 GAME LSU Tigers@Houston Cougars
 NEUTRAL
@@ -12,6 +7,8 @@ GAME USC Trojans@Texas Tech Red Raiders
 NEUTRAL
 
 GAME Western Carolina Catamounts@Virginia Cavaliers
+
+GAME UCLA Bruins@Washington Huskies
 
 GAME Alcorn State Braves@Florida Gulf Coast Eagles
 
@@ -75,3 +72,6 @@ GAME Le Moyne Dolphins@Fairfield Stags
 GAME Western Illinois Leathernecks@Iowa Hawkeyes
 
 GAME NC Central Eagles@Iowa State Cyclones
+
+GAME McNeese State@Loyola Marymount Lions
+NEUTRAL
