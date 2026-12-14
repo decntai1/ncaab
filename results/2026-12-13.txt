@@ -1,0 +1,173 @@
+# NCAAB results 2026-12-13 (US Eastern date) from ESPN scoreboard, fetched 2026-12-14 06:25Z
+
+GAME LSU Tigers@Houston Cougars
+NEUTRAL
+H Houston Cougars: 35 28
+H LSU Tigers: 34 42
+RACE 5:H1 10:H1 15:H1 20:A1 25:A1 30:H1 35:H1 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2
+
+GAME USC Trojans@Texas Tech Red Raiders
+NEUTRAL
+H Texas Tech Red Raiders: 34 29
+H USC Trojans: 36 33
+
+GAME Western Carolina Catamounts@Virginia Cavaliers
+H Virginia Cavaliers: 43 49
+H Western Carolina Catamounts: 23 31
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME UCLA Bruins@Washington Huskies
+H Washington Huskies: 36 42
+H UCLA Bruins: 55 36
+
+GAME Alcorn State Braves@Florida Gulf Coast Eagles
+H Florida Gulf Coast Eagles: 36 51
+H Alcorn State Braves: 28 48
+
+GAME Navy Midshipmen@West Florida Argonauts
+H West Florida Argonauts: 45 28
+H Navy Midshipmen: 40 36
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:A2 65:A2 70:A2 75:A2
+
+GAME Radford Highlanders@Virginia Tech Hokies
+H Virginia Tech Hokies: 34 52
+H Radford Highlanders: 21 27
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H2 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME East Carolina Pirates@Appalachian State Mountaineers
+H Appalachian State Mountaineers: 48 41
+H East Carolina Pirates: 36 26
+
+GAME Frostburg State Bobcats@Akron Zips
+H Akron Zips: 64 60
+H Frostburg State Bobcats: 27 27
+
+GAME Monmouth Hawks@Robert Morris Colonials
+H Robert Morris Colonials: 38 38
+H Monmouth Hawks: 16 41
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME Mansfield Mountaineers@Niagara Purple Eagles
+H Niagara Purple Eagles: 44 52
+H Mansfield Mountaineers: 28 42
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2
+
+GAME Penn State Altoona Nittany Lions@Cleveland State Vikings
+H Cleveland State Vikings: 46 43
+H Penn State Altoona Nittany Lions: 26 30
+
+GAME American Eagles@Maryland Eastern Shore Hawks
+H Maryland Eastern Shore Hawks: 11 31
+H American Eagles: 35 40
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2
+
+GAME Alabama A&M Bulldogs@Georgia Bulldogs
+H Georgia Bulldogs: 38 54
+H Alabama A&M Bulldogs: 19 37
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Carolina University Bruins@C. Carolina Chanticleers
+H C. Carolina Chanticleers: 45 46
+H Carolina University Bruins: 14 35
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Johnson C. Smith Golden Bulls@NC Charlotte 49ers
+H NC Charlotte 49ers: 41 61
+H Johnson C. Smith Golden Bulls: 15 36
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2
+
+GAME New Orleans Privateers@Grambling St Tigers
+H Grambling St Tigers: 37 38 6
+H New Orleans Privateers: 39 36 5
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:H1 35:A1 40:H2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2 80:A3
+
+GAME Coppin State Eagles@West Virginia Mountaineers
+H West Virginia Mountaineers: 52 37
+H Coppin State Eagles: 33 14
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Abilene Christian Wildcats@Utah Utes
+H Utah Utes: 48 33 19
+H Abilene Christian Wildcats: 35 46 15
+RACE 5:A1 10:H1 15:H1 20:A1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H3 90:H3 95:H3 100:H3
+
+GAME Kent State Tuscarawas Golden Eagles@Ohio Bobcats
+H Ohio Bobcats: 56 57
+H Kent State Tuscarawas Golden Eagles: 29 22
+
+GAME Cleary University Cougars@Detroit Mercy Titans
+H Detroit Mercy Titans: 48 42
+H Cleary University Cougars: 27 39
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Missouri Baptist Spartans@SIU Edwardsville Cougars
+H SIU Edwardsville Cougars: 48 61
+H Missouri Baptist Spartans: 22 16
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2 105:H2
+
+GAME Drexel Dragons@NJIT Highlanders
+H NJIT Highlanders: 20 30
+H Drexel Dragons: 34 28
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A2 40:A2 45:A2 50:A2 55:A2 60:A2
+
+GAME Alabama State Hornets@Auburn Tigers
+H Auburn Tigers: 34 54
+H Alabama State Hornets: 25 19
+
+GAME Lipscomb Bisons@Eastern Kentucky Colonels
+H Eastern Kentucky Colonels: 42 39 15 9
+H Lipscomb Bisons: 47 34 15 7
+
+GAME Northeastern Huskies@Vermont Catamounts
+H Vermont Catamounts: 35 34
+H Northeastern Huskies: 43 33
+RACE 5:A1 10:A1 15:A1 20:A1 25:H1 30:A1 35:A1 40:A1 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2
+
+GAME Eastern Washington Eagles@Portland Pilots
+H Portland Pilots: 33 39
+H Eastern Washington Eagles: 52 37
+
+GAME Texas State Bobcats@North Texas Mean Green
+NEUTRAL
+H North Texas Mean Green: 30 43
+H Texas State Bobcats: 41 42
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A1 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2 80:A2
+
+GAME Texas Arlington Mavericks@Arkansas Razorbacks
+H Arkansas Razorbacks: 48 53
+H Texas Arlington Mavericks: 26 45
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2
+
+GAME North Dakota State Bison@Illinois State Redbirds
+H Illinois State Redbirds: 36 58
+H North Dakota State Bison: 31 42
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Central Connecticut Blue Devils@Loyola Maryland Greyhounds
+H Loyola Maryland Greyhounds: 30 39
+H Central Connecticut Blue Devils: 25 28
+RACE 5:H1 10:A1 15:A1 20:H1 25:H1 30:H1 35:H2 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2
+
+GAME Pepperdine Waves@Sacramento State Hornets
+H Sacramento State Hornets: 35 28
+H Pepperdine Waves: 41 35
+RACE 5:H1 10:H1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A1 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2
+
+GAME Le Moyne Dolphins@Fairfield Stags
+H Fairfield Stags: 43 32
+H Le Moyne Dolphins: 25 38
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME Western Illinois Leathernecks@Iowa Hawkeyes
+H Iowa Hawkeyes: 35 41
+H Western Illinois Leathernecks: 21 28
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME NC Central Eagles@Iowa State Cyclones
+H Iowa State Cyclones: 44 49
+H NC Central Eagles: 14 28
+
+GAME McNeese State@Loyola Marymount Lions
+NEUTRAL
+H Loyola Marymount Lions: 27 29
+H McNeese State: 36 39

@@ -1,0 +1,93 @@
+# NCAAB slate 2026-12-15 (US Eastern date) from ESPN scoreboard, fetched 2026-12-14 06:25Z
+
+GAME Regis College Pride@Stonehill Skyhawks
+
+GAME LeTourneau Yellow Jackets@Texas Arlington Mavericks
+
+GAME Allen Yellow Jackets@Presbyterian Blue Hose
+
+GAME Bryan Lions@Samford Bulldogs
+
+GAME Texas College Steers@Prairie View A&M Panthers
+
+GAME Siena Saints@Monmouth Hawks
+
+GAME North Alabama Lions@Morehead St Eagles
+
+GAME Stony Brook Seawolves@Ohio State Buckeyes
+
+GAME Campbell Fighting Camels@Duke Blue Devils
+
+GAME Delaware State Hornets@Connecticut Huskies
+
+GAME Youngstown State Penguins@Ole Miss Rebels
+
+GAME Drexel Dragons@Pittsburgh Panthers
+
+GAME Westminster (MO) Blue Jays@Lindenwood Lions
+
+GAME Northern Kentucky Norse@East Tennessee State Buccaneers
+
+GAME Indiana State Sycamores@Illinois Chicago Flames
+
+GAME Bluefield Ramblin' Rams@Radford Highlanders
+
+GAME Lesley Lynx@Holy Cross Crusaders
+
+GAME Iona Gaels@NC Charlotte 49ers
+
+GAME Delaware Fightin`Blue Hens@Duquesne Dukes
+
+GAME North Carolina Greensboro Spartans@Seton Hall Pirates
+
+GAME NC Central Eagles@High Point Panthers
+
+GAME Central Connecticut Blue Devils@VCU Rams
+
+GAME North Carolina Tar Heels@North Carolina State Wolfpack
+NEUTRAL
+
+GAME UT Rio Grande Valley Vaqueros@Dayton Flyers
+
+GAME Incarnate Word Cardinals@Texas Tech Red Raiders
+
+GAME Our Lady of the Lake Saints@UTSA Roadrunners
+
+GAME Texas A&M–Commerce Lions@Central Arkansas Bears
+
+GAME Mississippi Valley Devils@Mississippi State Bulldogs
+
+GAME Wisconsin Milwaukee Panthers@Arkansas Little Rock Trojans
+
+GAME LeMoyne-Owen Magicians@Alabama A&M Bulldogs
+
+GAME Drake Bulldogs@Evansville Purple Aces
+
+GAME Jackson State Tigers@Tulsa Golden Hurricane
+
+GAME Middle Tennessee Blue Raiders@Auburn Tigers
+NEUTRAL
+
+GAME UC San Diego Tritons@St. Thomas Tommies
+
+GAME Morgan State Bears@Maryland Terrapins
+
+GAME Florida A&M Rattlers@Saint Louis Billikens
+
+GAME Mount St. Mary`s Mountaineers@Creighton Bluejays
+
+GAME Pacific Tigers@New Mexico State Aggies
+
+GAME Sam Houston State Bearkats@Nebraska-Omaha Mavericks
+
+GAME Weber State Wildcats@Brigham Young Cougars
+
+GAME Mercer Bears@New Mexico Lobos
+
+GAME Clemson Tigers@South Carolina Gamecocks
+
+GAME Cal Poly Mustangs@Colorado Buffaloes
+
+GAME Gardner-Webb Runnin´Bulldogs@Wake Forest Deacons
+
+GAME Austin Peay Governors@Seattle University Redhawks
