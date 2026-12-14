@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-12 (US Eastern date) from ESPN scoreboard, fetched 2026-12-13 06:24Z
+# NCAAB results 2026-12-12 (US Eastern date) from ESPN scoreboard, fetched 2026-12-14 01:19Z
 
 GAME Penn State Nittany Lions@Illinois Fighting Illini
 H Illinois Fighting Illini: 49 66
@@ -139,10 +139,9 @@ NEUTRAL
 H Temple Owls: 31 41
 H St Bonaventure Bonnies: 44 24
 
-# SKIPPED: La Salle Explorers@Stony Brook Seawolves: a half outside 5-95 points - check the numbers
-# GAME La Salle Explorers@Stony Brook Seawolves
-# H Stony Brook Seawolves: 42 0
-# H La Salle Explorers: 18 0
+GAME La Salle Explorers@Stony Brook Seawolves
+H Stony Brook Seawolves: 42 35
+H La Salle Explorers: 18 33
 
 GAME Hofstra Pride@Quinnipiac Bobcats
 H Quinnipiac Bobcats: 31 35
@@ -474,3 +473,12 @@ RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H
 GAME Gonzaga Bulldogs@Creighton Bluejays
 H Creighton Bluejays: 34 39
 H Gonzaga Bulldogs: 32 37
+
+GAME SE Louisiana Lions@Hawai'i Rainbow Warriors
+H Hawai'i Rainbow Warriors: 37 44
+H SE Louisiana Lions: 20 35
+
+GAME Santa Clara Broncos@Murray State Racers
+NEUTRAL
+H Murray State Racers: 47 36
+H Santa Clara Broncos: 35 30
