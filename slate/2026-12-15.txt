@@ -1,4 +1,4 @@
-# NCAAB slate 2026-12-15 (US Eastern date) from ESPN scoreboard, fetched 2026-12-14 06:25Z
+# NCAAB slate 2026-12-15 (US Eastern date) from ESPN scoreboard, fetched 2026-12-15 07:01Z
 
 GAME Regis College Pride@Stonehill Skyhawks
 
@@ -21,8 +21,6 @@ GAME Campbell Fighting Camels@Duke Blue Devils
 GAME Delaware State Hornets@Connecticut Huskies
 
 GAME Youngstown State Penguins@Ole Miss Rebels
-
-GAME Drexel Dragons@Pittsburgh Panthers
 
 GAME Westminster (MO) Blue Jays@Lindenwood Lions
 
@@ -48,6 +46,8 @@ GAME North Carolina Tar Heels@North Carolina State Wolfpack
 NEUTRAL
 
 GAME UT Rio Grande Valley Vaqueros@Dayton Flyers
+
+GAME Drexel Dragons@Pittsburgh Panthers
 
 GAME Incarnate Word Cardinals@Texas Tech Red Raiders
 

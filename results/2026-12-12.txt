@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-12 (US Eastern date) from ESPN scoreboard, fetched 2026-12-14 06:24Z
+# NCAAB results 2026-12-12 (US Eastern date) from ESPN scoreboard, fetched 2026-12-15 07:00Z
 
 GAME Penn State Nittany Lions@Illinois Fighting Illini
 H Illinois Fighting Illini: 49 66
@@ -29,6 +29,7 @@ GAME Georgia Tech Yellow Jackets@Florida Gators
 NEUTRAL
 H Florida Gators: 45 47
 H Georgia Tech Yellow Jackets: 38 39
+RACE 5:A1 10:H1 15:A1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
 
 GAME West Georgia Wolves@Vanderbilt Commodores
 H Vanderbilt Commodores: 55 54

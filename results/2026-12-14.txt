@@ -1,0 +1,76 @@
+# NCAAB results 2026-12-14 (US Eastern date) from ESPN scoreboard, fetched 2026-12-15 07:01Z
+
+GAME Queens Royals@Sacred Heart Pioneers
+H Sacred Heart Pioneers: 34 51
+H Queens Royals: 37 52
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2 80:A2 85:A2
+
+GAME Justice Lions@Northern Arizona Lumberjacks
+H Northern Arizona Lumberjacks: 46 47
+H Justice Lions: 33 32
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Mount Aloysius Mounties@Mercyhurst Lakers
+H Mercyhurst Lakers: 33 54
+H Mount Aloysius Mounties: 22 29
+
+GAME Towson Tigers@Howard Bison
+H Howard Bison: 32 17
+H Towson Tigers: 35 43
+RACE 5:H1 10:A1 15:A1 20:H1 25:H1 30:H1 35:A1 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2
+
+GAME Northwestern State Demons@UT Martin Skyhawks
+H UT Martin Skyhawks: 34 31
+H Northwestern State Demons: 33 39
+
+GAME Stetson Hatters@Cincinnati Bearcats
+H Cincinnati Bearcats: 39 50
+H Stetson Hatters: 21 43
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME College of Charleston Cougars@Belmont Bruins
+H Belmont Bruins: 42 39
+H College of Charleston Cougars: 32 42
+RACE 5:A1 10:A1 15:A1 20:A1 25:H1 30:H1 35:H1 40:H1 45:A2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME Cameron Aggies@Wichita State Shockers
+H Wichita State Shockers: 50 52
+H Cameron Aggies: 27 38
+
+GAME Tuskegee Golden Tigers@Southern Miss Golden Eagles
+H Southern Miss Golden Eagles: 36 34
+H Tuskegee Golden Tigers: 29 14
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME Buena Vista Beavers@South Dakota State Jackrabbits
+H South Dakota State Jackrabbits: 49 44
+H Buena Vista Beavers: 25 14
+
+GAME Winthrop Eagles@Wyoming Cowboys
+H Wyoming Cowboys: 38 50
+H Winthrop Eagles: 38 41
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:A1 40:A2 45:A2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Denver Pioneers@Utah Tech Trailblazers
+H Utah Tech Trailblazers: 37 52
+H Denver Pioneers: 30 48
+RACE 5:A1 10:A1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Santa Clara Broncos@McNeese State
+NEUTRAL
+H McNeese State: 54 32
+H Santa Clara Broncos: 44 40
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME California Baptist Lancers@UC Davis Aggies
+H UC Davis Aggies: 42 29
+H California Baptist Lancers: 17 36
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME Arizona State Sun Devils@Oregon State Beavers
+H Oregon State Beavers: 39 44
+H Arizona State Sun Devils: 34 47
+
+GAME Northern Colorado Bears@Stanford Cardinal
+H Stanford Cardinal: 51 41
+H Northern Colorado Bears: 35 45

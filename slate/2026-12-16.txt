@@ -1,0 +1,107 @@
+# NCAAB slate 2026-12-16 (US Eastern date) from ESPN scoreboard, fetched 2026-12-15 07:01Z
+
+GAME Ecclesia Royals@Arkansas-Pine Bluff Golden Lions
+
+GAME Reinhardt Eagles@Jacksonville State Gamecocks
+
+GAME College of Biblical Studies Ambassadors@Rice Owls
+
+GAME Norfolk State Spartans@Columbia Lions
+
+GAME Fisher Eagles@UMass Lowell River Hawks
+
+GAME West Georgia Wolves@Georgia Bulldogs
+
+GAME Saint Peter's Peacocks@Rutgers Scarlet Knights
+
+GAME Tennessee Wesleyan Bulldogs@Furman Paladins
+
+GAME Dartmouth Big Green@Temple Owls
+
+GAME UT Martin Skyhawks@Penn State Nittany Lions
+
+GAME Akron Zips@Buffalo Bulls
+
+GAME Sacred Heart Pioneers@Georgetown Hoyas
+
+GAME Alcorn State Braves@Miami-Florida Hurricanes
+
+GAME Northern Arizona Lumberjacks@West Virginia Mountaineers
+
+GAME Oakland Golden Grizzlies@Toledo Rockets
+
+GAME Mid Atlantic Christian Mustangs@Hampton Pirates
+
+GAME Toccoa Falls Eagles@Citadel Bulldogs
+
+GAME Alabama State Hornets@West Florida Argonauts
+
+GAME Stetson Hatters@Wright State Raiders
+
+GAME North Carolina Asheville Bulldogs@Queens Royals
+
+GAME FIU Panthers@Central Florida Knights
+
+GAME Longwood Lancers@Elon Phoenix
+
+GAME Maryland Eastern Shore Hawks@St. Joseph`s Hawks
+
+GAME Old Dominion Monarchs@Marshall Thundering Herd
+
+GAME Georgia State Panthers@James Madison Dukes
+
+GAME C. Carolina Chanticleers@Georgia Southern Eagles
+
+GAME Charleston Southern Buccaneers@North Florida Ospreys
+
+GAME Albany Great Danes@St Bonaventure Bonnies
+
+GAME Miami Ohio Redhawks@Bowling Green Falcons
+
+GAME Ohio Bobcats@Ball State Cardinals
+
+GAME Canisius Golden Griffins@Syracuse Orange
+
+GAME Jacksonville Dolphins@Florida State Seminoles
+
+GAME Alabama Crimson Tide@South Florida Bulls
+
+GAME SC Upstate Spartans@Butler Bulldogs
+
+GAME South Carolina State Bulldogs@Chattanooga Mocs
+
+GAME Lipscomb Bisons@Western Kentucky Hilltoppers
+
+GAME Morehead St Eagles@Tennessee Volunteers
+
+GAME Winthrop Eagles@North Texas Mean Green
+
+GAME Bellarmine Knights@Southern Indiana Screaming Eagles
+
+GAME Mercyhurst Lakers@Northwestern Wildcats
+
+GAME Oral Roberts Golden Eagles@Oklahoma State Cowboys
+
+GAME Louisiana–Monroe Warhawks@Louisiana Lafayette Ragin Cajuns
+
+GAME South Alabama Jaguars@Arkansas State Red Wolves
+
+GAME San Francisco Dons@Texas State Bobcats
+
+GAME Texas Southern Tigers@Minnesota Golden Gophers
+
+GAME Louisiana Tech Bulldogs@Troy Trojans
+
+GAME Memphis Tigers@UT Austin Longhorns
+
+GAME UT Permian Basin Falcons@UTEP Miners
+
+GAME Colorado Christian Cougars@Denver Pioneers
+
+GAME Utah Valley State Wolverines@Boise State Broncos
+
+GAME Liu Sharks@Louisville Cardinals
+
+GAME Portland Pilots@Utah Utes
+
+GAME Southern University Jaguars@Oregon Ducks
