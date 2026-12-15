@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-13 (US Eastern date) from ESPN scoreboard, fetched 2026-12-15 10:10Z
+# NCAAB results 2026-12-13 (US Eastern date) from ESPN scoreboard, fetched 2026-12-15 12:40Z
 
 GAME LSU Tigers@Houston Cougars
 NEUTRAL
