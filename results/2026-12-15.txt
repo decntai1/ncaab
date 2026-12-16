@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-15 (US Eastern date) from ESPN scoreboard, fetched 2026-12-16 07:42Z
+# NCAAB results 2026-12-15 (US Eastern date) from ESPN scoreboard, fetched 2026-12-16 19:38Z
 
 GAME Campbell Fighting Camels@Duke Blue Devils
 H Duke Blue Devils: 42 38
