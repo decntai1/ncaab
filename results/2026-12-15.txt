@@ -1,0 +1,211 @@
+# NCAAB results 2026-12-15 (US Eastern date) from ESPN scoreboard, fetched 2026-12-16 06:00Z
+
+GAME Campbell Fighting Camels@Duke Blue Devils
+H Duke Blue Devils: 42 38
+H Campbell Fighting Camels: 29 40
+
+GAME Delaware State Hornets@Connecticut Huskies
+H Connecticut Huskies: 54 43
+H Delaware State Hornets: 21 33
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2
+
+GAME Incarnate Word Cardinals@Texas Tech Red Raiders
+H Texas Tech Red Raiders: 31 48
+H Incarnate Word Cardinals: 21 14
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H2 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME Youngstown State Penguins@Ole Miss Rebels
+H Ole Miss Rebels: 44 50
+H Youngstown State Penguins: 31 33
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Weber State Wildcats@Brigham Young Cougars
+H Brigham Young Cougars: 56 50
+H Weber State Wildcats: 25 32
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H1 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2 105:H2
+
+GAME Regis College Pride@Stonehill Skyhawks
+H Stonehill Skyhawks: 46 54
+H Regis College Pride: 20 26
+
+GAME LeTourneau Yellow Jackets@Texas Arlington Mavericks
+H Texas Arlington Mavericks: 45 57
+H LeTourneau Yellow Jackets: 27 33
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2
+
+GAME Allen Yellow Jackets@Presbyterian Blue Hose
+H Presbyterian Blue Hose: 45 62
+H Allen Yellow Jackets: 35 30
+
+GAME Bryan Lions@Samford Bulldogs
+H Samford Bulldogs: 41 45
+H Bryan Lions: 12 39
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Texas College Steers@Prairie View A&M Panthers
+H Prairie View A&M Panthers: 46 57
+H Texas College Steers: 27 24
+
+GAME Siena Saints@Monmouth Hawks
+H Monmouth Hawks: 40 37
+H Siena Saints: 40 38
+
+GAME North Alabama Lions@Morehead St Eagles
+H Morehead St Eagles: 42 38
+H North Alabama Lions: 26 43
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME Stony Brook Seawolves@Ohio State Buckeyes
+H Ohio State Buckeyes: 39 60
+H Stony Brook Seawolves: 34 42
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2
+
+GAME Westminster (MO) Blue Jays@Lindenwood Lions
+H Lindenwood Lions: 49 55
+H Westminster (MO) Blue Jays: 21 27
+
+GAME Northern Kentucky Norse@East Tennessee State Buccaneers
+H East Tennessee State Buccaneers: 41 43
+H Northern Kentucky Norse: 23 43
+
+GAME Indiana State Sycamores@Illinois Chicago Flames
+H Illinois Chicago Flames: 41 38
+H Indiana State Sycamores: 32 32
+RACE 5:A1 10:A1 15:A1 20:A1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME Bluefield Ramblin' Rams@Radford Highlanders
+H Radford Highlanders: 43 50
+H Bluefield Ramblin' Rams: 13 30
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Lesley Lynx@Holy Cross Crusaders
+H Holy Cross Crusaders: 44 46
+H Lesley Lynx: 26 16
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Iona Gaels@NC Charlotte 49ers
+H NC Charlotte 49ers: 46 38
+H Iona Gaels: 37 34
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME Delaware Fightin`Blue Hens@Duquesne Dukes
+H Duquesne Dukes: 32 36
+H Delaware Fightin`Blue Hens: 35 36
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2
+
+GAME North Carolina Greensboro Spartans@Seton Hall Pirates
+H Seton Hall Pirates: 31 45
+H North Carolina Greensboro Spartans: 35 26
+RACE 5:H1 10:A1 15:A1 20:H1 25:H1 30:H1 35:A1 40:A2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME NC Central Eagles@High Point Panthers
+H High Point Panthers: 44 42
+H NC Central Eagles: 21 37
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Central Connecticut Blue Devils@VCU Rams
+H VCU Rams: 30 37
+H Central Connecticut Blue Devils: 11 27
+
+GAME North Carolina Tar Heels@North Carolina State Wolfpack
+NEUTRAL
+H North Carolina State Wolfpack: 29 55
+H North Carolina Tar Heels: 36 50
+
+GAME UT Rio Grande Valley Vaqueros@Dayton Flyers
+H Dayton Flyers: 26 41
+H UT Rio Grande Valley Vaqueros: 37 18
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A2 45:A2 50:H2 55:H2 60:H2 65:H2
+
+GAME Drexel Dragons@Pittsburgh Panthers
+H Pittsburgh Panthers: 43 50
+H Drexel Dragons: 39 28
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:A1 35:A1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Our Lady of the Lake Saints@UTSA Roadrunners
+H UTSA Roadrunners: 43 42
+H Our Lady of the Lake Saints: 24 31
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Texas A&M–Commerce Lions@Central Arkansas Bears
+H Central Arkansas Bears: 44 49
+H Texas A&M–Commerce Lions: 44 43
+RACE 5:A1 10:H1 15:H1 20:H1 25:A1 30:A1 35:A1 40:A1 45:A2 50:H2 55:A2 60:H2 65:H2 70:H2 75:H2 80:A2 85:H2 90:H2
+
+GAME Mississippi Valley Devils@Mississippi State Bulldogs
+H Mississippi State Bulldogs: 45 40
+H Mississippi Valley Devils: 17 30
+
+GAME Wisconsin Milwaukee Panthers@Arkansas Little Rock Trojans
+H Arkansas Little Rock Trojans: 47 37
+H Wisconsin Milwaukee Panthers: 35 34
+
+GAME LeMoyne-Owen Magicians@Alabama A&M Bulldogs
+H Alabama A&M Bulldogs: 37 45
+H LeMoyne-Owen Magicians: 10 24
+
+GAME Drake Bulldogs@Evansville Purple Aces
+H Evansville Purple Aces: 32 42
+H Drake Bulldogs: 29 50
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:A2 40:H2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2
+
+GAME Jackson State Tigers@Tulsa Golden Hurricane
+H Tulsa Golden Hurricane: 44 42
+H Jackson State Tigers: 31 35
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Auburn Tigers@Middle Tennessee Blue Raiders
+NEUTRAL
+H Middle Tennessee Blue Raiders: 30 34
+H Auburn Tigers: 59 28
+
+GAME UC San Diego Tritons@St. Thomas Tommies
+H St. Thomas Tommies: 36 45
+H UC San Diego Tritons: 24 39
+RACE 5:H1 10:A1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME Morgan State Bears@Maryland Terrapins
+H Maryland Terrapins: 31 64
+H Morgan State Bears: 34 17
+
+GAME Florida A&M Rattlers@Saint Louis Billikens
+H Saint Louis Billikens: 50 43
+H Florida A&M Rattlers: 32 19
+RACE 5:A1 10:A1 15:A1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Mount St. Mary`s Mountaineers@Creighton Bluejays
+H Creighton Bluejays: 34 51
+H Mount St. Mary`s Mountaineers: 30 23
+RACE 5:H1 10:A1 15:A1 20:A1 25:A1 30:H1 35:H2 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Sam Houston State Bearkats@Nebraska-Omaha Mavericks
+H Nebraska-Omaha Mavericks: 32 35
+H Sam Houston State Bearkats: 23 48
+RACE 5:A1 10:A1 15:H1 20:H1 25:H1 30:H1 35:H2 40:H2 45:H2 50:H2 55:H2 60:A2 65:A2 70:A2
+
+GAME Mercer Bears@New Mexico Lobos
+H New Mexico Lobos: 43 49
+H Mercer Bears: 41 36
+
+GAME Clemson Tigers@South Carolina Gamecocks
+H South Carolina Gamecocks: 27 30
+H Clemson Tigers: 27 39
+
+GAME Pacific Tigers@New Mexico State Aggies
+H New Mexico State Aggies: 24 31
+H Pacific Tigers: 17 35
+RACE 5:A1 10:H1 15:H1 20:H1 25:H2 30:H2 35:H2 40:H2 45:H2 50:H2 55:H2
+
+GAME Cal Poly Mustangs@Colorado Buffaloes
+H Colorado Buffaloes: 42 57
+H Cal Poly Mustangs: 33 46
+
+GAME Gardner-Webb Runnin´Bulldogs@Wake Forest Deacons
+H Wake Forest Deacons: 49 47
+H Gardner-Webb Runnin´Bulldogs: 28 33
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2
+
+GAME Austin Peay Governors@Seattle University Redhawks
+H Seattle University Redhawks: 36 45
+H Austin Peay Governors: 27 34
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2

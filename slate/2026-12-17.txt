@@ -1,0 +1,37 @@
+# NCAAB slate 2026-12-17 (US Eastern date) from ESPN scoreboard, fetched 2026-12-16 06:00Z
+
+GAME Judson Eagles@IUPUI Jaguars
+
+GAME Illinois State Redbirds@Murray State Racers
+
+GAME Mount St. Mary`s Mountaineers@Nebraska Cornhuskers
+
+GAME Holy Cross Crusaders@Texas A&M Aggies
+
+GAME Coppin State Eagles@Liberty Flames
+
+GAME Manhattan Jaspers@Wagner Seahawks
+
+GAME Middle Tennessee Blue Raiders@UAB Blazers
+
+GAME Grambling St Tigers@Duke Blue Devils
+
+GAME Wisconsin Green Bay Phoenix@North Dakota Fighting Hawks
+
+GAME North Carolina A&T Aggies@Howard Bison
+
+GAME Southwest Mustangs@New Mexico State Aggies
+
+GAME Nicholls State Colonels@Houston Christian Huskies
+
+GAME Champion Christian Tigers@Central Arkansas Bears
+
+GAME Bethune-Cookman Wildcats@Iowa Hawkeyes
+
+GAME Seattle Pacific Falcons@Eastern Washington Eagles
+
+GAME Idaho State Bengals@UC Davis Aggies
+
+GAME Jackson State Tigers@Oklahoma Sooners
+
+GAME Cleveland State Vikings@Oregon State Beavers
