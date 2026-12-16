@@ -1,4 +1,16 @@
-# NCAAB slate 2026-12-15 (US Eastern date) from ESPN scoreboard, fetched 2026-12-15 12:40Z
+# NCAAB slate 2026-12-15 (US Eastern date) from ESPN scoreboard, fetched 2026-12-16 04:33Z
+
+GAME Austin Peay Governors@Seattle University Redhawks
+
+GAME Campbell Fighting Camels@Duke Blue Devils
+
+GAME Delaware State Hornets@Connecticut Huskies
+
+GAME Incarnate Word Cardinals@Texas Tech Red Raiders
+
+GAME Youngstown State Penguins@Ole Miss Rebels
+
+GAME Weber State Wildcats@Brigham Young Cougars
 
 GAME Regis College Pride@Stonehill Skyhawks
 
@@ -15,12 +27,6 @@ GAME Siena Saints@Monmouth Hawks
 GAME North Alabama Lions@Morehead St Eagles
 
 GAME Stony Brook Seawolves@Ohio State Buckeyes
-
-GAME Campbell Fighting Camels@Duke Blue Devils
-
-GAME Delaware State Hornets@Connecticut Huskies
-
-GAME Youngstown State Penguins@Ole Miss Rebels
 
 GAME Westminster (MO) Blue Jays@Lindenwood Lions
 
@@ -49,8 +55,6 @@ GAME UT Rio Grande Valley Vaqueros@Dayton Flyers
 
 GAME Drexel Dragons@Pittsburgh Panthers
 
-GAME Incarnate Word Cardinals@Texas Tech Red Raiders
-
 GAME Our Lady of the Lake Saints@UTSA Roadrunners
 
 GAME Texas A&M–Commerce Lions@Central Arkansas Bears
@@ -65,7 +69,7 @@ GAME Drake Bulldogs@Evansville Purple Aces
 
 GAME Jackson State Tigers@Tulsa Golden Hurricane
 
-GAME Middle Tennessee Blue Raiders@Auburn Tigers
+GAME Auburn Tigers@Middle Tennessee Blue Raiders
 NEUTRAL
 
 GAME UC San Diego Tritons@St. Thomas Tommies
@@ -76,18 +80,14 @@ GAME Florida A&M Rattlers@Saint Louis Billikens
 
 GAME Mount St. Mary`s Mountaineers@Creighton Bluejays
 
-GAME Pacific Tigers@New Mexico State Aggies
-
 GAME Sam Houston State Bearkats@Nebraska-Omaha Mavericks
-
-GAME Weber State Wildcats@Brigham Young Cougars
 
 GAME Mercer Bears@New Mexico Lobos
 
 GAME Clemson Tigers@South Carolina Gamecocks
 
+GAME Pacific Tigers@New Mexico State Aggies
+
 GAME Cal Poly Mustangs@Colorado Buffaloes
 
 GAME Gardner-Webb Runnin´Bulldogs@Wake Forest Deacons
-
-GAME Austin Peay Governors@Seattle University Redhawks

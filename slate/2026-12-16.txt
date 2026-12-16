@@ -1,4 +1,4 @@
-# NCAAB slate 2026-12-16 (US Eastern date) from ESPN scoreboard, fetched 2026-12-15 12:40Z
+# NCAAB slate 2026-12-16 (US Eastern date) from ESPN scoreboard, fetched 2026-12-16 04:33Z
 
 GAME Ecclesia Royals@Arkansas-Pine Bluff Golden Lions
 
@@ -9,6 +9,8 @@ GAME College of Biblical Studies Ambassadors@Rice Owls
 GAME Norfolk State Spartans@Columbia Lions
 
 GAME Fisher Eagles@UMass Lowell River Hawks
+
+GAME Alabama State Hornets@West Florida Argonauts
 
 GAME West Georgia Wolves@Georgia Bulldogs
 
@@ -33,8 +35,6 @@ GAME Oakland Golden Grizzlies@Toledo Rockets
 GAME Mid Atlantic Christian Mustangs@Hampton Pirates
 
 GAME Toccoa Falls Eagles@Citadel Bulldogs
-
-GAME Alabama State Hornets@West Florida Argonauts
 
 GAME Stetson Hatters@Wright State Raiders
 
