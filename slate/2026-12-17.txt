@@ -1,4 +1,4 @@
-# NCAAB slate 2026-12-17 (US Eastern date) from ESPN scoreboard, fetched 2026-12-17 17:58Z
+# NCAAB slate 2026-12-17 (US Eastern date) from ESPN scoreboard, fetched 2026-12-17 20:33Z
 
 GAME Judson Eagles@IUPUI Jaguars
 
