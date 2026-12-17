@@ -1,0 +1,88 @@
+# NCAAB slate 2026-12-18 (US Eastern date) from ESPN scoreboard, fetched 2026-12-17 16:02Z
+
+GAME Penn State Shenango Nittany Lions@Youngstown State Penguins
+
+GAME Champion Christian Tigers@Arkansas-Pine Bluff Golden Lions
+
+GAME NC Charlotte 49ers@Illinois Chicago Flames
+
+GAME Piedmont Lions@Charleston Southern Buccaneers
+
+GAME Florida Atlantic Owls@Chicago Ramblers
+NEUTRAL
+
+GAME Colorado State Rams@Nevada Wolf Pack
+NEUTRAL
+
+GAME Southern Indiana Screaming Eagles@Vanderbilt Commodores
+
+GAME Missouri Tigers@Indiana Hoosiers
+
+GAME Grand Canyon Antelopes@Florida Gators
+NEUTRAL
+
+GAME Toccoa Falls Eagles@Gardner-Webb Runnin´Bulldogs
+
+GAME New Haven Chargers@Stony Brook Seawolves
+
+GAME Binghamton Bearcats@Niagara Purple Eagles
+
+GAME South Dakota State Jackrabbits@Eastern Kentucky Colonels
+
+GAME Great Lakes Christian Crusaders@Western Michigan Broncos
+
+GAME SIU Edwardsville Cougars@Valparaiso Beacons
+
+GAME Virginia Lynchburg Dragons@Norfolk State Spartans
+
+GAME Delaware Valley Aggies@La Salle Explorers
+
+GAME Drake Bulldogs@Davidson Wildcats
+NEUTRAL
+
+GAME Immaculata Mighty Macs@Bucknell Bison
+
+GAME Northern Colorado Bears@College of Charleston Cougars
+
+GAME Le Moyne Dolphins@Saint Peter's Peacocks
+
+GAME Fairleigh Dickinson Knights@Loyola Maryland Greyhounds
+
+GAME Campbell Fighting Camels@East Carolina Pirates
+
+GAME William & Mary Tribe@Richmond Spiders
+
+GAME Georgia State Panthers@Pittsburgh Panthers
+
+GAME South Carolina State Bulldogs@Wichita State Shockers
+
+GAME Mississippi Valley Devils@Tulane Green Waves
+
+GAME High Point Panthers@LSU Tigers
+
+GAME Utah Tech Trailblazers@UC Riverside Highlanders
+
+GAME Northern Iowa Panthers@Southern Illinois Salukis
+
+GAME Belmont Bruins@Bradley Braves
+
+GAME Arkansas Little Rock Trojans@Kansas State Wildcats
+
+GAME Alabama State Hornets@Air Force Falcons
+
+GAME Weber State Wildcats@UC Santa Barbara Gauchos
+
+GAME Northwest Indian RedHawks@Idaho Vandals
+
+GAME Pepperdine Waves@Montana Grizzlies
+
+GAME Iowa State Cyclones@Missouri State Bears
+NEUTRAL
+
+GAME New Mexico Lobos@UC Irvine Anteaters
+
+GAME Iona Gaels@Saint Mary's Gaels
+
+GAME San Jose State Spartans@Stanford Cardinal
+
+GAME Southern University Jaguars@Pacific Tigers
