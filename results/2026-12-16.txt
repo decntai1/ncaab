@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-16 (US Eastern date) from ESPN scoreboard, fetched 2026-12-18 15:56Z
+# NCAAB results 2026-12-16 (US Eastern date) from ESPN scoreboard, fetched 2026-12-18 17:46Z
 
 GAME Memphis Tigers@UT Austin Longhorns
 H UT Austin Longhorns: 43 45
