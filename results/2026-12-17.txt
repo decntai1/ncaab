@@ -1,0 +1,84 @@
+# NCAAB results 2026-12-17 (US Eastern date) from ESPN scoreboard, fetched 2026-12-18 15:57Z
+
+GAME Grambling St Tigers@Duke Blue Devils
+H Duke Blue Devils: 49 50
+H Grambling St Tigers: 32 32
+RACE 5:H1 10:H1 15:A1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2
+
+GAME Mount St. Mary`s Mountaineers@Nebraska Cornhuskers
+H Nebraska Cornhuskers: 57 48
+H Mount St. Mary`s Mountaineers: 20 27
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H1 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2 105:H2
+
+GAME Holy Cross Crusaders@Texas A&M Aggies
+H Texas A&M Aggies: 42 44
+H Holy Cross Crusaders: 36 34
+RACE 5:A1 10:H1 15:H1 20:A1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Judson Eagles@IUPUI Jaguars
+H IUPUI Jaguars: 61 61
+H Judson Eagles: 39 22
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H1 60:H1 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2 105:H2 110:H2 115:H2 120:H2
+
+GAME Illinois State Redbirds@Murray State Racers
+H Murray State Racers: 39 56
+H Illinois State Redbirds: 32 37
+RACE 5:A1 10:A1 15:A1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2
+
+GAME Coppin State Eagles@Liberty Flames
+H Liberty Flames: 41 40
+H Coppin State Eagles: 32 30
+RACE 5:H1 10:H1 15:A1 20:A1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME Manhattan Jaspers@Wagner Seahawks
+H Wagner Seahawks: 27 40 4
+H Manhattan Jaspers: 33 34 14
+
+GAME Middle Tennessee Blue Raiders@UAB Blazers
+H UAB Blazers: 33 37
+H Middle Tennessee Blue Raiders: 42 41
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A1 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2 80:A2
+
+GAME Wisconsin Green Bay Phoenix@North Dakota Fighting Hawks
+H North Dakota Fighting Hawks: 31 45 11
+H Wisconsin Green Bay Phoenix: 34 42 4
+
+GAME North Carolina A&T Aggies@Howard Bison
+H Howard Bison: 35 47
+H North Carolina A&T Aggies: 28 28
+
+GAME Southwest Mustangs@New Mexico State Aggies
+H New Mexico State Aggies: 64 51
+H Southwest Mustangs: 19 36
+
+GAME Nicholls State Colonels@Houston Christian Huskies
+H Houston Christian Huskies: 48 37
+H Nicholls State Colonels: 26 35
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Champion Christian Tigers@Central Arkansas Bears
+H Central Arkansas Bears: 65 58
+H Champion Christian Tigers: 16 38
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H1 60:H1 65:H1 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2 105:H2 110:H2 115:H2 120:H2
+
+GAME Bethune-Cookman Wildcats@Iowa Hawkeyes
+H Iowa Hawkeyes: 35 31
+H Bethune-Cookman Wildcats: 21 37
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2
+
+GAME Seattle Pacific Falcons@Eastern Washington Eagles
+H Eastern Washington Eagles: 51 40
+H Seattle Pacific Falcons: 25 43
+
+GAME Idaho State Bengals@UC Davis Aggies
+H UC Davis Aggies: 46 37
+H Idaho State Bengals: 22 36
+
+GAME Jackson State Tigers@Oklahoma Sooners
+H Oklahoma Sooners: 51 49
+H Jackson State Tigers: 30 28
+
+GAME Cleveland State Vikings@Oregon State Beavers
+H Oregon State Beavers: 49 58
+H Cleveland State Vikings: 29 47
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2 105:H2
