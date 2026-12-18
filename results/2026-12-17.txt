@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-17 (US Eastern date) from ESPN scoreboard, fetched 2026-12-18 17:46Z
+# NCAAB results 2026-12-17 (US Eastern date) from ESPN scoreboard, fetched 2026-12-18 20:30Z
 
 GAME Grambling St Tigers@Duke Blue Devils
 H Duke Blue Devils: 49 50

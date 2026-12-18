@@ -1,15 +1,15 @@
-# NCAAB slate 2026-12-18 (US Eastern date) from ESPN scoreboard, fetched 2026-12-18 17:46Z
-
-GAME Champion Christian Tigers@Arkansas-Pine Bluff Golden Lions
-
-GAME NC Charlotte 49ers@Illinois Chicago Flames
-
-GAME Penn State Shenango Nittany Lions@Youngstown State Penguins
+# NCAAB slate 2026-12-18 (US Eastern date) from ESPN scoreboard, fetched 2026-12-18 20:30Z
 
 GAME Piedmont Lions@Charleston Southern Buccaneers
 
 GAME Florida Atlantic Owls@Chicago Ramblers
 NEUTRAL
+
+GAME Penn State Shenango Nittany Lions@Youngstown State Penguins
+
+GAME Champion Christian Tigers@Arkansas-Pine Bluff Golden Lions
+
+GAME NC Charlotte 49ers@Illinois Chicago Flames
 
 GAME Colorado State Rams@Nevada Wolf Pack
 NEUTRAL
