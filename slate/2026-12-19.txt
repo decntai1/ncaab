@@ -1,4 +1,4 @@
-# NCAAB slate 2026-12-19 (US Eastern date) from ESPN scoreboard, fetched 2026-12-18 20:30Z
+# NCAAB slate 2026-12-19 (US Eastern date) from ESPN scoreboard, fetched 2026-12-19 15:10Z
 
 GAME Kansas Jayhawks@Ohio State Buckeyes
 NEUTRAL
@@ -86,15 +86,15 @@ GAME Georgia Southern Eagles@Arkansas State Red Wolves
 GAME Butler Bulldogs@Georgia Tech Yellow Jackets
 NEUTRAL
 
-GAME West Virginia Mountaineers@Wake Forest Deacons
-NEUTRAL
-
 GAME Alabama A&M Bulldogs@Tennessee State Tigers
 
 GAME Towson Tigers@George Mason Patriots
 NEUTRAL
 
 GAME Southern Methodist Mustangs@UNLV Runnin Rebels
+NEUTRAL
+
+GAME West Virginia Mountaineers@Wake Forest Deacons
 NEUTRAL
 
 GAME St. Joseph's Brooklyn Bears@Yale Bulldogs
@@ -146,14 +146,14 @@ GAME Wofford Terriers@Samford Bulldogs
 
 GAME SFA Lumberjacks@UT Rio Grande Valley Vaqueros
 
+GAME Old Dominion Monarchs@South Alabama Jaguars
+
 GAME Colorado Buffaloes@Purdue Boilermakers
 NEUTRAL
 
 GAME North Florida Ospreys@Texas Arlington Mavericks
 
 GAME SE Louisiana Lions@Texas A&M–Commerce Lions
-
-GAME Old Dominion Monarchs@South Alabama Jaguars
 
 GAME San Francisco Dons@George Washington Revolutionaries
 NEUTRAL

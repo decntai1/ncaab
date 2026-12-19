@@ -1,0 +1,82 @@
+# NCAAB slate 2026-12-20 (US Eastern date) from ESPN scoreboard, fetched 2026-12-19 15:10Z
+
+GAME Central Penn Knights@Mount St. Mary`s Mountaineers
+
+GAME Siena Saints@Colgate Raiders
+
+GAME Army Black Knights@Rutgers Scarlet Knights
+
+GAME New Haven Chargers@Boston College Eagles
+
+GAME Houston Cougars@Florida State Seminoles
+NEUTRAL
+
+GAME Boston University Terriers@UMass Lowell River Hawks
+
+GAME Manhattan Jaspers@New Hampshire Wildcats
+
+GAME Delaware Fightin`Blue Hens@Bryant Bulldogs
+
+GAME Northwestern Wildcats@Oklahoma State Cowboys
+NEUTRAL
+
+GAME Lehigh Mountain Hawks@FIU Panthers
+
+GAME Niagara Purple Eagles@Duquesne Dukes
+
+GAME Idaho State Bengals@North Dakota State Bison
+
+GAME Bethany (WV) Bison@Youngstown State Penguins
+
+GAME Vermont Catamounts@Robert Morris Colonials
+
+GAME Sacred Heart Pioneers@Dartmouth Big Green
+
+GAME Alcorn State Braves@Minnesota Golden Gophers
+
+GAME Central Connecticut Blue Devils@Fordham Rams
+
+GAME Gardner-Webb Runnin´Bulldogs@Georgia Bulldogs
+
+GAME Connecticut Huskies@Virginia Cavaliers
+NEUTRAL
+
+GAME UT Southern Firehawks@Middle Tennessee Blue Raiders
+
+GAME Southern University Jaguars@California Golden Bears
+
+GAME Jackson State Tigers@Saint Louis Billikens
+
+GAME Fairleigh Dickinson Knights@Nebraska Cornhuskers
+
+GAME Marist Red Foxes@Tennessee Volunteers
+
+GAME Regis University REGIS UNIVERSITY@Northern Colorado Bears
+
+GAME Bethune-Cookman Wildcats@North Texas Mean Green
+
+GAME Northern Kentucky Norse@Harvard Crimson
+
+GAME Portland State Vikings@Oregon Ducks
+
+GAME Utah Tech Trailblazers@Cal State Fullerton Titans
+
+GAME North Dakota Fighting Hawks@Montana State Bobcats
+
+GAME Colorado State Rams@Florida Atlantic Owls
+NEUTRAL
+
+GAME Nebraska-Omaha Mavericks@Kent State Golden Flashes
+NEUTRAL
+
+GAME San Diego Toreros@Arizona State Sun Devils
+
+GAME Illinois Fighting Illini@Missouri Tigers
+NEUTRAL
+
+GAME Nevada Wolf Pack@Chicago Ramblers
+NEUTRAL
+
+GAME Howard Bison@UTEP Miners
+
+GAME UC Irvine Anteaters@Hawai'i Rainbow Warriors
