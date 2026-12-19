@@ -33,11 +33,12 @@ date,event,away,home,periods,team,abbr,player,pid,starter,dnp,min,pts,reb,oreb,d
 2026-12-18,401920419,High Point Panthers,LSU Tigers,2,LSU Tigers,LSU,RJ Luis Jr.,5106035,0,1,,,,,,,,,,,,,,,,,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Blake Barkley,5174800,1,0,25,20,6,1,5,1,0,0,0,4,7,8,3,4,3,4,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Efe Demirel,5313911,1,0,33,16,8,4,4,1,1,0,0,4,7,15,0,0,2,2,1
-2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Jaden Henley,5105821,1,0,29,12,5,2,3,3,0,0,2,4,6,14,0,3,0,1,1
-2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Tre Holloman,5105816,1,0,33,15,2,0,2,4,1,0,1,1,4,8,2,4,5,7,1
+2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Jaden Henley,5105821,1,0,29,12,4,1,3,3,0,0,2,4,6,14,0,3,0,1,1
+2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Tre Holloman,5105816,1,0,33,15,2,0,2,4,2,0,1,1,4,8,2,4,5,7,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Dylan Darling,5105658,1,0,37,11,4,0,4,5,0,0,1,5,3,8,1,3,4,4,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Amarion Dickerson,5241689,0,0,21,6,3,2,1,1,2,1,0,5,2,5,0,1,2,2,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Tyler Behrend,5240387,0,0,10,8,1,1,0,0,0,0,0,1,3,5,1,3,1,4,1
+2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Micah Tucker,5313068,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Jaden Zimmerman,5242908,0,0,3,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Caleb Shaw,5107860,0,0,9,0,1,0,1,1,0,0,0,0,0,0,0,0,0,0,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Ezra Ausar,5106051,0,1,,,,,,,,,,,,,,,,,1
@@ -45,19 +46,18 @@ date,event,away,home,periods,team,abbr,player,pid,starter,dnp,min,pts,reb,oreb,d
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Jack Sawyer,5241313,0,1,,,,,,,,,,,,,,,,,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Omaha Biliew,5175037,0,1,,,,,,,,,,,,,,,,,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Luke Shaw,5313908,0,1,,,,,,,,,,,,,,,,,1
-2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Micah Tucker,5313068,0,1,,,,,,,,,,,,,,,,,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Makaih Williams,5176662,0,1,,,,,,,,,,,,,,,,,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Jaqari Miles,5175377,0,1,,,,,,,,,,,,,,,,,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Grand Canyon Antelopes,GCU,Dan Skillings Jr.,5105811,0,1,,,,,,,,,,,,,,,,,1
-2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,Alex Condon,5174657,1,0,30,22,10,4,6,4,1,0,3,5,5,9,3,4,9,13,1
-2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,Thomas Haugh,5080489,1,0,37,12,7,3,4,1,0,1,2,1,5,11,0,4,2,2,1
+2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,Alex Condon,5174657,1,0,30,22,10,4,6,4,1,1,3,5,5,9,3,4,9,13,1
+2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,Thomas Haugh,5080489,1,0,37,12,9,5,4,1,0,1,2,1,5,11,0,4,2,2,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,Rueben Chinyelu,5174971,1,0,34,17,14,4,10,2,0,2,1,3,5,7,0,0,7,11,1
-2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,Urban Klavzar,5238200,1,0,19,7,2,1,1,1,0,1,2,4,2,4,1,2,2,3,1
+2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,Urban Klavzar,5238200,1,0,19,7,3,1,2,1,0,0,3,4,2,4,1,2,2,3,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,Denzel Aberdeen,5105527,1,0,36,17,0,0,0,1,1,0,0,2,6,18,0,4,5,5,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,Jones Lay,5309289,0,0,7,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,CJ Ingram,5217184,0,0,2,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,Isaiah Brown,5144372,0,0,13,7,2,1,1,0,1,0,0,1,2,4,0,1,3,7,1
-2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,Alex Lloyd,5041948,0,0,22,10,3,0,3,3,1,0,0,2,4,8,2,5,0,1,1
+2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,Alex Lloyd,5041948,0,0,22,10,3,0,3,3,1,0,0,2,4,9,2,5,0,1,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,Arturas Butajevas,5454825,0,1,,,,,,,,,,,,,,,,,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,Domen Petrovic,5454824,0,1,,,,,,,,,,,,,,,,,1
 2026-12-18,401911353,Grand Canyon Antelopes,Florida Gators,2,Florida Gators,FLA,Viktor Mikic,5238201,0,1,,,,,,,,,,,,,,,,,1
