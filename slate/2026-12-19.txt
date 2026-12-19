@@ -1,16 +1,4 @@
-# NCAAB slate 2026-12-19 (US Eastern date) from ESPN scoreboard, fetched 2026-12-19 17:12Z
-
-GAME Seton Hall Pirates@Georgetown Hoyas
-
-GAME Chicago State Cougars@South Dakota Coyotes
-
-GAME Mercyhurst Lakers@St Bonaventure Bonnies
-
-GAME Providence Friars@Syracuse Orange
-NEUTRAL
-
-GAME Kansas Jayhawks@Ohio State Buckeyes
-NEUTRAL
+# NCAAB slate 2026-12-19 (US Eastern date) from ESPN scoreboard, fetched 2026-12-19 19:49Z
 
 GAME Franklin Pierce Ravens@Delaware State Hornets
 
@@ -61,7 +49,19 @@ GAME Texas Southern Tigers@Texas State Bobcats
 
 GAME Lafayette College Leopards@Penn State Nittany Lions
 
-GAME North Carolina Tar Heels@Kentucky Wildcats
+GAME Kansas Jayhawks@Ohio State Buckeyes
+NEUTRAL
+
+GAME Seton Hall Pirates@Georgetown Hoyas
+
+GAME Chicago State Cougars@South Dakota Coyotes
+
+GAME Mercyhurst Lakers@St Bonaventure Bonnies
+
+GAME Providence Friars@Syracuse Orange
+NEUTRAL
+
+GAME Kentucky Wildcats@North Carolina Tar Heels
 NEUTRAL
 
 GAME Champion Christian Tigers@UT Martin Skyhawks
@@ -83,7 +83,7 @@ GAME James Madison Dukes@Southern Miss Golden Eagles
 
 GAME Georgia Southern Eagles@Arkansas State Red Wolves
 
-GAME Butler Bulldogs@Georgia Tech Yellow Jackets
+GAME Georgia Tech Yellow Jackets@Butler Bulldogs
 NEUTRAL
 
 GAME Alabama A&M Bulldogs@Tennessee State Tigers

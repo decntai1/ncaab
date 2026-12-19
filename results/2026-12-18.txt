@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-18 (US Eastern date) from ESPN scoreboard, fetched 2026-12-19 17:12Z
+# NCAAB results 2026-12-18 (US Eastern date) from ESPN scoreboard, fetched 2026-12-19 19:48Z
 
 GAME High Point Panthers@LSU Tigers
 H LSU Tigers: 54 59
