@@ -1,0 +1,139 @@
+# NCAAB slate 2026-12-21 (US Eastern date) from ESPN scoreboard, fetched 2026-12-20 15:26Z
+
+GAME UMass Boston Beacons@Massachusetts Minutemen
+
+GAME Carolina University Bruins@North Carolina Greensboro Spartans
+
+GAME Toccoa Falls Eagles@Winthrop Eagles
+
+GAME New Orleans Privateers@Incarnate Word Cardinals
+
+GAME SC Upstate Spartans@Miami-Florida Hurricanes
+
+GAME William Carey Crusaders@Troy Trojans
+
+GAME Arlington Baptist Patriots@Texas Arlington Mavericks
+
+GAME Kentucky Christian Knights@Morehead St Eagles
+
+GAME North Florida Ospreys@Texas A&M Aggies
+
+GAME Trinity College of Jacksonville Eagles@FIU Panthers
+
+GAME Appalachian State Mountaineers@Grambling St Tigers
+
+GAME Merrimack Warriors@Maine Black Bears
+
+GAME IU Columbus Crimson Pride@Bellarmine Knights
+
+GAME Le Moyne Dolphins@Notre Dame Fighting Irish
+
+GAME Illinois Chicago Flames@Missouri State Bears
+
+GAME SIU Edwardsville Cougars@Kansas City Roos
+
+GAME North Carolina Asheville Bulldogs@UAB Blazers
+
+GAME Eastern Kentucky Colonels@Air Force Falcons
+
+GAME Ozarks (MO) Bobcats@Baylor Bears
+
+GAME Detroit Mercy Titans@Michigan Wolverines
+
+GAME Tulsa Golden Hurricane@San Francisco Dons
+NEUTRAL
+
+GAME Wisconsin Milwaukee Panthers@Vanderbilt Commodores
+
+GAME East West Phantoms@Western Illinois Leathernecks
+
+GAME Santa Clara Broncos@Boise State Broncos
+NEUTRAL
+
+GAME VMI Keydets@Virginia Tech Hokies
+
+GAME California Baptist Lancers@Purdue Boilermakers
+
+GAME Northern Arizona Lumberjacks@Iowa State Cyclones
+
+GAME Utah State Aggies@George Washington Revolutionaries
+NEUTRAL
+
+GAME Grace Christian Tigers@Eastern Michigan Eagles
+
+GAME Texas Tech Red Raiders@Duke Blue Devils
+NEUTRAL
+
+GAME Florida A&M Rattlers@Florida Gators
+
+GAME South Carolina State Bulldogs@West Virginia Mountaineers
+
+GAME TBD@TBD
+NEUTRAL
+
+GAME Reinhardt Eagles@Kennesaw State Owls
+
+GAME Bucknell Bison@Hofstra Pride
+
+GAME Quinnipiac Bobcats@Pepperdine Waves
+
+GAME Cornell Big Red@Monmouth Hawks
+
+GAME Bradley Braves@Northern Iowa Panthers
+
+GAME West Florida Argonauts@North Alabama Lions
+
+GAME Tarleton State Texans@Stetson Hatters
+
+GAME Loyola Maryland Greyhounds@High Point Panthers
+
+GAME Jacksonville State Gamecocks@Wichita State Shockers
+
+GAME Abilene Christian Wildcats@Florida Gulf Coast Eagles
+
+GAME Queens Royals@West Georgia Wolves
+
+GAME Lafayette College Leopards@Richmond Spiders
+
+GAME Cleveland State Vikings@Pittsburgh Panthers
+
+GAME Alabama Crimson Tide@Iowa Hawkeyes
+NEUTRAL
+
+GAME Lamar Cardinals@UT Rio Grande Valley Vaqueros
+
+GAME McNeese State@Texas A&M–Commerce Lions
+
+GAME SE Louisiana Lions@Northwestern State Demons
+
+GAME Prairie View A&M Panthers@UT Austin Longhorns
+
+GAME Wright State-Lake Lakers@Southern Indiana Screaming Eagles
+
+GAME New Mexico Lobos@Oregon State Beavers
+NEUTRAL
+
+GAME Wisconsin Green Bay Phoenix@South Dakota State Jackrabbits
+
+GAME SFA Lumberjacks@Texas A&M-Corpus Christi Islanders
+
+GAME Justice Lions@Utah Valley State Wolverines
+
+GAME Lipscomb Bisons@Austin Peay Governors
+
+GAME Citadel Bulldogs@North Carolina Tar Heels
+
+GAME Lindenwood Lions@Kansas State Wildcats
+
+GAME Nelson American Indian Warriors@New Mexico State Aggies
+
+GAME Northern Illinois Huskies@Arizona Wildcats
+
+GAME TBD@TBD
+NEUTRAL
+
+GAME Belmont Bruins@Illinois State Redbirds
+
+GAME Providence (MT) Argonauts@Montana Grizzlies
+
+GAME Virginia Lynchburg Dragons@East Carolina Pirates
