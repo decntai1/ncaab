@@ -1,22 +1,20 @@
-# NCAAB slate 2026-12-21 (US Eastern date) from ESPN scoreboard, fetched 2026-12-21 21:11Z
+# NCAAB slate 2026-12-21 (US Eastern date) from ESPN scoreboard, fetched 2026-12-21 23:00Z
 
-GAME North Florida Ospreys@Texas A&M Aggies
-
-GAME Le Moyne Dolphins@Notre Dame Fighting Irish
-
-GAME Illinois Chicago Flames@Missouri State Bears
-
-GAME SIU Edwardsville Cougars@Kansas City Roos
-
-GAME North Carolina Asheville Bulldogs@UAB Blazers
-
-GAME Eastern Kentucky Colonels@Air Force Falcons
-
-GAME Ozarks (MO) Bobcats@Baylor Bears
+GAME Wisconsin Milwaukee Panthers@Vanderbilt Commodores
 
 GAME Detroit Mercy Titans@Michigan Wolverines
 
+GAME San Francisco Dons@Tulsa Golden Hurricane
+NEUTRAL
+
+GAME East West Phantoms@Western Illinois Leathernecks
+
+GAME Boise State Broncos@Santa Clara Broncos
+NEUTRAL
+
 GAME SC Upstate Spartans@Miami-Florida Hurricanes
+
+GAME North Florida Ospreys@Texas A&M Aggies
 
 GAME UMass Boston Beacons@Massachusetts Minutemen
 
@@ -40,15 +38,17 @@ GAME Merrimack Warriors@Maine Black Bears
 
 GAME IU Columbus Crimson Pride@Bellarmine Knights
 
-GAME San Francisco Dons@Tulsa Golden Hurricane
-NEUTRAL
+GAME Le Moyne Dolphins@Notre Dame Fighting Irish
 
-GAME Wisconsin Milwaukee Panthers@Vanderbilt Commodores
+GAME Illinois Chicago Flames@Missouri State Bears
 
-GAME East West Phantoms@Western Illinois Leathernecks
+GAME SIU Edwardsville Cougars@Kansas City Roos
 
-GAME Santa Clara Broncos@Boise State Broncos
-NEUTRAL
+GAME North Carolina Asheville Bulldogs@UAB Blazers
+
+GAME Eastern Kentucky Colonels@Air Force Falcons
+
+GAME Ozarks (MO) Bobcats@Baylor Bears
 
 GAME VMI Keydets@Virginia Tech Hokies
 
