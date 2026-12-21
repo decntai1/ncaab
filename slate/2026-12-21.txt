@@ -1,8 +1,30 @@
-# NCAAB slate 2026-12-21 (US Eastern date) from ESPN scoreboard, fetched 2026-12-21 19:25Z
+# NCAAB slate 2026-12-21 (US Eastern date) from ESPN scoreboard, fetched 2026-12-21 21:11Z
+
+GAME North Florida Ospreys@Texas A&M Aggies
+
+GAME Le Moyne Dolphins@Notre Dame Fighting Irish
+
+GAME Illinois Chicago Flames@Missouri State Bears
+
+GAME SIU Edwardsville Cougars@Kansas City Roos
+
+GAME North Carolina Asheville Bulldogs@UAB Blazers
+
+GAME Eastern Kentucky Colonels@Air Force Falcons
+
+GAME Ozarks (MO) Bobcats@Baylor Bears
+
+GAME Detroit Mercy Titans@Michigan Wolverines
 
 GAME SC Upstate Spartans@Miami-Florida Hurricanes
 
-GAME North Florida Ospreys@Texas A&M Aggies
+GAME UMass Boston Beacons@Massachusetts Minutemen
+
+GAME Carolina University Bruins@North Carolina Greensboro Spartans
+
+GAME Toccoa Falls Eagles@Winthrop Eagles
+
+GAME New Orleans Privateers@Incarnate Word Cardinals
 
 GAME William Carey Crusaders@Troy Trojans
 
@@ -18,29 +40,7 @@ GAME Merrimack Warriors@Maine Black Bears
 
 GAME IU Columbus Crimson Pride@Bellarmine Knights
 
-GAME Le Moyne Dolphins@Notre Dame Fighting Irish
-
-GAME UMass Boston Beacons@Massachusetts Minutemen
-
-GAME Carolina University Bruins@North Carolina Greensboro Spartans
-
-GAME Toccoa Falls Eagles@Winthrop Eagles
-
-GAME New Orleans Privateers@Incarnate Word Cardinals
-
-GAME Illinois Chicago Flames@Missouri State Bears
-
-GAME SIU Edwardsville Cougars@Kansas City Roos
-
-GAME North Carolina Asheville Bulldogs@UAB Blazers
-
-GAME Eastern Kentucky Colonels@Air Force Falcons
-
-GAME Ozarks (MO) Bobcats@Baylor Bears
-
-GAME Detroit Mercy Titans@Michigan Wolverines
-
-GAME Tulsa Golden Hurricane@San Francisco Dons
+GAME San Francisco Dons@Tulsa Golden Hurricane
 NEUTRAL
 
 GAME Wisconsin Milwaukee Panthers@Vanderbilt Commodores

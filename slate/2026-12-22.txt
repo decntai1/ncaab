@@ -1,4 +1,4 @@
-# NCAAB slate 2026-12-22 (US Eastern date) from ESPN scoreboard, fetched 2026-12-21 19:25Z
+# NCAAB slate 2026-12-22 (US Eastern date) from ESPN scoreboard, fetched 2026-12-21 21:11Z
 
 GAME Saint Mary of the Woods Pomeroys@Southeast Missouri State Redhawks
 
