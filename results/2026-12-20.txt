@@ -1,0 +1,176 @@
+# NCAAB results 2026-12-20 (US Eastern date) from ESPN scoreboard, fetched 2026-12-21 19:24Z
+
+GAME Illinois Fighting Illini@Missouri Tigers
+NEUTRAL
+H Missouri Tigers: 45 46
+H Illinois Fighting Illini: 55 48
+RACE 5:H1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A1 45:A1 50:A1 55:A1 60:A2 65:A2 70:A2 75:A2 80:A2 85:A2 90:A2 95:A2 100:A2
+
+GAME Houston Cougars@Florida State Seminoles
+NEUTRAL
+H Florida State Seminoles: 35 35
+H Houston Cougars: 48 33
+
+GAME Connecticut Huskies@Virginia Cavaliers
+NEUTRAL
+H Virginia Cavaliers: 32 38
+H Connecticut Huskies: 27 32
+
+GAME Fairleigh Dickinson Knights@Nebraska Cornhuskers
+H Nebraska Cornhuskers: 50 49
+H Fairleigh Dickinson Knights: 31 26
+
+GAME Marist Red Foxes@Tennessee Volunteers
+H Tennessee Volunteers: 25 37
+H Marist Red Foxes: 18 15
+RACE 5:A1 10:A1 15:H1 20:H1 25:H1 30:H2 35:H2 40:H2 45:H2 50:H2 55:H2 60:H2
+
+GAME Central Penn Knights@Mount St. Mary`s Mountaineers
+H Mount St. Mary`s Mountaineers: 61 61
+H Central Penn Knights: 18 19
+
+GAME Siena Saints@Colgate Raiders
+H Colgate Raiders: 54 48
+H Siena Saints: 41 41
+
+GAME Army Black Knights@Rutgers Scarlet Knights
+H Rutgers Scarlet Knights: 37 48
+H Army Black Knights: 21 33
+
+GAME New Haven Chargers@Boston College Eagles
+H Boston College Eagles: 42 40
+H New Haven Chargers: 24 22
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME Boston University Terriers@UMass Lowell River Hawks
+H UMass Lowell River Hawks: 29 32
+H Boston University Terriers: 48 36
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A1 45:A1 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2 80:A2
+
+GAME Manhattan Jaspers@New Hampshire Wildcats
+H New Hampshire Wildcats: 23 32
+H Manhattan Jaspers: 28 36
+RACE 5:H1 10:H1 15:H1 20:H1 25:A1 30:A2 35:A2 40:A2 45:A2 50:A2 55:A2 60:A2
+
+GAME Delaware Fightin`Blue Hens@Bryant Bulldogs
+H Bryant Bulldogs: 41 30 6 22
+H Delaware Fightin`Blue Hens: 34 37 6 17
+
+GAME Northwestern Wildcats@Oklahoma State Cowboys
+NEUTRAL
+H Oklahoma State Cowboys: 35 61
+H Northwestern Wildcats: 38 33
+
+GAME Lehigh Mountain Hawks@FIU Panthers
+H FIU Panthers: 52 41
+H Lehigh Mountain Hawks: 38 33
+
+GAME Niagara Purple Eagles@Duquesne Dukes
+H Duquesne Dukes: 33 43
+H Niagara Purple Eagles: 35 44
+RACE 5:H1 10:H1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2
+
+GAME Idaho State Bengals@North Dakota State Bison
+H North Dakota State Bison: 42 47
+H Idaho State Bengals: 28 40
+
+GAME Bethany (WV) Bison@Youngstown State Penguins
+H Youngstown State Penguins: 53 51
+H Bethany (WV) Bison: 39 32
+RACE 5:H1 10:H1 15:H1 20:H1 25:A1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2
+
+GAME Vermont Catamounts@Robert Morris Colonials
+H Robert Morris Colonials: 26 17
+H Vermont Catamounts: 29 45
+
+GAME Sacred Heart Pioneers@Dartmouth Big Green
+H Dartmouth Big Green: 51 38
+H Sacred Heart Pioneers: 19 44
+
+GAME Alcorn State Braves@Minnesota Golden Gophers
+H Minnesota Golden Gophers: 55 58
+H Alcorn State Braves: 27 32
+
+GAME Central Connecticut Blue Devils@Fordham Rams
+H Fordham Rams: 27 48
+H Central Connecticut Blue Devils: 20 37
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H2 35:H2 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME Gardner-Webb Runnin´Bulldogs@Georgia Bulldogs
+H Georgia Bulldogs: 34 37
+H Gardner-Webb Runnin´Bulldogs: 24 26
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H2 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME UT Southern Firehawks@Middle Tennessee Blue Raiders
+H Middle Tennessee Blue Raiders: 47 50
+H UT Southern Firehawks: 20 29
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2
+
+GAME Southern University Jaguars@California Golden Bears
+H California Golden Bears: 53 48
+H Southern University Jaguars: 21 36
+
+GAME Jackson State Tigers@Saint Louis Billikens
+H Saint Louis Billikens: 36 43
+H Jackson State Tigers: 17 46
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME Regis University Rangers@Northern Colorado Bears
+H Northern Colorado Bears: 47 45
+H Regis University Rangers: 21 23
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Bethune-Cookman Wildcats@North Texas Mean Green
+H North Texas Mean Green: 29 33
+H Bethune-Cookman Wildcats: 34 32
+
+GAME Northern Kentucky Norse@Harvard Crimson
+H Harvard Crimson: 28 30
+H Northern Kentucky Norse: 38 28
+RACE 5:H1 10:H1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2
+
+GAME Portland State Vikings@Oregon Ducks
+H Oregon Ducks: 40 46
+H Portland State Vikings: 42 34
+RACE 5:H1 10:H1 15:H1 20:H1 25:A1 30:A1 35:A1 40:A1 45:A2 50:A2 55:A2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Utah Tech Trailblazers@Cal State Fullerton Titans
+H Cal State Fullerton Titans: 48 48
+H Utah Tech Trailblazers: 34 40
+
+GAME North Dakota Fighting Hawks@Montana State Bobcats
+H Montana State Bobcats: 52 30
+H North Dakota Fighting Hawks: 17 38
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME Florida Atlantic Owls@Colorado State Rams
+NEUTRAL
+H Colorado State Rams: 43 53
+H Florida Atlantic Owls: 25 49
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2
+
+GAME Kent State Golden Flashes@Nebraska-Omaha Mavericks
+NEUTRAL
+H Nebraska-Omaha Mavericks: 22 34
+H Kent State Golden Flashes: 29 34
+RACE 5:H1 10:A1 15:H1 20:A1 25:A1 30:A2 35:A2 40:A2 45:A2 50:H2 55:A2 60:A2
+
+GAME San Diego Toreros@Arizona State Sun Devils
+H Arizona State Sun Devils: 38 40
+H San Diego Toreros: 31 28
+RACE 5:H1 10:A1 15:H1 20:H1 25:A1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME Nevada Wolf Pack@Chicago Ramblers
+NEUTRAL
+H Chicago Ramblers: 32 49 5
+H Nevada Wolf Pack: 47 34 8
+
+GAME Howard Bison@UTEP Miners
+H UTEP Miners: 32 48
+H Howard Bison: 31 36
+RACE 5:H1 10:A1 15:A1 20:A1 25:H1 30:H1 35:A2 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME UC Irvine Anteaters@Hawai'i Rainbow Warriors
+H Hawai'i Rainbow Warriors: 33 37
+H UC Irvine Anteaters: 27 45
+RACE 5:A1 10:A1 15:H1 20:A1 25:A1 30:H1 35:H2 40:H2 45:A2 50:A2 55:H2 60:A2 65:A2 70:H2

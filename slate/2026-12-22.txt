@@ -1,0 +1,179 @@
+# NCAAB slate 2026-12-22 (US Eastern date) from ESPN scoreboard, fetched 2026-12-21 19:25Z
+
+GAME Saint Mary of the Woods Pomeroys@Southeast Missouri State Redhawks
+
+GAME Western Kentucky Hilltoppers@Tulane Green Waves
+NEUTRAL
+
+GAME C. Carolina Chanticleers@William & Mary Tribe
+
+GAME Charleston Southern Buccaneers@IUPUI Jaguars
+
+GAME Sacred Heart Pioneers@Kentucky Wildcats
+
+GAME Huston Tillotson Rams@UTSA Roadrunners
+
+GAME Kean Cougars@Saint Peter's Peacocks
+
+GAME Apprentice School Builders@Old Dominion Monarchs
+
+GAME Coastal Georgia Mariner@Georgia State Panthers
+
+GAME Fairfield Stags@New Hampshire Wildcats
+
+GAME Towson Tigers@Central Florida Knights
+
+GAME Alabama A&M Bulldogs@North Carolina State Wolfpack
+
+GAME Southwest Mustangs@North Texas Mean Green
+
+GAME UT Martin Skyhawks@Davidson Wildcats
+
+GAME Texas Southern Tigers@Rice Owls
+
+GAME Colgate Raiders@Clemson Tigers
+
+GAME Cornerstone CORNERSTNE@Bowling Green Falcons
+
+GAME East West Phantoms@Eastern Illinois Panthers
+
+GAME Northwest University Eagles@Montana State Bobcats
+
+GAME Coppin State Eagles@James Madison Dukes
+
+GAME Jackson State Tigers@Louisiana Tech Bulldogs
+
+GAME Grace (CA) Talons@Cal State Fullerton Titans
+
+GAME North Dakota Fighting Hawks@Colorado Buffaloes
+
+GAME UC Riverside Highlanders@UCLA Bruins
+
+GAME Southern Miss Golden Eagles@Ole Miss Rebels
+NEUTRAL
+
+GAME Maryland Eastern Shore Hawks@Liberty Flames
+
+GAME NC Central Eagles@South Carolina Gamecocks
+
+GAME Cal State Bakersfield@San Diego Toreros
+
+GAME Mississippi Valley Devils@Ohio State Buckeyes
+
+GAME Stony Brook Seawolves@Brown Bears
+
+GAME Presbyterian Blue Hose@Wake Forest Deacons
+
+GAME Binghamton Bearcats@Syracuse Orange
+
+GAME Portland Pilots@Long Beach State Beach
+
+GAME Louisiana Lafayette Ragin Cajuns@LSU Tigers
+
+GAME Oakland Golden Grizzlies@Michigan State Spartans
+
+GAME Indiana State Sycamores@Kansas Jayhawks
+
+GAME Norfolk State Spartans@Drexel Dragons
+
+GAME North Carolina A&T Aggies@NC Charlotte 49ers
+
+GAME Liu Sharks@San Diego State Aztecs
+
+GAME Northeastern Huskies@California Golden Bears
+
+GAME Wyoming Cowboys@Loyola Marymount Lions
+
+GAME American Eagles@Penn Quakers
+
+GAME Western Carolina Catamounts@Wofford Terriers
+
+GAME Buffalo Bulls@Rhode Island Rams
+
+GAME Bethune-Cookman Wildcats@Florida State Seminoles
+
+GAME Providence Friars@Villanova Wildcats
+
+GAME Fairleigh Dickinson Knights@Indiana Hoosiers
+
+GAME UC Santa Barbara Gauchos@Fresno St Bulldogs
+
+GAME Temple Owls@Princeton Tigers
+
+GAME Southern Illinois Salukis@Drake Bulldogs
+
+GAME Marist Red Foxes@Cincinnati Bearcats
+
+GAME Elon Phoenix@Radford Highlanders
+
+GAME Longwood Lancers@Georgia Tech Yellow Jackets
+
+GAME Morgan State Bears@VCU Rams
+
+GAME Bryant Bulldogs@George Mason Patriots
+
+GAME South Florida Bulls@College of Charleston Cougars
+
+GAME St. Joseph`s Hawks@Penn State Nittany Lions
+NEUTRAL
+
+GAME Samford Bulldogs@Chattanooga Mocs
+
+GAME Furman Paladins@East Tennessee State Buccaneers
+
+GAME Wright State Raiders@Miami Ohio Redhawks
+
+GAME Central Michigan Chippewas@Arkansas Razorbacks
+
+GAME Stonehill Skyhawks@Boston College Eagles
+
+GAME Mercer Bears@Tennessee Tech Golden Eagles
+
+GAME UC San Diego Tritons@San Jose State Spartans
+
+GAME Central Baptist Mustangs@Oral Roberts Golden Eagles
+
+GAME Purdue Fort Wayne Mastodons@Wisconsin Badgers
+
+GAME St. Thomas Tommies@Stanford Cardinal
+
+GAME Chicago State Cougars@Missouri Tigers
+
+GAME Houston Christian Huskies@TCU Horned Frogs
+
+GAME Arkansas Little Rock Trojans@Memphis Tigers
+
+GAME Maryland Baltimore@Grand Canyon Antelopes
+
+GAME Canisius Golden Griffins@DePaul Blue Demons
+
+GAME Crowley's Ridge Pioneers@Arkansas State Red Wolves
+
+GAME Lehigh Mountain Hawks@Auburn Tigers
+
+GAME Creighton Bluejays@Xavier Musketeers
+
+GAME Oklahoma Sooners@Southern Methodist Mustangs
+
+GAME Evansville Purple Aces@Valparaiso Beacons
+
+GAME Southern Utah Thunderbirds@Utah Utes
+
+GAME La Salle Explorers@Brigham Young Cougars
+
+GAME Harvard Crimson@Saint Mary's Gaels
+
+GAME Western Michigan Broncos@USC Trojans
+
+GAME Washington State Cougars@Eastern Washington Eagles
+NEUTRAL
+
+GAME North Dakota State Bison@Cal St Northridge
+
+GAME Cal Poly Mustangs@UNLV Runnin Rebels
+
+GAME Pacific Tigers@Sacramento State Hornets
+
+GAME UC Davis Aggies@Seattle University Redhawks
+
+GAME Alabama State Hornets@Hawai'i Rainbow Warriors

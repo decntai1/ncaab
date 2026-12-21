@@ -1,22 +1,14 @@
-# NCAAB slate 2026-12-21 (US Eastern date) from ESPN scoreboard, fetched 2026-12-20 20:01Z
-
-GAME UMass Boston Beacons@Massachusetts Minutemen
-
-GAME Carolina University Bruins@North Carolina Greensboro Spartans
-
-GAME Toccoa Falls Eagles@Winthrop Eagles
-
-GAME New Orleans Privateers@Incarnate Word Cardinals
+# NCAAB slate 2026-12-21 (US Eastern date) from ESPN scoreboard, fetched 2026-12-21 19:25Z
 
 GAME SC Upstate Spartans@Miami-Florida Hurricanes
+
+GAME North Florida Ospreys@Texas A&M Aggies
 
 GAME William Carey Crusaders@Troy Trojans
 
 GAME Arlington Baptist Patriots@Texas Arlington Mavericks
 
 GAME Kentucky Christian Knights@Morehead St Eagles
-
-GAME North Florida Ospreys@Texas A&M Aggies
 
 GAME Trinity College of Jacksonville Eagles@FIU Panthers
 
@@ -27,6 +19,14 @@ GAME Merrimack Warriors@Maine Black Bears
 GAME IU Columbus Crimson Pride@Bellarmine Knights
 
 GAME Le Moyne Dolphins@Notre Dame Fighting Irish
+
+GAME UMass Boston Beacons@Massachusetts Minutemen
+
+GAME Carolina University Bruins@North Carolina Greensboro Spartans
+
+GAME Toccoa Falls Eagles@Winthrop Eagles
+
+GAME New Orleans Privateers@Incarnate Word Cardinals
 
 GAME Illinois Chicago Flames@Missouri State Bears
 
@@ -68,7 +68,7 @@ GAME Florida A&M Rattlers@Florida Gators
 
 GAME South Carolina State Bulldogs@West Virginia Mountaineers
 
-GAME TBD@TBD
+GAME Nebraska-Omaha Mavericks@Howard Bison
 NEUTRAL
 
 GAME Reinhardt Eagles@Kennesaw State Owls
@@ -129,8 +129,7 @@ GAME Nelson American Indian Warriors@New Mexico State Aggies
 
 GAME Northern Illinois Huskies@Arizona Wildcats
 
-GAME TBD@TBD
-NEUTRAL
+GAME Kent State Golden Flashes@UTEP Miners
 
 GAME Belmont Bruins@Illinois State Redbirds
 
