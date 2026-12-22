@@ -1,6 +1,48 @@
-# NCAAB slate 2026-12-22 (US Eastern date) from ESPN scoreboard, fetched 2026-12-22 19:29Z
+# NCAAB slate 2026-12-22 (US Eastern date) from ESPN scoreboard, fetched 2026-12-22 21:26Z
+
+GAME UC Riverside Highlanders@UCLA Bruins
+
+GAME Southern Miss Golden Eagles@Ole Miss Rebels
+NEUTRAL
+
+GAME Texas Southern Tigers@Rice Owls
+
+GAME East West Phantoms@Eastern Illinois Panthers
+
+GAME Northwest University Eagles@Montana State Bobcats
+
+GAME Coppin State Eagles@James Madison Dukes
+
+GAME Jackson State Tigers@Louisiana Tech Bulldogs
+
+GAME Grace (CA) Talons@Cal State Fullerton Titans
+
+GAME North Dakota Fighting Hawks@Colorado Buffaloes
+
+GAME Maryland Eastern Shore Hawks@Liberty Flames
+
+GAME NC Central Eagles@South Carolina Gamecocks
+
+GAME Cal State Bakersfield@San Diego Toreros
+
+GAME Mississippi Valley Devils@Ohio State Buckeyes
+
+GAME Stony Brook Seawolves@Brown Bears
+
+GAME Presbyterian Blue Hose@Wake Forest Deacons
+
+GAME Binghamton Bearcats@Syracuse Orange
 
 GAME Sacred Heart Pioneers@Kentucky Wildcats
+
+GAME Saint Mary of the Woods Pomeroys@Southeast Missouri State Redhawks
+
+GAME Western Kentucky Hilltoppers@Tulane Green Waves
+NEUTRAL
+
+GAME C. Carolina Chanticleers@William & Mary Tribe
+
+GAME Charleston Southern Buccaneers@IUPUI Jaguars
 
 GAME Huston Tillotson Rams@UTSA Roadrunners
 
@@ -20,51 +62,9 @@ GAME Southwest Mustangs@North Texas Mean Green
 
 GAME UT Martin Skyhawks@Davidson Wildcats
 
-GAME Texas Southern Tigers@Rice Owls
-
 GAME Colgate Raiders@Clemson Tigers
 
 GAME Cornerstone CORNERSTNE@Bowling Green Falcons
-
-GAME Saint Mary of the Woods Pomeroys@Southeast Missouri State Redhawks
-
-GAME Western Kentucky Hilltoppers@Tulane Green Waves
-NEUTRAL
-
-GAME C. Carolina Chanticleers@William & Mary Tribe
-
-GAME Charleston Southern Buccaneers@IUPUI Jaguars
-
-GAME East West Phantoms@Eastern Illinois Panthers
-
-GAME Northwest University Eagles@Montana State Bobcats
-
-GAME Coppin State Eagles@James Madison Dukes
-
-GAME Jackson State Tigers@Louisiana Tech Bulldogs
-
-GAME Grace (CA) Talons@Cal State Fullerton Titans
-
-GAME North Dakota Fighting Hawks@Colorado Buffaloes
-
-GAME UC Riverside Highlanders@UCLA Bruins
-
-GAME Southern Miss Golden Eagles@Ole Miss Rebels
-NEUTRAL
-
-GAME Maryland Eastern Shore Hawks@Liberty Flames
-
-GAME NC Central Eagles@South Carolina Gamecocks
-
-GAME Cal State Bakersfield@San Diego Toreros
-
-GAME Mississippi Valley Devils@Ohio State Buckeyes
-
-GAME Stony Brook Seawolves@Brown Bears
-
-GAME Presbyterian Blue Hose@Wake Forest Deacons
-
-GAME Binghamton Bearcats@Syracuse Orange
 
 GAME Portland Pilots@Long Beach State Beach
 
