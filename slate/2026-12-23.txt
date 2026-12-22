@@ -1,0 +1,23 @@
+# NCAAB slate 2026-12-23 (US Eastern date) from ESPN scoreboard, fetched 2026-12-22 17:12Z
+
+GAME NJIT Highlanders@Wagner Seahawks
+
+GAME Ohio Bobcats@Robert Morris Colonials
+
+GAME Georgetown Hoyas@Connecticut Huskies
+
+GAME New Mexico Lobos@Boise State Broncos
+NEUTRAL
+
+GAME Marquette Golden Eagles@Butler Bulldogs
+
+GAME Santa Clara Broncos@Oregon State Beavers
+NEUTRAL
+
+GAME WVU Tech Golden Bears@Marshall Thundering Herd
+
+GAME SE Louisiana Lions@Dayton Flyers
+
+GAME St. John´s Red Storm@Seton Hall Pirates
+
+GAME Idaho Vandals@Arizona State Sun Devils
