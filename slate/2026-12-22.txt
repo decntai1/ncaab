@@ -1,13 +1,4 @@
-# NCAAB slate 2026-12-22 (US Eastern date) from ESPN scoreboard, fetched 2026-12-22 17:12Z
-
-GAME Saint Mary of the Woods Pomeroys@Southeast Missouri State Redhawks
-
-GAME Western Kentucky Hilltoppers@Tulane Green Waves
-NEUTRAL
-
-GAME C. Carolina Chanticleers@William & Mary Tribe
-
-GAME Charleston Southern Buccaneers@IUPUI Jaguars
+# NCAAB slate 2026-12-22 (US Eastern date) from ESPN scoreboard, fetched 2026-12-22 19:29Z
 
 GAME Sacred Heart Pioneers@Kentucky Wildcats
 
@@ -34,6 +25,15 @@ GAME Texas Southern Tigers@Rice Owls
 GAME Colgate Raiders@Clemson Tigers
 
 GAME Cornerstone CORNERSTNE@Bowling Green Falcons
+
+GAME Saint Mary of the Woods Pomeroys@Southeast Missouri State Redhawks
+
+GAME Western Kentucky Hilltoppers@Tulane Green Waves
+NEUTRAL
+
+GAME C. Carolina Chanticleers@William & Mary Tribe
+
+GAME Charleston Southern Buccaneers@IUPUI Jaguars
 
 GAME East West Phantoms@Eastern Illinois Panthers
 
