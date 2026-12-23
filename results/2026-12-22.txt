@@ -1,0 +1,408 @@
+# NCAAB results 2026-12-22 (US Eastern date) from ESPN scoreboard, fetched 2026-12-23 16:51Z
+
+GAME Louisiana Lafayette Ragin Cajuns@LSU Tigers
+H LSU Tigers: 38 45
+H Louisiana Lafayette Ragin Cajuns: 38 28
+RACE 5:A1 10:H1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME Oakland Golden Grizzlies@Michigan State Spartans
+H Michigan State Spartans: 51 49
+H Oakland Golden Grizzlies: 23 34
+RACE 5:A1 10:A1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2
+
+GAME UC Riverside Highlanders@UCLA Bruins
+H UCLA Bruins: 37 45
+H UC Riverside Highlanders: 15 35
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME Indiana State Sycamores@Kansas Jayhawks
+H Kansas Jayhawks: 46 45
+H Indiana State Sycamores: 26 35
+RACE 5:A1 10:A1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Fairleigh Dickinson Knights@Indiana Hoosiers
+H Indiana Hoosiers: 57 35
+H Fairleigh Dickinson Knights: 34 27
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H1 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Western Michigan Broncos@USC Trojans
+H USC Trojans: 37 45
+H Western Michigan Broncos: 25 37
+
+GAME Southern Miss Golden Eagles@Ole Miss Rebels
+NEUTRAL
+H Ole Miss Rebels: 45 40
+H Southern Miss Golden Eagles: 25 31
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Sacred Heart Pioneers@Kentucky Wildcats
+H Kentucky Wildcats: 34 57
+H Sacred Heart Pioneers: 42 24
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Saint Mary of the Woods Pomeroys@Southeast Missouri State Redhawks
+H Southeast Missouri State Redhawks: 32 55
+H Saint Mary of the Woods Pomeroys: 23 42
+
+GAME Western Kentucky Hilltoppers@Tulane Green Waves
+NEUTRAL
+H Tulane Green Waves: 49 39
+H Western Kentucky Hilltoppers: 46 47
+
+GAME C. Carolina Chanticleers@William & Mary Tribe
+H William & Mary Tribe: 33 55
+H C. Carolina Chanticleers: 40 40
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A1 45:A2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Charleston Southern Buccaneers@IUPUI Jaguars
+H IUPUI Jaguars: 52 46
+H Charleston Southern Buccaneers: 36 42
+
+GAME Huston Tillotson Rams@UTSA Roadrunners
+H UTSA Roadrunners: 44 63
+H Huston Tillotson Rams: 32 30
+RACE 5:H1 10:A1 15:A1 20:A1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2 105:H2
+
+GAME Kean Cougars@Saint Peter's Peacocks
+H Saint Peter's Peacocks: 42 52
+H Kean Cougars: 25 34
+
+GAME Apprentice School Builders@Old Dominion Monarchs
+H Old Dominion Monarchs: 33 45
+H Apprentice School Builders: 26 40
+
+GAME Coastal Georgia Mariner@Georgia State Panthers
+H Georgia State Panthers: 39 55
+H Coastal Georgia Mariner: 27 35
+
+GAME Fairfield Stags@New Hampshire Wildcats
+H New Hampshire Wildcats: 32 34
+H Fairfield Stags: 38 32
+
+GAME Towson Tigers@Central Florida Knights
+H Central Florida Knights: 39 44
+H Towson Tigers: 26 22
+
+GAME Alabama A&M Bulldogs@North Carolina State Wolfpack
+H North Carolina State Wolfpack: 37 51
+H Alabama A&M Bulldogs: 17 25
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Southwest Mustangs@North Texas Mean Green
+H North Texas Mean Green: 51 65
+H Southwest Mustangs: 27 27
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2 105:H2 110:H2 115:H2
+
+GAME UT Martin Skyhawks@Davidson Wildcats
+H Davidson Wildcats: 43 55
+H UT Martin Skyhawks: 47 32
+RACE 5:A1 10:A1 15:A1 20:H1 25:A1 30:A1 35:A1 40:A1 45:A1 50:A2 55:A2 60:A2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2
+
+GAME Texas Southern Tigers@Rice Owls
+H Rice Owls: 36 35 8
+H Texas Southern Tigers: 35 36 12
+
+GAME Colgate Raiders@Clemson Tigers
+H Clemson Tigers: 31 41
+H Colgate Raiders: 31 30
+RACE 5:A1 10:A1 15:A1 20:A1 25:H1 30:H1 35:H2 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME Cornerstone CORNERSTNE@Bowling Green Falcons
+H Bowling Green Falcons: 46 56
+H Cornerstone CORNERSTNE: 27 27
+
+GAME East West Phantoms@Eastern Illinois Panthers
+H Eastern Illinois Panthers: 58 54
+H East West Phantoms: 21 21
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H1 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2 105:H2 110:H2
+
+GAME Northwest University Eagles@Montana State Bobcats
+H Montana State Bobcats: 59 56
+H Northwest University Eagles: 24 26
+
+GAME Coppin State Eagles@James Madison Dukes
+H James Madison Dukes: 44 26
+H Coppin State Eagles: 28 29
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME Jackson State Tigers@Louisiana Tech Bulldogs
+H Louisiana Tech Bulldogs: 27 38
+H Jackson State Tigers: 19 33
+
+GAME Grace (CA) Talons@Cal State Fullerton Titans
+H Cal State Fullerton Titans: 55 53
+H Grace (CA) Talons: 16 28
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H1 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2 105:H2
+
+GAME North Dakota Fighting Hawks@Colorado Buffaloes
+H Colorado Buffaloes: 52 54
+H North Dakota Fighting Hawks: 25 33
+
+GAME Maryland Eastern Shore Hawks@Liberty Flames
+H Liberty Flames: 43 54
+H Maryland Eastern Shore Hawks: 18 32
+
+GAME NC Central Eagles@South Carolina Gamecocks
+H South Carolina Gamecocks: 58 40
+H NC Central Eagles: 25 37
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H1 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2
+
+GAME Cal State Bakersfield@San Diego Toreros
+H San Diego Toreros: 42 34
+H Cal State Bakersfield: 32 40
+
+GAME Mississippi Valley Devils@Ohio State Buckeyes
+H Ohio State Buckeyes: 38 36
+H Mississippi Valley Devils: 22 33
+
+GAME Stony Brook Seawolves@Brown Bears
+H Brown Bears: 29 31 18
+H Stony Brook Seawolves: 11 49 11
+
+GAME Presbyterian Blue Hose@Wake Forest Deacons
+H Wake Forest Deacons: 51 43
+H Presbyterian Blue Hose: 40 36
+RACE 5:H1 10:H1 15:A1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Binghamton Bearcats@Syracuse Orange
+H Syracuse Orange: 38 54
+H Binghamton Bearcats: 23 21
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Portland Pilots@Long Beach State Beach
+H Long Beach State Beach: 21 54
+H Portland Pilots: 28 55
+
+GAME Norfolk State Spartans@Drexel Dragons
+H Drexel Dragons: 41 36
+H Norfolk State Spartans: 36 37
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME North Carolina A&T Aggies@NC Charlotte 49ers
+H NC Charlotte 49ers: 46 43
+H North Carolina A&T Aggies: 33 37
+RACE 5:A1 10:A1 15:A1 20:A1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Liu Sharks@San Diego State Aztecs
+H San Diego State Aztecs: 38 48
+H Liu Sharks: 34 15
+
+GAME Northeastern Huskies@California Golden Bears
+H California Golden Bears: 31 42
+H Northeastern Huskies: 29 28
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:H1 35:H2 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME Wyoming Cowboys@Loyola Marymount Lions
+H Loyola Marymount Lions: 40 31
+H Wyoming Cowboys: 30 37
+RACE 5:A1 10:A1 15:A1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:A2 65:A2 70:H2
+
+GAME American Eagles@Penn Quakers
+H Penn Quakers: 33 40
+H American Eagles: 29 28
+
+GAME Western Carolina Catamounts@Wofford Terriers
+H Wofford Terriers: 33 39
+H Western Carolina Catamounts: 48 36
+
+GAME Buffalo Bulls@Rhode Island Rams
+H Rhode Island Rams: 25 28 14
+H Buffalo Bulls: 24 29 6
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H2 35:A2 40:A2 45:A2 50:H2 55:A3 60:H3 65:H3
+
+GAME Bethune-Cookman Wildcats@Florida State Seminoles
+H Florida State Seminoles: 33 43
+H Bethune-Cookman Wildcats: 29 44
+RACE 5:A1 10:A1 15:A1 20:H1 25:H1 30:H1 35:A2 40:A2 45:A2 50:A2 55:A2 60:A2 65:H2 70:H2 75:H2
+
+GAME Providence Friars@Villanova Wildcats
+H Villanova Wildcats: 29 44
+H Providence Friars: 23 41
+RACE 5:H1 10:A1 15:A1 20:A1 25:H1 30:H2 35:H2 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME UC Santa Barbara Gauchos@Fresno St Bulldogs
+H Fresno St Bulldogs: 37 31
+H UC Santa Barbara Gauchos: 22 34
+RACE 5:H1 10:A1 15:A1 20:A1 25:H1 30:H1 35:H1 40:A2 45:A2 50:H2 55:H2 60:H2 65:H2
+
+GAME Temple Owls@Princeton Tigers
+H Princeton Tigers: 25 42
+H Temple Owls: 30 48
+
+GAME Southern Illinois Salukis@Drake Bulldogs
+H Drake Bulldogs: 37 42
+H Southern Illinois Salukis: 34 36
+
+GAME Marist Red Foxes@Cincinnati Bearcats
+H Cincinnati Bearcats: 28 45
+H Marist Red Foxes: 21 34
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H2 35:H2 40:A2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME Elon Phoenix@Radford Highlanders
+H Radford Highlanders: 29 48
+H Elon Phoenix: 29 44
+
+GAME Longwood Lancers@Georgia Tech Yellow Jackets
+H Georgia Tech Yellow Jackets: 37 47
+H Longwood Lancers: 43 31
+RACE 5:A1 10:A1 15:A1 20:A1 25:H1 30:A1 35:A1 40:A1 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:H2 80:H2
+
+GAME Morgan State Bears@VCU Rams
+H VCU Rams: 50 50
+H Morgan State Bears: 30 41
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2
+
+GAME Bryant Bulldogs@George Mason Patriots
+H George Mason Patriots: 36 41
+H Bryant Bulldogs: 18 45
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME South Florida Bulls@College of Charleston Cougars
+H College of Charleston Cougars: 45 36
+H South Florida Bulls: 44 42
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:A1 40:A1 45:H1 50:A2 55:H2 60:H2 65:H2 70:H2 75:A2 80:A2 85:A2
+
+GAME St. Joseph`s Hawks@Penn State Nittany Lions
+NEUTRAL
+H Penn State Nittany Lions: 32 23
+H St. Joseph`s Hawks: 30 36
+RACE 5:H1 10:H1 15:A1 20:A1 25:H1 30:H1 35:A2 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2
+
+GAME Samford Bulldogs@Chattanooga Mocs
+H Chattanooga Mocs: 34 40
+H Samford Bulldogs: 44 34
+RACE 5:H1 10:H1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A1 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2
+
+GAME Furman Paladins@East Tennessee State Buccaneers
+H East Tennessee State Buccaneers: 43 43
+H Furman Paladins: 45 39
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:A1 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2 80:H2 85:H2
+
+GAME Wright State Raiders@Miami Ohio Redhawks
+H Miami Ohio Redhawks: 28 42
+H Wright State Raiders: 32 29
+
+GAME Central Michigan Chippewas@Arkansas Razorbacks
+H Arkansas Razorbacks: 43 45
+H Central Michigan Chippewas: 29 28
+
+GAME Stonehill Skyhawks@Boston College Eagles
+H Boston College Eagles: 27 30
+H Stonehill Skyhawks: 23 32
+RACE 5:H1 10:A1 15:H1 20:H1 25:H1 30:H2 35:H2 40:H2 45:A2 50:A2 55:A2
+
+GAME Mercer Bears@Tennessee Tech Golden Eagles
+H Tennessee Tech Golden Eagles: 44 51
+H Mercer Bears: 41 45
+RACE 5:H1 10:A1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2
+
+GAME UC San Diego Tritons@San Jose State Spartans
+H San Jose State Spartans: 49 34
+H UC San Diego Tritons: 29 38
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME Central Baptist Mustangs@Oral Roberts Golden Eagles
+H Oral Roberts Golden Eagles: 49 56
+H Central Baptist Mustangs: 26 31
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2 105:H2
+
+GAME Purdue Fort Wayne Mastodons@Wisconsin Badgers
+H Wisconsin Badgers: 35 36
+H Purdue Fort Wayne Mastodons: 19 21
+
+GAME St. Thomas Tommies@Stanford Cardinal
+H Stanford Cardinal: 38 34
+H St. Thomas Tommies: 27 32
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME Chicago State Cougars@Missouri Tigers
+H Missouri Tigers: 35 36
+H Chicago State Cougars: 28 20
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME Houston Christian Huskies@TCU Horned Frogs
+H TCU Horned Frogs: 43 56
+H Houston Christian Huskies: 34 45
+
+GAME Arkansas Little Rock Trojans@Memphis Tigers
+H Memphis Tigers: 57 45
+H Arkansas Little Rock Trojans: 36 31
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H1 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2
+
+GAME Maryland Baltimore@Grand Canyon Antelopes
+H Grand Canyon Antelopes: 51 43
+H Maryland Baltimore: 32 22
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Canisius Golden Griffins@DePaul Blue Demons
+H DePaul Blue Demons: 36 45
+H Canisius Golden Griffins: 20 24
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME Crowley's Ridge Pioneers@Arkansas State Red Wolves
+H Arkansas State Red Wolves: 49 52
+H Crowley's Ridge Pioneers: 26 24
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2
+
+GAME Lehigh Mountain Hawks@Auburn Tigers
+H Auburn Tigers: 43 47
+H Lehigh Mountain Hawks: 27 32
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Creighton Bluejays@Xavier Musketeers
+H Xavier Musketeers: 26 45
+H Creighton Bluejays: 26 39
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:H2 35:H2 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME Oklahoma Sooners@Southern Methodist Mustangs
+H Southern Methodist Mustangs: 28 45
+H Oklahoma Sooners: 26 25
+RACE 5:H1 10:A1 15:H1 20:H1 25:H1 30:H2 35:H2 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME Evansville Purple Aces@Valparaiso Beacons
+H Valparaiso Beacons: 40 42
+H Evansville Purple Aces: 45 30
+RACE 5:H1 10:A1 15:A1 20:A1 25:H1 30:A1 35:H1 40:A1 45:A1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2
+
+GAME Southern Utah Thunderbirds@Utah Utes
+H Utah Utes: 29 39
+H Southern Utah Thunderbirds: 28 30
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H2 35:H2 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2
+
+GAME La Salle Explorers@Brigham Young Cougars
+H Brigham Young Cougars: 42 36
+H La Salle Explorers: 23 26
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2
+
+GAME Harvard Crimson@Saint Mary's Gaels
+H Saint Mary's Gaels: 53 34
+H Harvard Crimson: 35 37
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Washington State Cougars@Eastern Washington Eagles
+NEUTRAL
+H Eastern Washington Eagles: 24 35
+H Washington State Cougars: 31 34
+RACE 5:H1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A2 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2
+
+GAME North Dakota State Bison@Cal St Northridge
+H Cal St Northridge: 55 35
+H North Dakota State Bison: 35 39
+RACE 5:A1 10:A1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H1 55:H1 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
+
+GAME Cal Poly Mustangs@UNLV Runnin Rebels
+H UNLV Runnin Rebels: 41 51
+H Cal Poly Mustangs: 47 42
+
+GAME Pacific Tigers@Sacramento State Hornets
+H Sacramento State Hornets: 26 49
+H Pacific Tigers: 36 47
+
+GAME UC Davis Aggies@Seattle University Redhawks
+H Seattle University Redhawks: 37 48
+H UC Davis Aggies: 42 29
+RACE 5:H1 10:H1 15:H1 20:A1 25:A1 30:A1 35:A1 40:A1 45:A2 50:A2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2
+
+GAME Alabama State Hornets@Hawai'i Rainbow Warriors
+H Hawai'i Rainbow Warriors: 39 40
+H Alabama State Hornets: 28 39
