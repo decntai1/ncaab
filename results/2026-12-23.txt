@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-23 (US Eastern date) from ESPN scoreboard, fetched 2026-12-24 16:51Z
+# NCAAB results 2026-12-23 (US Eastern date) from ESPN scoreboard, fetched 2026-12-24 18:58Z
 
 GAME St. John´s Red Storm@Seton Hall Pirates
 H Seton Hall Pirates: 32 36
