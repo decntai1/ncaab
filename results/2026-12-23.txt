@@ -1,0 +1,46 @@
+# NCAAB results 2026-12-23 (US Eastern date) from ESPN scoreboard, fetched 2026-12-24 16:51Z
+
+GAME St. John´s Red Storm@Seton Hall Pirates
+H Seton Hall Pirates: 32 36
+H St. John´s Red Storm: 47 28
+RACE 5:A1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A1 45:A1 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2
+
+GAME Georgetown Hoyas@Connecticut Huskies
+H Connecticut Huskies: 41 46
+H Georgetown Hoyas: 20 43
+
+GAME NJIT Highlanders@Wagner Seahawks
+H Wagner Seahawks: 40 31
+H NJIT Highlanders: 28 41
+
+GAME Ohio Bobcats@Robert Morris Colonials
+H Robert Morris Colonials: 29 45
+H Ohio Bobcats: 37 55
+RACE 5:A1 10:H1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A2 45:A2 50:A2 55:A2 60:A2 65:A2 70:A2 75:A2 80:A2 85:A2 90:A2
+
+GAME New Mexico Lobos@Boise State Broncos
+NEUTRAL
+H Boise State Broncos: 23 38
+H New Mexico Lobos: 33 40
+
+GAME Marquette Golden Eagles@Butler Bulldogs
+H Butler Bulldogs: 32 45
+H Marquette Golden Eagles: 38 42
+
+GAME Santa Clara Broncos@Oregon State Beavers
+NEUTRAL
+H Oregon State Beavers: 46 39
+H Santa Clara Broncos: 37 63
+
+GAME WVU Tech Golden Bears@Marshall Thundering Herd
+H Marshall Thundering Herd: 54 51
+H WVU Tech Golden Bears: 29 31
+
+GAME SE Louisiana Lions@Dayton Flyers
+H Dayton Flyers: 35 36
+H SE Louisiana Lions: 28 26
+RACE 5:A1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H2 45:H2 50:H2 55:H2 60:H2 65:H2 70:H2
+
+GAME Idaho Vandals@Arizona State Sun Devils
+H Arizona State Sun Devils: 26 46
+H Idaho Vandals: 28 32
