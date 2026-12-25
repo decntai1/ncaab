@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-22 (US Eastern date) from ESPN scoreboard, fetched 2026-12-24 21:16Z
+# NCAAB results 2026-12-22 (US Eastern date) from ESPN scoreboard, fetched 2026-12-25 16:49Z
 
 GAME Louisiana Lafayette Ragin Cajuns@LSU Tigers
 H LSU Tigers: 38 45

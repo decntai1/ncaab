@@ -119,18 +119,18 @@ date,event,away,home,periods,team,abbr,player,pid,starter,dnp,min,pts,reb,oreb,d
 2026-12-23,401928827,Ohio Bobcats,Robert Morris Colonials,2,Robert Morris Colonials,RMU,Lukas Sloane,5459381,0,1,,,,,,,,,,,,,,,,,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Fynn Lastring,5461297,1,0,19,6,5,1,4,0,0,0,0,4,2,6,2,5,0,0,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Tunde Vahlberg Fasasi,5174608,1,0,30,1,3,0,3,1,0,0,0,2,0,6,0,6,1,4,1
-2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Hudson Mayes,5313048,1,0,29,11,9,2,7,0,0,0,2,3,5,8,0,0,1,2,1
-2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Uriah Tenette,5254340,1,0,26,9,4,1,3,3,1,0,2,2,3,8,1,4,2,2,1
-2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Jake Hall,5254338,1,0,37,28,6,0,6,2,1,0,3,2,7,12,4,8,10,11,1
+2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Hudson Mayes,5313048,1,0,29,11,8,1,7,0,1,1,2,3,5,8,0,0,1,2,1
+2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Uriah Tenette,5254340,1,0,26,9,4,2,2,3,1,0,2,2,3,8,1,4,2,2,1
+2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Jake Hall,5254338,1,0,37,28,7,0,7,2,0,0,3,2,7,13,4,8,10,11,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Benjamin Schuch,5461296,0,0,9,0,0,0,0,0,1,0,1,1,0,0,0,0,0,0,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Federico Grani,5461294,0,0,3,0,0,0,0,0,0,1,1,1,0,1,0,0,0,0,1
-2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Rytis Petraitis,5113388,0,0,20,8,9,3,6,1,2,1,2,2,3,7,0,0,2,5,1
+2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Rytis Petraitis,5113388,0,0,20,8,10,4,6,1,2,3,2,2,3,7,0,0,2,5,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Dax Hall,5461293,0,0,23,10,3,0,3,1,0,1,0,2,5,5,0,0,0,0,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Chris Howell,4684163,0,0,4,0,0,0,0,0,0,0,1,1,0,1,0,1,0,0,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Nate Muriithi,5461295,0,1,,,,,,,,,,,,,,,,,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,Imran Suljanovic,5312303,0,1,,,,,,,,,,,,,,,,,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,New Mexico Lobos,UNM,AJ Pierre-Jerome,5461298,0,1,,,,,,,,,,,,,,,,,1
-2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,Boise State Broncos,BOIS,Dovydas Butka,5240935,1,0,28,13,4,1,3,1,1,0,2,2,4,8,0,0,5,9,1
+2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,Boise State Broncos,BOIS,Dovydas Butka,5240935,1,0,28,13,5,1,4,1,1,0,2,2,4,8,0,0,5,9,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,Boise State Broncos,BOIS,Spencer Ahrens,5185444,1,0,37,19,6,1,5,0,1,1,5,3,6,13,3,7,4,4,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,Boise State Broncos,BOIS,Aginaldo Neto,5313902,1,0,10,0,1,0,1,0,0,0,0,1,0,4,0,1,0,0,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,Boise State Broncos,BOIS,Damari Wheeler-Thomas,5107273,1,0,36,8,3,2,1,2,1,0,1,4,1,7,0,5,6,8,1
@@ -138,7 +138,7 @@ date,event,away,home,periods,team,abbr,player,pid,starter,dnp,min,pts,reb,oreb,d
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,Boise State Broncos,BOIS,Kaur Tomann,5460783,0,0,7,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,Boise State Broncos,BOIS,Pearson Carmichael,5117627,0,0,11,3,2,1,1,0,0,0,0,2,1,4,1,4,0,1,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,Boise State Broncos,BOIS,Julian Bowie,5241229,0,0,27,12,5,0,5,1,2,1,1,4,5,10,2,6,0,0,1
-2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,Boise State Broncos,BOIS,Ty Rodgers,5105792,0,0,16,4,2,0,2,3,1,0,2,5,2,6,0,2,0,0,1
+2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,Boise State Broncos,BOIS,Ty Rodgers,5105792,0,0,16,4,3,1,2,3,1,0,2,5,2,6,0,2,0,0,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,Boise State Broncos,BOIS,Jikany Deang,5460784,0,1,,,,,,,,,,,,,,,,,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,Boise State Broncos,BOIS,Bhan Buom,5313903,0,1,,,,,,,,,,,,,,,,,1
 2026-12-23,401929173,New Mexico Lobos,Boise State Broncos,2,Boise State Broncos,BOIS,Jerquarius Stanback,5242812,0,1,,,,,,,,,,,,,,,,,1
