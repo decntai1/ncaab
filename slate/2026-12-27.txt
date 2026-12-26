@@ -1,0 +1,9 @@
+# NCAAB slate 2026-12-27 (US Eastern date) from ESPN scoreboard, fetched 2026-12-26 15:52Z
+
+GAME Cleary University Cougars@Duquesne Dukes
+
+GAME Missouri Baptist Spartans@Saint Louis Billikens
+
+GAME Our Lady of the Lake Saints@Sam Houston State Bearkats
+
+GAME McDaniel Green Terror@George Mason Patriots
