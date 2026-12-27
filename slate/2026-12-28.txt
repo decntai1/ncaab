@@ -1,0 +1,73 @@
+# NCAAB slate 2026-12-28 (US Eastern date) from ESPN scoreboard, fetched 2026-12-27 16:35Z
+
+GAME Cairn Highlanders@Drexel Dragons
+
+GAME Manhattanville Valiants@Fairleigh Dickinson Knights
+
+GAME St. Thomas (FL) Bobcats@Florida Atlantic Owls
+
+GAME Truett McConnell Bears@NC Central Eagles
+
+GAME Virginia Lynchburg Dragons@SC Upstate Spartans
+
+GAME Florida Tech Panthers@Florida Gulf Coast Eagles
+
+GAME Fort Lauderdale Eagles@Jacksonville Dolphins
+
+GAME Roberts Wesleyan Redhawks@St Bonaventure Bonnies
+
+GAME College of Biblical Studies Ambassadors@Grambling St Tigers
+
+GAME Southern New Orleans Knights@Southern University Jaguars
+
+GAME Morris Hornets@Winthrop Eagles
+
+GAME Columbia (SC) Fighting Koalas@North Carolina Wilmington Seahawks
+
+GAME Lynchburg Hornets@Longwood Lancers
+
+GAME Evergreen State Geoducks@Portland Pilots
+
+GAME Charleston Southern Buccaneers@Old Dominion Monarchs
+
+GAME Johns Hopkins Blue Jays@Towson Tigers
+
+GAME Jackson State Tigers@Ole Miss Rebels
+
+GAME Gardner-Webb Runnin´Bulldogs@Kentucky Wildcats
+
+GAME Mobile Rams@South Alabama Jaguars
+
+GAME Notre Dame (MD) Gators@James Madison Dukes
+
+GAME Columbia International Rams@Presbyterian Blue Hose
+
+GAME Pfeiffer Falcons@High Point Panthers
+
+GAME Mississippi Valley Devils@Texas Tech Red Raiders
+
+GAME Bethel (TN) Wildcats@Western Kentucky Hilltoppers
+
+GAME Stetson Hatters@Central Arkansas Bears
+
+GAME Campbell Fighting Camels@Mississippi State Bulldogs
+
+GAME Washington State Cougars@LSU Tigers
+
+GAME Benedictine Mesa Redhawks@Northern Arizona Lumberjacks
+
+GAME Brescia Bearcats@Southern Indiana Screaming Eagles
+
+GAME West Florida Argonauts@Tarleton State Texans
+
+GAME UT Southern Firehawks@Austin Peay Governors
+
+GAME Louisiana–Monroe Warhawks@Oklahoma Sooners
+
+GAME Incarnate Word Cardinals@Arizona Wildcats
+
+GAME Northwest Indian RedHawks@Idaho State Bengals
+
+GAME Pacific Union Pioneers@UC Davis Aggies
+
+GAME Cornell Big Red@Washington Huskies
