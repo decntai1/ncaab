@@ -1,4 +1,4 @@
-# NCAAB slate 2026-12-27 (US Eastern date) from ESPN scoreboard, fetched 2026-12-27 16:35Z
+# NCAAB slate 2026-12-27 (US Eastern date) from ESPN scoreboard, fetched 2026-12-27 18:08Z
 
 GAME Cleary University Cougars@Duquesne Dukes
 
