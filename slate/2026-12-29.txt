@@ -1,4 +1,4 @@
-# NCAAB slate 2026-12-29 (US Eastern date) from ESPN scoreboard, fetched 2026-12-28 20:17Z
+# NCAAB slate 2026-12-29 (US Eastern date) from ESPN scoreboard, fetched 2026-12-28 22:43Z
 
 GAME Virginia Cavaliers@Clemson Tigers
 
@@ -153,5 +153,3 @@ GAME South Dakota State Jackrabbits@Nevada Wolf Pack
 GAME Air Force Falcons@Utah Utes
 
 GAME Samford Bulldogs@Alabama Crimson Tide
-
-GAME Akron Zips@Massachusetts Minutemen
