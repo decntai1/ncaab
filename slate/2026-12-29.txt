@@ -1,0 +1,157 @@
+# NCAAB slate 2026-12-29 (US Eastern date) from ESPN scoreboard, fetched 2026-12-28 20:17Z
+
+GAME Virginia Cavaliers@Clemson Tigers
+
+GAME Texas A&M-Corpus Christi Islanders@Houston Cougars
+
+GAME Emerson Lions@UMass Lowell River Hawks
+
+GAME Spartanburg Methodist Pioneers@North Carolina Asheville Bulldogs
+
+GAME Georgian Court Lions@Delaware Fightin`Blue Hens
+
+GAME Saint Elizabeth Eagles@NJIT Highlanders
+
+GAME Harvard Crimson@Bryant Bulldogs
+
+GAME Stonehill Skyhawks@Dartmouth Big Green
+
+GAME Houston Christian Huskies@Oklahoma State Cowboys
+
+GAME Bryant & Stratton (OH) Bobcats@Ohio Bobcats
+
+GAME Michigan Dearborn Wolves@Central Michigan Chippewas
+
+GAME Texas A&M-San Antonio Jaguars@Texas Southern Tigers
+
+GAME Bethune-Cookman Wildcats@Cincinnati Bearcats
+
+GAME Liu Sharks@Florida Gators
+
+GAME Delaware State Hornets@Rutgers Scarlet Knights
+
+GAME South Carolina State Bulldogs@South Carolina Gamecocks
+
+GAME Coppin State Eagles@Maryland Baltimore
+
+GAME Syracuse Orange@Florida State Seminoles
+
+GAME Maine Black Bears@Brown Bears
+
+GAME Marywood Pacers@Binghamton Bearcats
+
+GAME Aquinas Saints@Bowling Green Falcons
+
+GAME College of Biblical Studies Ambassadors@Nicholls State Colonels
+
+GAME Columbia Lions@Albany Great Danes
+
+GAME Radford Highlanders@Maryland Terrapins
+
+GAME Seattle University Redhawks@Illinois Fighting Illini
+
+GAME Norfolk State Spartans@Tennessee Volunteers
+
+GAME Union Commonwealth (KY) Bulldogs@Miami Ohio Redhawks
+
+GAME Fairleigh Dickinson Knights@Villanova Wildcats
+
+GAME Molloy Lions@Hofstra Pride
+
+GAME Elms Blazers@Central Connecticut Blue Devils
+
+GAME Westminster (UT) Griffins@UNLV Runnin Rebels
+
+GAME Quinnipiac Bobcats@Rider Broncs
+
+GAME Siena Saints@Fairfield Stags
+
+GAME Northern Iowa Panthers@Belmont Bruins
+
+GAME Drake Bulldogs@Indiana State Sycamores
+
+GAME Iona Gaels@Merrimack Warriors
+
+GAME Marist Red Foxes@Mount St. Mary`s Mountaineers
+
+GAME Western New England Golden Bears@Vermont Catamounts
+
+GAME SUNY ESF Mighty Oaks@Le Moyne Dolphins
+
+GAME East West Phantoms@Ball State Cardinals
+
+GAME Mississippi Valley Devils@Baylor Bears
+
+GAME North Florida Ospreys@Georgia Bulldogs
+
+GAME Northwestern State Demons@SFA Lumberjacks
+
+GAME Lincoln (CA) Oaklanders@San Jose State Spartans
+
+GAME Texas A&M–Commerce Lions@UT Austin Longhorns
+
+GAME Penn Quakers@Michigan State Spartans
+
+GAME Alcorn State Braves@Vanderbilt Commodores
+
+GAME New Orleans Privateers@Kansas Jayhawks
+
+GAME North Carolina State Wolfpack@Miami-Florida Hurricanes
+
+GAME Prairie View A&M Panthers@Texas A&M Aggies
+
+GAME UT Rio Grande Valley Vaqueros@Arkansas Razorbacks
+
+GAME Illinois Chicago Flames@Murray State Racers
+
+GAME Illinois State Redbirds@Evansville Purple Aces
+
+GAME Chicago State Cougars@Northwestern Wildcats
+
+GAME Oral Roberts Golden Eagles@TCU Horned Frogs
+
+GAME Dominican (CA) Penguins@Santa Clara Broncos
+
+GAME UTSA Roadrunners@Minnesota Golden Gophers
+
+GAME Justice Lions@Grand Canyon Antelopes
+
+GAME Nebraska-Omaha Mavericks@Kansas State Wildcats
+
+GAME New Hampshire Wildcats@Iowa State Cyclones
+
+GAME Denver Pioneers@Colorado Buffaloes
+
+GAME Morgan State Bears@Auburn Tigers
+
+GAME South Dakota Coyotes@Iowa Hawkeyes
+
+GAME Pacific Tigers@Utah State Aggies
+
+GAME Northern New Mexico Eagles@New Mexico Lobos
+
+GAME New Mexico Highlands Cowboys@UTEP Miners
+
+GAME Fresno St Bulldogs@UC Irvine Anteaters
+
+GAME Lamar Cardinals@Boise State Broncos
+
+GAME Valparaiso Beacons@Bradley Braves
+
+GAME Southern Illinois Salukis@Arizona State Sun Devils
+
+GAME San Diego State Aztecs@UCLA Bruins
+
+GAME Yale Bulldogs@San Francisco Dons
+
+GAME Pepperdine Waves@Loyola Marymount Lions
+
+GAME Princeton Tigers@Saint Mary's Gaels
+
+GAME South Dakota State Jackrabbits@Nevada Wolf Pack
+
+GAME Air Force Falcons@Utah Utes
+
+GAME Samford Bulldogs@Alabama Crimson Tide
+
+GAME Akron Zips@Massachusetts Minutemen

@@ -1,0 +1,19 @@
+# NCAAB results 2026-12-27 (US Eastern date) from ESPN scoreboard, fetched 2026-12-28 20:17Z
+
+GAME Cleary University Cougars@Duquesne Dukes
+H Duquesne Dukes: 47 53
+H Cleary University Cougars: 43 34
+RACE 5:H1 10:A1 15:A1 20:A1 25:A1 30:A1 35:A1 40:A1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2 95:H2 100:H2
+
+GAME Missouri Baptist Spartans@Saint Louis Billikens
+H Saint Louis Billikens: 46 58
+H Missouri Baptist Spartans: 31 31
+
+GAME Our Lady of the Lake Saints@Sam Houston State Bearkats
+H Sam Houston State Bearkats: 51 43
+H Our Lady of the Lake Saints: 37 33
+
+GAME McDaniel Green Terror@George Mason Patriots
+H George Mason Patriots: 45 48
+H McDaniel Green Terror: 18 15
+RACE 5:H1 10:H1 15:H1 20:H1 25:H1 30:H1 35:H1 40:H1 45:H1 50:H2 55:H2 60:H2 65:H2 70:H2 75:H2 80:H2 85:H2 90:H2
