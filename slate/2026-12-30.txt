@@ -1,0 +1,103 @@
+# NCAAB slate 2026-12-30 (US Eastern date) from ESPN scoreboard, fetched 2026-12-29 17:30Z
+
+GAME Toledo Rockets@Michigan Wolverines
+
+GAME Chattanooga Mocs@Western Carolina Catamounts
+
+GAME New Haven Chargers@Nebraska Cornhuskers
+
+GAME Culver Stockton Wildcats@Western Illinois Leathernecks
+
+GAME Temple Owls@Rice Owls
+
+GAME Army Black Knights@Holy Cross Crusaders
+
+GAME Boston University Terriers@Loyola Maryland Greyhounds
+
+GAME Stanford Cardinal@Notre Dame Fighting Irish
+
+GAME Oregon Ducks@Ohio State Buckeyes
+
+GAME Lafayette College Leopards@Navy Midshipmen
+
+GAME Seton Hall Pirates@DePaul Blue Demons
+
+GAME California Golden Bears@North Carolina Tar Heels
+
+GAME American Eagles@Lehigh Mountain Hawks
+
+GAME St. John´s Red Storm@Providence Friars
+
+GAME USC Trojans@Purdue Boilermakers
+
+GAME Northern Illinois Huskies@Youngstown State Penguins
+
+GAME Tennessee Tech Golden Eagles@Wofford Terriers
+
+GAME Furman Paladins@VMI Keydets
+
+GAME East Tennessee State Buccaneers@Mercer Bears
+
+GAME Akron Zips@Massachusetts Minutemen
+
+GAME Thomas Night Hawks@Florida A&M Rattlers
+
+GAME Saint Louis Billikens@Fordham Rams
+
+GAME Richmond Spiders@George Mason Patriots
+
+GAME Rhode Island Rams@St. Joseph`s Hawks
+
+GAME La Salle Explorers@Dayton Flyers
+
+GAME Davidson Wildcats@Duquesne Dukes
+
+GAME Talladega Tornadoes@Alabama State Hornets
+
+GAME Colgate Raiders@Bucknell Bison
+
+GAME Robert Morris Colonials@Purdue Fort Wayne Mastodons
+
+GAME Wright State Raiders@Cleveland State Vikings
+
+GAME IUPUI Jaguars@Northern Kentucky Norse
+
+GAME Wisconsin Milwaukee Panthers@Detroit Mercy Titans
+
+GAME Wisconsin Green Bay Phoenix@Oakland Golden Grizzlies
+
+GAME Citadel Bulldogs@North Carolina Greensboro Spartans
+
+GAME Duke Blue Devils@Georgia Tech Yellow Jackets
+
+GAME Tulane Green Waves@UAB Blazers
+
+GAME Covenant Fighting Scots@Samford Bulldogs
+
+GAME South Florida Bulls@Tulsa Golden Hurricane
+
+GAME VCU Rams@St Bonaventure Bonnies
+
+GAME George Washington Revolutionaries@Chicago Ramblers
+
+GAME William Carey Crusaders@Alabama A&M Bulldogs
+
+GAME Stetson Hatters@Arkansas Little Rock Trojans
+
+GAME Colorado State Rams@Wisconsin Badgers
+
+GAME Xavier Musketeers@Georgetown Hoyas
+
+GAME Louisville Cardinals@Virginia Tech Hokies
+
+GAME Lincoln (MO) Blue Tigers@Kansas City Roos
+
+GAME Minnesota Morris Cougars@North Dakota Fighting Hawks
+
+GAME Morehead St Eagles@UT Martin Skyhawks
+
+GAME Lindenwood Lions@SIU Edwardsville Cougars
+
+GAME East Carolina Pirates@Memphis Tigers
+
+GAME Western Oregon Wolves@Oregon State Beavers
