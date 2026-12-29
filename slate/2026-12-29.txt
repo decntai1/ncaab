@@ -1,6 +1,4 @@
-# NCAAB slate 2026-12-29 (US Eastern date) from ESPN scoreboard, fetched 2026-12-29 17:30Z
-
-GAME Virginia Cavaliers@Clemson Tigers
+# NCAAB slate 2026-12-29 (US Eastern date) from ESPN scoreboard, fetched 2026-12-29 20:10Z
 
 GAME Texas A&M-Corpus Christi Islanders@Houston Cougars
 
@@ -17,6 +15,8 @@ GAME Harvard Crimson@Bryant Bulldogs
 GAME Stonehill Skyhawks@Dartmouth Big Green
 
 GAME Houston Christian Huskies@Oklahoma State Cowboys
+
+GAME Virginia Cavaliers@Clemson Tigers
 
 GAME Bryant & Stratton (OH) Bobcats@Ohio Bobcats
 
