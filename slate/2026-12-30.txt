@@ -1,10 +1,8 @@
-# NCAAB slate 2026-12-30 (US Eastern date) from ESPN scoreboard, fetched 2026-12-30 17:17Z
-
-GAME Toledo Rockets@Michigan Wolverines
-
-GAME Chattanooga Mocs@Western Carolina Catamounts
+# NCAAB slate 2026-12-30 (US Eastern date) from ESPN scoreboard, fetched 2026-12-30 19:44Z
 
 GAME New Haven Chargers@Nebraska Cornhuskers
+
+GAME Chattanooga Mocs@Western Carolina Catamounts
 
 GAME Culver Stockton Wildcats@Western Illinois Leathernecks
 
@@ -15,6 +13,8 @@ GAME Army Black Knights@Holy Cross Crusaders
 GAME Boston University Terriers@Loyola Maryland Greyhounds
 
 GAME Stanford Cardinal@Notre Dame Fighting Irish
+
+GAME Toledo Rockets@Michigan Wolverines
 
 GAME Oregon Ducks@Ohio State Buckeyes
 

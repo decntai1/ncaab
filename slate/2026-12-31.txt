@@ -1,4 +1,4 @@
-# NCAAB slate 2026-12-31 (US Eastern date) from ESPN scoreboard, fetched 2026-12-30 17:17Z
+# NCAAB slate 2026-12-31 (US Eastern date) from ESPN scoreboard, fetched 2026-12-30 19:44Z
 
 GAME Bowie State Bulldogs@Howard Bison
 
