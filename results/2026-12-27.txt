@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-27 (US Eastern date) from ESPN scoreboard, fetched 2026-12-30 19:43Z
+# NCAAB results 2026-12-27 (US Eastern date) from ESPN scoreboard, fetched 2026-12-30 22:02Z
 
 GAME Cleary University Cougars@Duquesne Dukes
 H Duquesne Dukes: 47 53
