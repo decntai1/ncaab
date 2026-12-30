@@ -1,0 +1,95 @@
+# NCAAB slate 2026-12-31 (US Eastern date) from ESPN scoreboard, fetched 2026-12-30 17:17Z
+
+GAME Bowie State Bulldogs@Howard Bison
+
+GAME Regent Regent Royals@Hampton Pirates
+
+GAME Sarah Lawrence Gryphons@Columbia Lions
+
+GAME Southern Miss Golden Eagles@Georgia State Panthers
+
+GAME Troy Trojans@Appalachian State Mountaineers
+
+GAME Monmouth Hawks@Stony Brook Seawolves
+
+GAME Park University Gilbert Buccaneers@Nebraska-Omaha Mavericks
+
+GAME Concordia (NE) Clippers@North Dakota State Bison
+
+GAME North Alabama Lions@Bellarmine Knights
+
+GAME Austin Peay Governors@Queens Royals
+
+GAME Florida Gulf Coast Eagles@Central Arkansas Bears
+
+GAME Louisiana–Monroe Warhawks@Old Dominion Monarchs
+
+GAME Arkansas State Red Wolves@James Madison Dukes
+
+GAME Campbell Fighting Camels@North Carolina Wilmington Seahawks
+
+GAME North Carolina A&T Aggies@Elon Phoenix
+
+GAME Drexel Dragons@William & Mary Tribe
+
+GAME Jacksonville Dolphins@Texas Arlington Mavericks
+
+GAME West Georgia Wolves@Lipscomb Bisons
+
+GAME Louisiana Lafayette Ragin Cajuns@Georgia Southern Eagles
+
+GAME Louisiana Tech Bulldogs@C. Carolina Chanticleers
+
+GAME Missouri State Bears@Sam Houston State Bearkats
+
+GAME Eastern Kentucky Colonels@West Florida Argonauts
+
+GAME North Florida Ospreys@Abilene Christian Wildcats
+
+GAME Cal St Northridge@Sacramento State Hornets
+
+GAME Cal State Bakersfield@Utah Valley State Wolverines
+
+GAME Northern Arizona Lumberjacks@Weber State Wildcats
+
+GAME Portland State Vikings@Montana State Bobcats
+
+GAME South Alabama Jaguars@Marshall Thundering Herd
+
+GAME FIU Panthers@New Mexico State Aggies
+
+GAME Northeastern Huskies@College of Charleston Cougars
+
+GAME Southeast Missouri State Redhawks@Eastern Illinois Panthers
+
+GAME Life Pacific Warriors@San Diego State Aztecs
+
+GAME Marquette Golden Eagles@Creighton Bluejays
+
+GAME UC San Diego Tritons@Cal State Fullerton Titans
+
+GAME Cal Poly Mustangs@UC Riverside Highlanders
+
+GAME Southern Utah Thunderbirds@Eastern Washington Eagles
+
+GAME Middle Tennessee Blue Raiders@Jacksonville State Gamecocks
+
+GAME NC Charlotte 49ers@Florida Atlantic Owls
+
+GAME UC Irvine Anteaters@Long Beach State Beach
+
+GAME Northern Colorado Bears@Montana Grizzlies
+
+GAME Western Kentucky Hilltoppers@Kennesaw State Owls
+
+GAME Connecticut Huskies@Butler Bulldogs
+
+GAME North Texas Mean Green@Wichita State Shockers
+
+GAME Cornell Big Red@Gonzaga Bulldogs
+
+GAME Tennessee State Tigers@Southern Indiana Screaming Eagles
+
+GAME UC Santa Barbara Gauchos@California Baptist Lancers
+
+GAME Utah Tech Trailblazers@Idaho Vandals
