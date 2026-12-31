@@ -1,10 +1,8 @@
-# NCAAB slate 2026-12-31 (US Eastern date) from ESPN scoreboard, fetched 2026-12-31 17:30Z
+# NCAAB slate 2026-12-31 (US Eastern date) from ESPN scoreboard, fetched 2026-12-31 20:00Z
 
 GAME Bowie State Bulldogs@Howard Bison
 
 GAME Regent Regent Royals@Hampton Pirates
-
-GAME Sarah Lawrence Gryphons@Columbia Lions
 
 GAME Southern Miss Golden Eagles@Georgia State Panthers
 
@@ -31,6 +29,8 @@ GAME Campbell Fighting Camels@North Carolina Wilmington Seahawks
 GAME North Carolina A&T Aggies@Elon Phoenix
 
 GAME Drexel Dragons@William & Mary Tribe
+
+GAME Sarah Lawrence Gryphons@Columbia Lions
 
 GAME Jacksonville Dolphins@Texas Arlington Mavericks
 
