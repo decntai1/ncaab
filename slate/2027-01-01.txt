@@ -1,0 +1,27 @@
+# NCAAB slate 2027-01-01 (US Eastern date) from ESPN scoreboard, fetched 2026-12-31 17:30Z
+
+GAME Saint Peter's Peacocks@Quinnipiac Bobcats
+
+GAME Niagara Purple Eagles@Sacred Heart Pioneers
+
+GAME Merrimack Warriors@Manhattan Jaspers
+
+GAME North Carolina Asheville Bulldogs@SC Upstate Spartans
+
+GAME Gardner-Webb Runnin´Bulldogs@Winthrop Eagles
+
+GAME Canisius Golden Griffins@Marist Red Foxes
+
+GAME Iona Gaels@Siena Saints
+
+GAME Westminster (UT) Griffins@Utah State Aggies
+
+GAME Presbyterian Blue Hose@Radford Highlanders
+
+GAME Drake Bulldogs@Murray State Racers
+
+GAME Charleston Southern Buccaneers@Longwood Lancers
+
+GAME Illinois Chicago Flames@Belmont Bruins
+
+GAME Fairfield Stags@Rider Broncs
