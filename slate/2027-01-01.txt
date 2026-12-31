@@ -1,4 +1,4 @@
-# NCAAB slate 2027-01-01 (US Eastern date) from ESPN scoreboard, fetched 2026-12-31 20:00Z
+# NCAAB slate 2027-01-01 (US Eastern date) from ESPN scoreboard, fetched 2026-12-31 21:52Z
 
 GAME Saint Peter's Peacocks@Quinnipiac Bobcats
 

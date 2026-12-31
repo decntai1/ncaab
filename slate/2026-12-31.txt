@@ -1,8 +1,36 @@
-# NCAAB slate 2026-12-31 (US Eastern date) from ESPN scoreboard, fetched 2026-12-31 20:00Z
+# NCAAB slate 2026-12-31 (US Eastern date) from ESPN scoreboard, fetched 2026-12-31 21:52Z
+
+GAME Jacksonville Dolphins@Texas Arlington Mavericks
+
+GAME West Georgia Wolves@Lipscomb Bisons
+
+GAME Louisiana Lafayette Ragin Cajuns@Georgia Southern Eagles
+
+GAME Louisiana Tech Bulldogs@C. Carolina Chanticleers
+
+GAME Missouri State Bears@Sam Houston State Bearkats
+
+GAME North Florida Ospreys@Abilene Christian Wildcats
+
+GAME Cal St Northridge@Sacramento State Hornets
+
+GAME Cal State Bakersfield@Utah Valley State Wolverines
+
+GAME Northern Arizona Lumberjacks@Weber State Wildcats
+
+GAME Portland State Vikings@Montana State Bobcats
+
+GAME South Alabama Jaguars@Marshall Thundering Herd
+
+GAME FIU Panthers@New Mexico State Aggies
+
+GAME Northeastern Huskies@College of Charleston Cougars
 
 GAME Bowie State Bulldogs@Howard Bison
 
 GAME Regent Regent Royals@Hampton Pirates
+
+GAME Sarah Lawrence Gryphons@Columbia Lions
 
 GAME Southern Miss Golden Eagles@Georgia State Panthers
 
@@ -30,39 +58,11 @@ GAME North Carolina A&T Aggies@Elon Phoenix
 
 GAME Drexel Dragons@William & Mary Tribe
 
-GAME Sarah Lawrence Gryphons@Columbia Lions
-
-GAME Jacksonville Dolphins@Texas Arlington Mavericks
-
-GAME West Georgia Wolves@Lipscomb Bisons
-
-GAME Louisiana Lafayette Ragin Cajuns@Georgia Southern Eagles
-
-GAME Louisiana Tech Bulldogs@C. Carolina Chanticleers
-
-GAME Missouri State Bears@Sam Houston State Bearkats
-
-GAME Eastern Kentucky Colonels@West Florida Argonauts
-
-GAME North Florida Ospreys@Abilene Christian Wildcats
-
-GAME Cal St Northridge@Sacramento State Hornets
-
-GAME Cal State Bakersfield@Utah Valley State Wolverines
-
-GAME Northern Arizona Lumberjacks@Weber State Wildcats
-
-GAME Portland State Vikings@Montana State Bobcats
-
-GAME South Alabama Jaguars@Marshall Thundering Herd
-
-GAME FIU Panthers@New Mexico State Aggies
-
-GAME Northeastern Huskies@College of Charleston Cougars
-
 GAME Southeast Missouri State Redhawks@Eastern Illinois Panthers
 
 GAME Life Pacific Warriors@San Diego State Aztecs
+
+GAME Eastern Kentucky Colonels@West Florida Argonauts
 
 GAME Marquette Golden Eagles@Creighton Bluejays
 
