@@ -1,4 +1,4 @@
-# NCAAB slate 2027-01-02 (US Eastern date) from ESPN scoreboard, fetched 2027-01-01 20:05Z
+# NCAAB slate 2027-01-02 (US Eastern date) from ESPN scoreboard, fetched 2027-01-01 22:15Z
 
 GAME Arizona Wildcats@Iowa State Cyclones
 

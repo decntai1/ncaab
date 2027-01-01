@@ -1,4 +1,14 @@
-# NCAAB slate 2027-01-01 (US Eastern date) from ESPN scoreboard, fetched 2027-01-01 20:05Z
+# NCAAB slate 2027-01-01 (US Eastern date) from ESPN scoreboard, fetched 2027-01-01 22:15Z
+
+GAME Westminster (UT) Griffins@Utah State Aggies
+
+GAME Presbyterian Blue Hose@Radford Highlanders
+
+GAME Drake Bulldogs@Murray State Racers
+
+GAME Charleston Southern Buccaneers@Longwood Lancers
+
+GAME Illinois Chicago Flames@Belmont Bruins
 
 GAME Saint Peter's Peacocks@Quinnipiac Bobcats
 
@@ -13,15 +23,5 @@ GAME Gardner-Webb Runnin´Bulldogs@Winthrop Eagles
 GAME Canisius Golden Griffins@Marist Red Foxes
 
 GAME Iona Gaels@Siena Saints
-
-GAME Westminster (UT) Griffins@Utah State Aggies
-
-GAME Presbyterian Blue Hose@Radford Highlanders
-
-GAME Drake Bulldogs@Murray State Racers
-
-GAME Charleston Southern Buccaneers@Longwood Lancers
-
-GAME Illinois Chicago Flames@Belmont Bruins
 
 GAME Fairfield Stags@Rider Broncs

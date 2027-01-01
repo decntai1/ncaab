@@ -1,4 +1,4 @@
-# NCAAB results 2026-12-30 (US Eastern date) from ESPN scoreboard, fetched 2027-01-01 20:04Z
+# NCAAB results 2026-12-30 (US Eastern date) from ESPN scoreboard, fetched 2027-01-01 22:14Z
 
 GAME Duke Blue Devils@Georgia Tech Yellow Jackets
 H Georgia Tech Yellow Jackets: 30 30
