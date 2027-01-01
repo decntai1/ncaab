@@ -1,0 +1,289 @@
+# NCAAB slate 2027-01-02 (US Eastern date) from ESPN scoreboard, fetched 2027-01-01 17:43Z
+
+GAME Arizona Wildcats@Iowa State Cyclones
+
+GAME Texas Tech Red Raiders@Cincinnati Bearcats
+
+GAME Kansas State Wildcats@Baylor Bears
+
+GAME Rutgers Scarlet Knights@Purdue Boilermakers
+
+GAME Ohio State Buckeyes@Iowa Hawkeyes
+
+GAME Seton Hall Pirates@Xavier Musketeers
+
+GAME Georgia Tech Yellow Jackets@Syracuse Orange
+
+GAME New Hampshire Wildcats@UMass Lowell River Hawks
+
+GAME Towson Tigers@Campbell Fighting Camels
+
+GAME Duquesne Dukes@VCU Rams
+
+GAME Georgia Bulldogs@Ole Miss Rebels
+
+GAME Colgate Raiders@Lafayette College Leopards
+
+GAME Mercyhurst Lakers@New Haven Chargers
+
+GAME Clemson Tigers@North Carolina State Wolfpack
+
+GAME NJIT Highlanders@Maryland Baltimore
+
+GAME Louisiana Lafayette Ragin Cajuns@Georgia State Panthers
+
+GAME Louisiana–Monroe Warhawks@C. Carolina Chanticleers
+
+GAME South Alabama Jaguars@Appalachian State Mountaineers
+
+GAME VMI Keydets@Western Carolina Catamounts
+
+GAME Chattanooga Mocs@Citadel Bulldogs
+
+GAME West Virginia Mountaineers@Kansas Jayhawks
+
+GAME USC Trojans@Indiana Hoosiers
+
+GAME Miami-Florida Hurricanes@Pittsburgh Panthers
+
+GAME UTSA Roadrunners@Temple Owls
+
+GAME East Carolina Pirates@UAB Blazers
+
+GAME NC Central Eagles@Norfolk State Spartans
+
+GAME Boston University Terriers@Lehigh Mountain Hawks
+
+GAME Evansville Purple Aces@Northern Iowa Panthers
+
+GAME Texas Arlington Mavericks@Stetson Hatters
+
+GAME Eastern Kentucky Colonels@Queens Royals
+
+GAME Oregon Ducks@Penn State Nittany Lions
+
+GAME Washington Huskies@Michigan Wolverines
+
+GAME Holy Cross Crusaders@American Eagles
+
+GAME Bucknell Bison@Navy Midshipmen
+
+GAME Providence Friars@DePaul Blue Demons
+
+GAME Wagner Seahawks@Stonehill Skyhawks
+
+GAME Le Moyne Dolphins@Liu Sharks
+
+GAME Central Connecticut Blue Devils@Chicago State Cougars
+
+GAME Austin Peay Governors@West Florida Argonauts
+
+GAME West Georgia Wolves@Bellarmine Knights
+
+GAME Vermont Catamounts@Binghamton Bearcats
+
+GAME Louisiana Tech Bulldogs@Old Dominion Monarchs
+
+GAME Troy Trojans@James Madison Dukes
+
+GAME Wofford Terriers@North Carolina Greensboro Spartans
+
+GAME Ohio Bobcats@Bowling Green Falcons
+
+GAME Western Michigan Broncos@Akron Zips
+
+GAME Eastern Michigan Eagles@Miami Ohio Redhawks
+
+GAME Buffalo Bulls@Kent State Golden Flashes
+
+GAME Ball State Cardinals@Massachusetts Minutemen
+
+GAME Middle Tennessee Blue Raiders@Kennesaw State Owls
+
+GAME Elon Phoenix@William & Mary Tribe
+
+GAME Drexel Dragons@Hampton Pirates
+
+GAME Stony Brook Seawolves@Hofstra Pride
+
+GAME California Golden Bears@Duke Blue Devils
+
+GAME Dayton Flyers@Davidson Wildcats
+
+GAME Mississippi Valley Devils@Alabama State Hornets
+
+GAME Southern Illinois Salukis@Valparaiso Beacons
+
+GAME Spurgeon Knights@Kansas City Roos
+
+GAME St. Olaf Oles@St. Thomas Tommies
+
+GAME Southern Miss Golden Eagles@Georgia Southern Eagles
+
+GAME Toledo Rockets@Central Michigan Chippewas
+
+GAME South Carolina Gamecocks@LSU Tigers
+
+GAME Bethune-Cookman Wildcats@Florida A&M Rattlers
+
+GAME Asbury Eagles@Morehead St Eagles
+
+GAME Virginia Tech Hokies@Wake Forest Deacons
+
+GAME FIU Panthers@Sam Houston State Bearkats
+
+GAME Michigan State Spartans@Nebraska Cornhuskers
+
+GAME Kentucky Wildcats@Oklahoma Sooners
+
+GAME St Bonaventure Bonnies@Saint Louis Billikens
+
+GAME St. Joseph`s Hawks@George Washington Revolutionaries
+
+GAME Fordham Rams@La Salle Explorers
+
+GAME Maryland Eastern Shore Hawks@Morgan State Bears
+
+GAME Utah Utes@Central Florida Knights
+
+GAME Jackson State Tigers@Alcorn State Braves
+
+GAME North Carolina Tar Heels@Boston College Eagles
+
+GAME Cal St Northridge@Utah Valley State Wolverines
+
+GAME UC Santa Barbara Gauchos@UC Riverside Highlanders
+
+GAME Portland State Vikings@Montana Grizzlies
+
+GAME Maine Black Bears@Bryant Bulldogs
+
+GAME Arkansas State Red Wolves@Marshall Thundering Herd
+
+GAME Tennessee Tech Golden Eagles@Furman Paladins
+
+GAME Missouri State Bears@New Mexico State Aggies
+
+GAME North Carolina A&T Aggies@College of Charleston Cougars
+
+GAME Missouri Tigers@Arkansas Razorbacks
+
+GAME George Mason Patriots@Rhode Island Rams
+
+GAME South Carolina State Bulldogs@Howard Bison
+
+GAME New Orleans Privateers@Northwestern State Demons
+
+GAME Incarnate Word Cardinals@Houston Christian Huskies
+
+GAME Southern Indiana Screaming Eagles@Southeast Missouri State Redhawks
+
+GAME SIU Edwardsville Cougars@Western Illinois Leathernecks
+
+GAME UT Martin Skyhawks@Lindenwood Lions
+
+GAME Tennessee State Tigers@Eastern Illinois Panthers
+
+GAME Ozark Christian Ambassadors@South Dakota Coyotes
+
+GAME Southern University Jaguars@Texas Southern Tigers
+
+GAME Arkansas-Pine Bluff Golden Lions@Alabama A&M Bulldogs
+
+GAME Delaware State Hornets@Coppin State Eagles
+
+GAME Indiana State Sycamores@Illinois State Redbirds
+
+GAME North Florida Ospreys@Tarleton State Texans
+
+GAME Army Black Knights@Loyola Maryland Greyhounds
+
+GAME North Alabama Lions@Lipscomb Bisons
+
+GAME Southern Utah Thunderbirds@Idaho Vandals
+
+GAME Utah Tech Trailblazers@Eastern Washington Eagles
+
+GAME East Tennessee State Buccaneers@Samford Bulldogs
+
+GAME Hawai'i Rainbow Warriors@San Jose State Spartans
+
+GAME Western Kentucky Hilltoppers@Jacksonville State Gamecocks
+
+GAME Dakota Wesleyan Tigers@South Dakota State Jackrabbits
+
+GAME Grambling St Tigers@Prairie View A&M Panthers
+
+GAME Texas A&M-Corpus Christi Islanders@UT Rio Grande Valley Vaqueros
+
+GAME SE Louisiana Lions@SFA Lumberjacks
+
+GAME Florida Gators@UT Austin Longhorns
+
+GAME Southern Methodist Mustangs@Virginia Cavaliers
+
+GAME UCLA Bruins@Maryland Terrapins
+
+GAME Chicago Ramblers@Richmond Spiders
+
+GAME Nicholls State Colonels@Texas A&M–Commerce Lions
+
+GAME Stanford Cardinal@Louisville Cardinals
+
+GAME Northern Arizona Lumberjacks@Idaho State Bengals
+
+GAME Delaware Fightin`Blue Hens@Liberty Flames
+
+GAME Alabama Crimson Tide@Mississippi State Bulldogs
+
+GAME CSU Pueblo Thunderwolves@Colorado State Rams
+
+GAME Jacksonville Dolphins@Abilene Christian Wildcats
+
+GAME Denver Pioneers@San Francisco Dons
+
+GAME Santa Clara Broncos@Pacific Tigers
+
+GAME UC Irvine Anteaters@Cal State Fullerton Titans
+
+GAME Northeastern Huskies@North Carolina Wilmington Seahawks
+
+GAME Illinois Fighting Illini@Wisconsin Badgers
+
+GAME TCU Horned Frogs@Houston Cougars
+
+GAME Vanderbilt Commodores@Tennessee Volunteers
+
+GAME Oklahoma Panhandle PANHANDLE ST@Oral Roberts Golden Eagles
+
+GAME Lamar Cardinals@McNeese State
+
+GAME North Dakota Fighting Hawks@UNLV Runnin Rebels
+
+GAME Colorado Buffaloes@Oklahoma State Cowboys
+
+GAME Florida Gulf Coast Eagles@Arkansas Little Rock Trojans
+
+GAME Pepperdine Waves@Portland Pilots
+
+GAME Cal Poly Mustangs@California Baptist Lancers
+
+GAME Northern Colorado Bears@Montana State Bobcats
+
+GAME New Mexico Lobos@UTEP Miners
+
+GAME Grand Canyon Antelopes@UC Davis Aggies
+
+GAME Nevada Wolf Pack@Wyoming Cowboys
+
+GAME Auburn Tigers@Texas A&M Aggies
+
+GAME UC San Diego Tritons@Long Beach State Beach
+
+GAME Brigham Young Cougars@Arizona State Sun Devils
+
+GAME Loyola Marymount Lions@Seattle University Redhawks
+
+GAME San Diego Toreros@Saint Mary's Gaels
+
+GAME Cal State Bakersfield@Sacramento State Hornets
